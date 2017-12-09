@@ -67,4 +67,5 @@ There also some special target types you can use:
 
 * [batch](target_batch)
 * [each](target_each)
+* [map](target_map)
 * [test](target_test)
