@@ -38,23 +38,23 @@ A script file has the following skeleton:
 
 ```typescript
 exports.execute = function(args) {
-    switch (args.operation) {
-        case 0:
-            // Delete files
-            return deleteFiles(args);  // s. below
+    if (0 == args.operation)
+        // Delete files
+        return deleteFiles(args);  // s. below
 
-        case 1:
-            // Deploy / upload
-            return deployFiles(args);  // s. below
+    if (1 == args.operation)
+        // Deploy / upload
+        return deployFiles(args);  // s. below
 
-        case 2:
-            // list directory
-            return listDirectory(args);  // s. below
+    if (2 == args.operation)
+        // list directory
+        return listDirectory(args);  // s. below
 
-        case 3:
-            // Pull / download
-            return pullFiles(args);  // s. below
-    }
+    if (3 == args.operation)
+        // Pull / download
+        return pullFiles(args);  // s. below
+
+    throw new Error(`${args.operation} is not supported!`);
 };
 
 
