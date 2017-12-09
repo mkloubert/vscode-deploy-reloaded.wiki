@@ -1,0 +1,71 @@
+[[Home]] >> [[Targets|Home#targets-]] >> ftp
+
+# FTP
+
+Deploys to a FTP server.
+
+## Table of contents
+
+1. [Settings](#settings-)
+2. [Known issues](#known-issues-)
+3. [Examples](#examples-)
+   * [Azure](#azure-)
+
+## Settings [[&uarr;](#table-of-contents)]
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "ftp",
+                "name": "My FTP folder",
+                "description": "A FTP folder",
+
+                "dir": "/my_package_files",
+                "host": "ftp.example.com", "port": 21,
+                "user": "mkloubert", "password": "P@assword123!"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Supported engine(s) |
+| ---- | --------- |:---------:|
+| `dir`<sup>*</sup> | The remote directory on the server. Default: `/` | _(all)_ |
+| `engine`<sup>*</sup> | Engine to use. Possible values are [ftp](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `jsftp` | _(all)_ |
+| `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` | _(all)_ |
+| `password` | Password | _(all)_ |
+| `port`<sup>*</sup> | The TCP port of the server. Default: `21` | _(all)_ |
+| `user` | Username. Default: `anonymous` | _(all)_ |
+
+<sup>* supports [[placeholders|values]]</sup>
+
+## Known issues [[&uarr;](#table-of-contents)]
+
+* In some cases, pulling files does not work with [ftp module](https://github.com/mscdex/node-ftp) module (s. [issue](https://github.com/mscdex/node-ftp/issues/180)). This is why you should try to set `engine` property to [jsftp](https://github.com/sergi/jsftp).
+
+## Examples [[&uarr;](#table-of-contents)]
+
+### Azure [[&uarr;](#examples--)]
+
+For an Azure website like `http://nameofyoursite.azurewebsites.net`:
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "ftp", "name": "FTP",
+                "host": "waws-prod-sn1-053.ftp.azurewebsites.windows.net",
+                "user": "nameofyoursite\\$nameofyoursite",
+                "password": "sOmeCrYPTicL00kIngStr1nG",
+                "dir": "/site/wwwroot"
+            }
+        ]
+    }
+}
+```
+
+You can find more information in [this article](https://weblogs.asp.net/bleroy/azure-web-sites-ftp-credentials).
