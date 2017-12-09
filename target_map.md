@@ -82,9 +82,7 @@ or
 
     {
         //... properties of SECOND object
-    },
-
-    "<SOURCE OF A NESTED FILE WITH DATA>"
+    }
 ]
 ```
 
