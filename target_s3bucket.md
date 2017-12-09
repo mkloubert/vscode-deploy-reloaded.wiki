@@ -26,7 +26,7 @@ But you also have the chance to define a [custom credential provider](#credentia
 | Name | Description |
 | ---- | --------- |
 | `acl`<sup>*</sup> | The ACL for the files in bucket. Default: `public-read` |
-| `bucket`<sup>*</sup> | The name of the bucket to deploy to. |
+| `bucket`<sup>*</sup> | The name of the bucket to deploy to. Default: `vscode-deploy-reloaded` |
 | `credentials` | The credentials to use. |
 | `dir`<sup>*</sup> | The directory inside the bucket where to deploy to. Default: `/` |
 
