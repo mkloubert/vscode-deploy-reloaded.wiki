@@ -47,6 +47,8 @@ Add a `deploy.reloaded` section:
 }
 ```
 
+### Targets [[&uarr;](#settings--)]
+
 A target describes where a file or package should be transfered to.
 
 The extension supports the following target types:
