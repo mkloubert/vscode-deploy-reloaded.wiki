@@ -66,4 +66,5 @@ The extension supports the following target types:
 There also some special target types you can use:
 
 * [batch](target_batch)
+* [each](target_each)
 * [test](target_test)
