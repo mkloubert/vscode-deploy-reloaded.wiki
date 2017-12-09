@@ -10,7 +10,7 @@ But you also have the chance to define a [custom credential provider](#credentia
 
 ```json
 {
-    "deploy": {
+    "deploy.reloaded": {
         "targets": [
             {
                 "type": "s3bucket",
