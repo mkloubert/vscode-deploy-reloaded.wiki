@@ -1,0 +1,65 @@
+[[Home]] >> [[Targets|Home#targets-]] >> sftp
+
+# SFTP
+
+Deploys to a SFTP server.
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My SFTP folder",
+                "description": "A SFTP folder",
+
+                "dir": "/my_package_files",
+                "host": "localhost",
+                "user": "tester", "password": "password"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `agent`<sup>*</sup> | Name or path to ssh-agent for ssh-agent-based user authentication. s. [ssh2 module](https://github.com/mscdex/ssh2#client-methods) |
+| `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. `agent` property must also be set to use this feature. Default: `(false)` |
+| `dir`<sup>*</sup> | The remote directory on the server. Default: `/` |
+| `hashAlgorithm`<sup>*</sup> | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
+| `hashes` | The optional list of one or more fingerprints, that are used to verify the host. If not defined any host will be accepted. |
+| `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` |
+| `password` | The password. |
+| `port`<sup>*</sup> | The TCP port of the server. Default: `22` |
+| `privateKey`<sup>*</sup> | The path to the private key file, if authentification should be done via SSH key. |
+| `privateKeyPassphrase` | The passphrase for the key file, if needed. |
+| `readyTimeout`<sup>*</sup> | How long (in milliseconds) to wait for the SSH handshake to complete. Default `20000` |
+| `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
+| `user` | Username. Default: `anonymous` |
+
+<sup>* supports [[placeholders|values]]</sup>
+
+## Examples
+
+### Using key file
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My SFTP folder",
+                "description": "SFTP target with key file",
+
+                "dir": "/my_package_files",
+                "host": "localhost",
+
+                "user": "mkloubert",
+                "privateKey": "/.ssh/id_rsa"
+            }
+        ]
+    }
+}
+```
