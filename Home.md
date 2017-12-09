@@ -59,6 +59,7 @@ The extension supports the following target types:
 * [[Local or shared network folders inside a LAN\|target_local]]
 * [[SFTP\|target_sftp]]
 * [[Slack\|target_slack]]
+* [[SMTP mail\|target_mail]]
 
 There also some special target types you can use:
 
