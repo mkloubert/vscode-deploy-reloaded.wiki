@@ -30,7 +30,7 @@ Deploys to a local folder or a shared folder (like SMB) inside your LAN.
 
 | Name | Description |
 | ---- | --------- |
-| `dir`<sup>*</sup> | The target directory. |
+| `dir`<sup>*</sup> | The target directory. Default: `./out` |
 | `empty` | Empty target directory BEFORE deploy or not. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup>
