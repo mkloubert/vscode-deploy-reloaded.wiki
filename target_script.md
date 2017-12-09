@@ -107,7 +107,7 @@ function deployFiles(args) {
 
 function listDirectory(args) {
     let result = {
-        dirs[],   // DirectoryInfo
+        dirs: [],   // DirectoryInfo
         files: [],  // FileInfo
         others: [],  // other FileSystemInfo objects
         target: args.target
