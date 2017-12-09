@@ -26,7 +26,7 @@ Deploys to a container of an Azure blob storage.
 | ---- | --------- |
 | `accessKey`<sup>*</sup> | The access key from the [Azure portal](https://portal.azure.com). |
 | `account`<sup>*</sup> | The name of the storage account. |
-| `container`<sup>*</sup> | The name of the container to deploy to. |
+| `container`<sup>*</sup> | The name of the container to deploy to. Default: `vscode-deploy-reloaded` |
 | `dir`<sup>*</sup> | The directory inside the container where to deploy to. Default: `/` |
 | `hashContent` | Hash content or not. Default: `(false)` |
 | `host`<sup>*</sup> | The custom hostname to use. |
