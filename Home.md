@@ -70,4 +70,5 @@ There also some special target types you can use:
 * [each](target_each)
 * [list](target_list)
 * [map](target_map)
+* [prompt](target_prompt)
 * [test](target_test)
