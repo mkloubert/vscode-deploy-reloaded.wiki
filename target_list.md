@@ -55,7 +55,7 @@ The following example opens a list of entries (`Directory 1` to `Directory 3`) a
 
 | Name | Description |
 | ---- | --------- |
-| `entries` | One or more [entry](#entries). |
+| `entries` | One or more [entry](#entries). This can also be a string, which contains a path or URI from where to load the entries from. |
 | `targets` | One or more target (names) to deploy. |
 
 ## Entries
@@ -64,6 +64,6 @@ The following example opens a list of entries (`Directory 1` to `Directory 3`) a
 | ---- | --------- |
 | `description`<sup>*</sup> | A description for the GUI. |
 | `name`<sup>*</sup> | A (display) name for the GUI. |
-| `settings` | An object with settings for the target(s), defined by properties. |
+| `settings` | An object with settings for the target(s), defined by properties. This can also be a string, which contains a path or URI from where to load the settings from. |
 
 <sup>* supports [[placeholders|values]]</sup>
