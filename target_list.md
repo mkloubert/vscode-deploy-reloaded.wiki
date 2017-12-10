@@ -8,7 +8,7 @@ The following example opens a list of entries (`Directory 1` to `Directory 3`) a
 
 ```json
 {
-    "deploy": {
+    "deploy.reloaded": {
         "targets": [
             {
                 "name": "My FTP server",
