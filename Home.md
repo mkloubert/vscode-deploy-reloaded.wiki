@@ -62,6 +62,7 @@ The extension supports the following target types:
 * [[SFTP\|target_sftp]]
 * [[Slack\|target_slack]]
 * [[SMTP mail\|target_mail]]
+* [[ZIP file\|target_zip]]
 
 There also some special target types you can use:
 
