@@ -61,6 +61,19 @@ The following example lets the user input an username and password and writes th
 | `isPassword` | Input value is secret / a password. Default: `(false)` |
 | `placeHolder`<sup>*</sup> | The placeholder for the input box. |
 | `properties` | A list of one or more property names inside the target where to write the value to. |
+| `type`<sup>*</sup> | The [value type](#types). |
 | `text`<sup>*</sup> | The text for the input box. |
 
 <sup>* supports [[placeholders|values]]</sup>
+
+### Types
+
+| Name | Description |
+| ---- | --------- |
+| `bool`, `boolean` | Convert to a boolean value. Possible value for `(true)` are: `1`, `true`, `yes` or `y`. All other values, expect of an empty string, will be handled as `(false)`. |
+| `file` | Loads data from a file and parses it as JSON string. |
+| `float`, `number` | Convert to a number / float value. |
+| `int`, `integer` | Convert to an integer value. |
+| `json`, `object`, `obj` | Parses a value as JSON string. |
+| `string` | Does no conversion. |
+
