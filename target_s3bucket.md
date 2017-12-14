@@ -25,7 +25,7 @@ But you also have the chance to define a [custom credential provider](#credentia
 
 | Name | Description |
 | ---- | --------- |
-| `acl`<sup>*</sup> | The ACL for the files in bucket. Default: `public-read` |
+| `acl`<sup>*</sup> | The ACL for the files in bucket, s. [Access Control List (ACL) Overview](https://docs.aws.amazon.com/en_us/AmazonS3/latest/dev/acl-overview.html#canned-acl). Default: `public-read`. Default: `public-read` |
 | `bucket`<sup>*</sup> | The name of the bucket to deploy to. Default: `vscode-deploy-reloaded` |
 | `credentials` | The credentials to use. |
 | `dir`<sup>*</sup> | The directory inside the bucket where to deploy to. Default: `/` |
