@@ -8,6 +8,7 @@ This page describes the supported operation types, which can be defined with `be
 
 * [http](#http-)
 * [open](#open-)
+* [wait](#wait-)
 
 ### http [[&uarr;](#table-of-contents)]
 
@@ -117,3 +118,31 @@ Or shorter:
     }
 }
 ```
+
+### wait [[&uarr;](#table-of-contents)]
+
+Waits a number of milliseconds, before the next operation is executed.
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type": "wait",
+                        "time": 1000
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `time` | The number of milliseconds to wait before next operation is invoked. |
