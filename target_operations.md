@@ -126,7 +126,7 @@ Runs a script from a file.
 
 ```json
 {
-    "deploy": {
+    "deploy.reloaded": {
         "targets": [
             {
                 "type": "test",
