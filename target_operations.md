@@ -8,6 +8,7 @@ This page describes the supported operation types, which can be defined with `be
 
 * [http](#http-)
 * [open](#open-)
+* [script](#script--1)
 * [wait](#wait-)
 
 ### http [[&uarr;](#table-of-contents)]
@@ -118,6 +119,56 @@ Or shorter:
     }
 }
 ```
+
+### script [[&uarr;](#table-of-contents)]
+
+Runs a script from a file.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type": "script",
+                        
+                        "script": "./my_beforeDeploy_script.js",
+                        "options": 5979 
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `options` | Additional options for the script execution. |
+| `script` | The path to the script file. |
+
+A script looks like that:
+
+```javascript
+exports.execute = function(args) {
+    // do the MAGIC here
+
+    // from the configuration example
+    // above 'args.options' would contain
+    // 5979 as value
+
+    // return NOTHING or a Promise
+    // to indicate an ASYNC execution
+}
+```
+
+#### args
+
+s. [ScriptTargetOperationExecutionArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_operations_script_.scripttargetoperationexecutionarguments.html)
 
 ### wait [[&uarr;](#table-of-contents)]
 
