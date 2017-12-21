@@ -8,7 +8,7 @@ This page describes the supported operation types, which can be defined with `be
 
 * [http](#http-)
 * [open](#open-)
-* [script](#script--1)
+* [script](#script-)
 * [wait](#wait-)
 
 ### http [[&uarr;](#table-of-contents)]
