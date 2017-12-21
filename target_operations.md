@@ -6,10 +6,42 @@ This page describes the supported operation types, which can be defined with `be
 
 ## Table of contents
 
+* [command](#command-)
 * [http](#http-)
 * [open](#open-)
 * [script](#script-)
 * [wait](#wait-)
+
+### command [[&uarr;](#table-of-contents)]
+
+Executes a Visual Studio Code command.
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type": "vscommand",
+                        "command": "workbench.action.tasks.build"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `arguments` | One or more optional argument for the execution. |
+| `command`<sup>*</sup> | The ID of the command to execute. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ### http [[&uarr;](#table-of-contents)]
 
