@@ -26,7 +26,7 @@ Executes a Visual Studio Code command.
 
                 "beforeDeploy": [
                     {
-                        "type": "vscommand",
+                        "type": "command",
                         "command": "workbench.action.tasks.build"
                     }
                 ]
