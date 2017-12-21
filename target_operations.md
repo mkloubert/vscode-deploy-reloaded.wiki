@@ -99,3 +99,21 @@ Opens a target, like an executable or a website.
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
 <sup>* supports [[placeholders|values]]</sup><br />
+
+Or shorter: 
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                // ...
+
+                "deployed": [
+                    "https://github.com/mkloubert"
+                ]
+            }
+        ]
+    }
+}
+```
