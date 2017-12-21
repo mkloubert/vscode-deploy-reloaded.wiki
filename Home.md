@@ -71,4 +71,5 @@ There also some special target types you can use:
 * [list](target_list)
 * [map](target_map)
 * [prompt](target_prompt)
+* [switch](target_switch)
 * [test](target_test)
