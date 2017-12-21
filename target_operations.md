@@ -47,7 +47,7 @@ Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request
 | `isBodyBase64` | Is value in `body` property [Base64](https://en.wikipedia.org/wiki/Base64) encoded or not. Default: `(false)` |
 | `isBodyScript` | Is value in `body` property the path to a script that returns the body to send or not. Default: `(false)` |
 | `method` | The HTTP request method. Default: `GET` |
-| `noPlaceholdersForTheseHeaders` | A list of one or more header names, where [[placeholders|values]] should not be applied to. This can also be a boolean value that indicates if the feature should be enabled for all headers or not. Default: `(true)` |
+| `noPlaceholdersForTheseHeaders` | A list of one or more header names, where [[placeholders\|values]] should not be applied to. This can also be a boolean value that indicates if the feature should be enabled for all headers or not. Default: `(true)` |
 | `options` | The value or object for the body script. |
 | `password` | The password for [basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). |
 | `url` | The URL to call. |
