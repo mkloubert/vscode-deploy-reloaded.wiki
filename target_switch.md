@@ -92,7 +92,7 @@ You can change the state of a switch by using the `Deploy Reloaded: Switches` (`
 | Name | Description |
 | ---- | --------- |
 | `switch` | The name of the current switch. |
-| `switchOption` | The name of the selected switch option. |
+| `switch_option` | The name of the selected switch option. |
 
 ## Options
 
