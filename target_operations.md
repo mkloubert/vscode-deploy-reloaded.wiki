@@ -264,7 +264,7 @@ Executes SQL scripts.
 | `rejectUnauthorized` | Reject untrusted SSL connections or not. |
 | `user` | The username. Default: `root` |
 
-#### SQL (Microsoft SQL) [[&uarr;](#options--1)]
+#### SQL (Microsoft SQL) [[&uarr;](#options-)]
 
 | Name | Description |
 | ---- | --------- |
