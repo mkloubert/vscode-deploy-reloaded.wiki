@@ -10,6 +10,7 @@ This page describes the supported operation types, which can be defined with `be
 * [http](#http-)
 * [open](#open-)
 * [script](#script-)
+* [sql](#sql-)
 * [wait](#wait-)
 
 ### command [[&uarr;](#table-of-contents)]
@@ -201,6 +202,79 @@ exports.execute = function(args) {
 #### args
 
 s. [ScriptTargetOperationExecutionArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_operations_script_.scripttargetoperationexecutionarguments.html)
+
+### sql [[&uarr;](#table-of-contents)]
+
+Executes SQL scripts.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type": "sql",
+                        
+                        "engine": "mysql",
+                        "options": {
+                            "host": "mysql.example.com",
+                            "user": "dbUser",
+                            "password": "P@assword123!", 
+                            "database": "myDatabase"
+                        },
+
+                        "queries": [
+                            "TRUNCATE TABLE `logs`"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `engine` | The [engine](#engine-) to use. Default: `mysql` |
+| `options` | The [options](#options--1) for the connection. |
+| `queries` | One or more query to invoke. |
+
+#### engine [[&uarr;](#sql-)]
+
+| Name | Description |
+| ---- | --------- |
+| `mysql` | MySQL |
+| `sql` | Microsoft SQL |
+
+#### options [[&uarr;](#sql-)]
+
+#### MySQL [[&uarr;](#options--1)]
+
+| Name | Description |
+| ---- | --------- |
+| `database` | The database to connect to. |
+| `host` | The host. Default: `127.0.0.1` |
+| `port` | The TCP port. Default: `3306` |
+| `password` | The password. |
+| `rejectUnauthorized` | Reject untrusted SSL connections or not. |
+| `user` | The username. Default: `root` |
+
+#### SQL (Microsoft SQL) [[&uarr;](#options--1)]
+
+| Name | Description |
+| ---- | --------- |
+| `database` | The database to connect to. |
+| `driver` | The driver to use (for more information s. [mssql](https://www.npmjs.com/package/mssql#general-same-for-all-drivers)). Default: `tedious` |
+| `encrypt` | Encrypt the connection or not. Default: `(false)` |
+| `host` | The host. Default: `127.0.0.1` |
+| `port` | The TCP port. Default: `1433` |
+| `password` | The password. |
+| `user` | The username. Default: `sa` |
 
 ### wait [[&uarr;](#table-of-contents)]
 
