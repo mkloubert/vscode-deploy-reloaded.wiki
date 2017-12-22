@@ -240,7 +240,7 @@ Executes SQL scripts.
 
 | Name | Description |
 | ---- | --------- |
-| `engine` | The [engine](#engine-) to use. Default: `mysql` |
+| `engine` | The [engine](#engine-) to use. |
 | `options` | The [options](#options-) for the connection. |
 | `queries` | One or more query to invoke. |
 
