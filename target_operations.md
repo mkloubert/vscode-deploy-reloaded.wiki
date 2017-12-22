@@ -209,13 +209,13 @@ Executes SQL scripts.
 
 ```json
 {
-    "deploy": {
+    "deploy.reloaded": {
         "targets": [
             {
                 "type": "test",
                 "name": "This is a test",
 
-                "beforeDeploy": [
+                "deployed": [
                     {
                         "type": "sql",
                         
@@ -241,7 +241,7 @@ Executes SQL scripts.
 | Name | Description |
 | ---- | --------- |
 | `engine` | The [engine](#engine-) to use. Default: `mysql` |
-| `options` | The [options](#options--1) for the connection. |
+| `options` | The [options](#options-) for the connection. |
 | `queries` | One or more query to invoke. |
 
 #### engine [[&uarr;](#sql-)]
@@ -253,7 +253,7 @@ Executes SQL scripts.
 
 #### options [[&uarr;](#sql-)]
 
-#### MySQL [[&uarr;](#options--1)]
+#### MySQL [[&uarr;](#options-)]
 
 | Name | Description |
 | ---- | --------- |
