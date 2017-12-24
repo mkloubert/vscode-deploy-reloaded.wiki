@@ -109,6 +109,6 @@ Valid values for `compiler` property:
 | ---- | --------- |
 | `deleteSources` | Delete source files or not. Default: `(false)` |
 | `encoding`<sup>*</sup> | The encoding of / for the files. Default: `utf8` |
-| `extension`<sup>*</sup> | The custom file extension for the output files to use. Default: `css` |
+| `extension`<sup>*</sup> | The custom file extension for the output files to use. Default: `min.js` |
 
 <sup>* supports [[placeholders|values]]</sup>
