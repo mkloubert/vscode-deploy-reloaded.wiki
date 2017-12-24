@@ -46,6 +46,15 @@ Valid values for `compiler` property:
 }
 ```
 
+#### Additional options
+
+| Name | Description |
+| ---- | --------- |
+| `encoding`<sup>*</sup> | The encoding of / for the files. Default: `utf8` |
+| `extension`<sup>*</sup> | The custom file extension for the output files to use. Default: `js` |
+
+<sup>* supports [[placeholders|values]]</sup>
+
 ### LESS
 
 Valid values for `compiler` property:
@@ -66,4 +75,11 @@ Valid values for `compiler` property:
 
 #### Additional options
 
-s. [Programmatic Usage](http://lesscss.org/usage/#programmatic-usage)
+| Name | Description |
+| ---- | --------- |
+| `encoding`<sup>*</sup> | The encoding of / for the files. Default: `utf8` |
+| `extension`<sup>*</sup> | The custom file extension for the output files to use. Default: `css` |
+
+<sup>* supports [[placeholders|values]]</sup>
+
+For more options: s. [Programmatic Usage](http://lesscss.org/usage/#programmatic-usage)
