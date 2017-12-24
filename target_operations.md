@@ -2,7 +2,7 @@
 
 # Operations
 
-This page describes the supported operation types, which can be defined with `beforeDeploy` and `deployed` properties inside a [[target|Home#targets-]].
+This page describes the supported operation types, which can be defined with `beforeDelete`, `beforeDeploy` and `deleted`, `deployed` properties inside a [[target|Home#targets-]].
 
 ## Table of contents
 
