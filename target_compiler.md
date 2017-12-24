@@ -83,3 +83,32 @@ Valid values for `compiler` property:
 <sup>* supports [[placeholders|values]]</sup>
 
 For more options: s. [Programmatic Usage](http://lesscss.org/usage/#programmatic-usage)
+
+### UglifyJS
+
+Valid values for `compiler` property:
+* `uglifyjs`
+* `uglify-js`
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "compiler",
+                "compiler": "uglify-js"
+            }
+        ]
+    }
+}
+```
+
+#### Additional options
+
+| Name | Description |
+| ---- | --------- |
+| `deleteSources` | Delete source files or not. Default: `(false)` |
+| `encoding`<sup>*</sup> | The encoding of / for the files. Default: `utf8` |
+| `extension`<sup>*</sup> | The custom file extension for the output files to use. Default: `css` |
+
+<sup>* supports [[placeholders|values]]</sup>
