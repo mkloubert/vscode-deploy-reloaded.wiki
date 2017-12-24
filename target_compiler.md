@@ -45,3 +45,25 @@ Valid values for `compiler` property:
     }
 }
 ```
+
+### LESS
+
+Valid values for `compiler` property:
+* `less`
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "compiler",
+                "compiler": "less"
+            }
+        ]
+    }
+}
+```
+
+#### Additional options
+
+s. [Programmatic Usage](http://lesscss.org/usage/#programmatic-usage)
