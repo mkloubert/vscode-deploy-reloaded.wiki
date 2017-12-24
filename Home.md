@@ -55,6 +55,7 @@ The extension supports the following target types:
 
 * [[Amazon AWS S3 buckets\|target_s3bucket]]
 * [[Azure blob storages\|target_azureblob]]
+* [[Compiler\|target_compiler]]
 * [[DropBox\|target_dropbox]]
 * [[External Node.js based scripts\|target_script]]
 * [[FTP\|target_ftp]]
