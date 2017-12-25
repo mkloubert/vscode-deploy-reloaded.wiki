@@ -111,7 +111,7 @@ Valid values for `compiler` property:
 
 <sup>* supports [[placeholders|values]]</sup>
 
-For more options: s. [API references](https://pugjs.org/api/reference.html)
+For more options: s. [API reference](https://pugjs.org/api/reference.html)
 
 ### UglifyJS
 
