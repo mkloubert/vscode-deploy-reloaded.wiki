@@ -140,4 +140,4 @@ Deploys the files of the package, by using [minimatch](https://github.com/isaacs
 }
 ```
 
-If you do not define a target list in `deployOnChange` property, the list of targets from package is used (here: `My 2nd ZIP target`).
+If you do not define a target list in `deployOnChange`, the list of targets from package is used (here: `My 2nd ZIP target`).
