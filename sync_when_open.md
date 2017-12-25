@@ -48,9 +48,9 @@ This happens:
 
 ### As string (target name)
 
-You can define the name of the [target](home#targets--), that is used to sync files from.
+You can define the name of the [target](home#targets-), that is used to sync files from.
 
-In that case the [patterns](https://github.com/isaacs/node-glob) of the underlying [package](home#packages--) are used.
+In that case the patterns of the underlying [package](home#packages-) are used.
 
 ```json
 {
@@ -79,7 +79,7 @@ In that case the [patterns](https://github.com/isaacs/node-glob) of the underlyi
 
 ### As boolean value
 
-You can define if the feature is activated for all files of the underlying [package](home#packages--) or not.
+You can define if the feature is activated for all files of the underlying [package](home#packages-) or not.
 
 In that case the target list (`targets`) of the underlying package is used.
 
