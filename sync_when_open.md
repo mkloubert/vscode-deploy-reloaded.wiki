@@ -81,7 +81,7 @@ In that case the [patterns](https://github.com/isaacs/node-glob) of the underlyi
 
 You can define if the feature is activated for all files of the underlying [package](home#packages--) or not.
 
-In that case the [target list](https://github.com/isaacs/node-glob) (`targets`) of the underlying package is used.
+In that case the target list (`targets`) of the underlying package is used.
 
 ```json
 {
