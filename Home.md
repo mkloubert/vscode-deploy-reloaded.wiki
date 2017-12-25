@@ -52,7 +52,7 @@ Add a `deploy.reloaded` section:
 | ---- | --------- |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
 | `commands` | A list of one or more script based [[commands\|commands]] to register to VS Code.  |
-| `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change\|deploy_on_change]]). Default: `(true)` |
+| `deployOnChange` | Activate or deactivate [[deploy on change\|deploy_on_change]] for all [packages](#packages-). Default: `(true)` |
 | `deployOnSave` | Activate or deactivate 'deploy on save' for all packages. Default: `(true)` |
 | `env` | [[Settings\|environment_settings]] for the environment of the current process. |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
