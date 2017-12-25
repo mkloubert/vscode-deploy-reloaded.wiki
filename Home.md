@@ -104,14 +104,14 @@ Add the subsection `packages` and add one or more entry:
 | Name | Description |
 | ---- | --------- |
 | `button` | If defined, a [button](#buttons-) is shown in the status bar. Instead of defining properties, you can also use a boolean value, such as `(true)` or `(false)`. |
-| `deployOnChange` | One or more files to deploy if they change. `(true)` indicates to use file list of that package (s. [[Deploy on change\|deploy_on_change]]). Default: `(false)` |
-| `deployOnSave` | Deploy a file of this package on save or not. This can be a list of one or more target name (s. [below](#targets-)) to deploy to or `(true)` for all targets. Default: `(false)` |
+| `deployOnChange` | One or more files to deploy if they change. s. [[Deploy on change\|deploy_on_change]] |
+| `deployOnSave` | Deploy a file of this package on save or not. s. [[Deploy on save\|deploy_on_save]] |
 | `description` | The description of the package. |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
 | `if` | One or more conditions (as JavaScript code) that defines if package is available or not, similar to  [[values\|values#code-]]. |
 | `name` | The name of the package. |
 | `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
-| `removeOnChange` | One or more files to delete if they are deleted locally. `(true)` indicates to use file list of that package (s. [[Deploy on change\|deploy_on_change]]). |
+| `removeOnChange` | One or more files to delete if they are deleted locally. s. [[Deploy on change\|deploy_on_change]]. |
 | `syncWhenOpen` | [[Sync files when open\|sync_when_open]]. This can be an object with settings, a string with a target name from where to sync from or a boolean value, that indicates to activate the feature for all files of that package. |
 | `targets` | One or more optional and explicit target names to deploy to. |
 
