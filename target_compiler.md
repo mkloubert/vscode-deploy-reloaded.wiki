@@ -84,7 +84,7 @@ Valid values for `compiler` property:
 
 For more options: s. [Programmatic Usage](http://lesscss.org/usage/#programmatic-usage)
 
-### PUG
+### Pug
 
 Valid values for `compiler` property:
 * `pug`
