@@ -107,7 +107,7 @@ Valid values for `compiler` property:
 | Name | Description |
 | ---- | --------- |
 | `encoding`<sup>*</sup> | The encoding of / for the files. Default: `utf8` |
-| `extension`<sup>*</sup> | The custom file extension for the output files to use. Default: `css` |
+| `extension`<sup>*</sup> | The custom file extension for the output files to use. Default: `html` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
