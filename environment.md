@@ -6,7 +6,7 @@ Defines settings for the environment of the current process.
 
 ```json
 {
-    "deploy": {
+    "deploy.reloaded": {
         "env": {
             "importVarsAsPlaceholders": true,
 
