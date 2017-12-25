@@ -3,6 +3,7 @@
 ## Table of contents
 
 1. [Settings](#settings--)
+   * [Packages](#packages-)
    * [Targets](#targets-)
 
 ## Settings  [[&uarr;](#table-of-contents)]
@@ -66,10 +67,95 @@ Add a `deploy.reloaded` section:
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `syncWhenOpen` | Activates or deactivates "sync when open" feature. Default: `(true)` |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
-| `templates` | Settings for defining custom [[template / example\|templates]] repositories. |
 | `timeToWaitBeforeActivateDeployOnChange` | The time (in milliseconds) to wait before activating 'deploy on change' feature. |
 | `timeToWaitBeforeActivateRemoveOnChange` | The time (in milliseconds) to wait before activating 'remove on change' feature. |
 | `values` | Defines one or more [[values\|values]] that can be accessed via placeholders, e.g. |
+
+### Packages [[&uarr;](#settings--)]
+
+A package is a description of files of your workspace that should be deployed.
+
+Add the subsection `packages` and add one or more entry:
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "Version 2.3.4",
+                "description": "Package version 2.3.4",
+                "files": [
+                    "**/*.php",
+                    "/*.json"
+                ],
+                "exclude": [
+                    "tests/**"
+                ],
+                "deployOnSave": true
+            },
+            {
+                "name": "Version 2.3.5 (anything)",
+                "description": "Package version 2.3.5"
+            }
+        ]
+    }
+}
+```
+| Name | Description |
+| ---- | --------- |
+| `button` | If defined, a [button](#buttons-) is shown in the status bar. Instead of defining properties, you can also use a boolean value, such as `(true)` or `(false)`. |
+| `deployOnChange` | One or more files to deploy if they change. `(true)` indicates to use file list of that package (s. [[Deploy on change\|deploy_on_change]]). Default: `(false)` |
+| `deployOnSave` | Deploy a file of this package on save or not. This can be a list of one or more target name (s. [below](#targets-)) to deploy to or `(true)` for all targets. Default: `(false)` |
+| `description` | The description of the package. |
+| `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
+| `if` | One or more conditions (as JavaScript code) that defines if package is available or not, similar to  [[values\|values#code-]]. |
+| `name` | The name of the package. |
+| `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
+| `removeOnChange` | One or more files to delete if they are deleted locally. `(true)` indicates to use file list of that package (s. [[Deploy on change\|deploy_on_change]]). |
+| `syncWhenOpen` | [[Sync files when open\|sync_when_open]]. This can be an object with settings, a string with a target name from where to sync from or a boolean value, that indicates to activate the feature for all files of that package. |
+
+<sup>* supports [[placeholders|values]]</sup>
+
+#### Buttons [[&uarr;](#packages-)]
+
+You are able to define status bar buttons for each of your packages by setting up the `button` property:
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "My package",
+                
+                "button": {
+                    "text": "Deploy to 'My target'",
+                    "tooltip": "Click here to deploy to the target...",
+
+                    "targets": [ "My target" ]
+                }
+            }
+        ],
+
+        "targets": [
+            {
+                "name": "My target"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `color` | The custom (text) color. |
+| `command` | The custom ID for the underlying command. |
+| `enabled` | Enable button or not. Default: `(true)` |
+| `isRight` | Put button on the right side or not. Default: `(false)` |
+| `priority` | The priority. |
+| `text`<sup>*</sup> | The custom display text. |
+| `tooltip`<sup>*</sup> | The custom tooltip text. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ### Targets [[&uarr;](#settings--)]
 
