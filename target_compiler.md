@@ -84,6 +84,35 @@ Valid values for `compiler` property:
 
 For more options: s. [Programmatic Usage](http://lesscss.org/usage/#programmatic-usage)
 
+### PUG
+
+Valid values for `compiler` property:
+* `pug`
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "compiler",
+                "compiler": "pug"
+            }
+        ]
+    }
+}
+```
+
+#### Additional options
+
+| Name | Description |
+| ---- | --------- |
+| `encoding`<sup>*</sup> | The encoding of / for the files. Default: `utf8` |
+| `extension`<sup>*</sup> | The custom file extension for the output files to use. Default: `css` |
+
+<sup>* supports [[placeholders|values]]</sup>
+
+For more options: s. [API references](https://pugjs.org/api/reference.html)
+
 ### UglifyJS
 
 Valid values for `compiler` property:
