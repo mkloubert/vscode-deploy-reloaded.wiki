@@ -6,7 +6,7 @@ Defines if files should be automatically deploy, when the user saves them in edi
 
 ```json
 {
-    "deploy": {
+    "deploy.reloaded": {
         "packages": [
             {
                 "name": "My project",
