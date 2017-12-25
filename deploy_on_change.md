@@ -108,7 +108,7 @@ Deploys the files of the package, by using [minimatch](https://github.com/isaacs
                 "name": "My project",
                 
                 "deployOnChange": {
-                    "files: [
+                    "files": [
                         "**/*.min.css",
                         "**/*.min.js"
                     ],
