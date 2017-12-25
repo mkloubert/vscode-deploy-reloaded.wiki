@@ -2,15 +2,7 @@
 
 # Deploy on change
 
-For example: You develope a website and you use preprocessors like [less](http://lesscss.org/) or JavaScript compilers like [TypeScript](https://www.typescriptlang.org/).
-
-In combination with extensions like [Easy LESS](https://marketplace.visualstudio.com/items?itemName=mrcrowl.easy-less), you can create CSS output automatically, when you save your LESS files in VS Code.
-
-The problem is, that you have to deploy the CSS files manually.
-
-And this is "deploy on change" feature is for!
-
-In the following example, all `.css` and `.js` files will be deployed to `My test target` if they are changed.
+Deploys a file automatically when it is changed by user or something else like a background service.
 
 ```json
 {
@@ -39,3 +31,113 @@ In the following example, all `.css` and `.js` files will be deployed to `My tes
     }
 }
 ```
+
+## Possible values
+
+### As boolean value
+
+The following example deploys any file of the package, by using its target list (`My test target`).
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "My project",
+                
+                "deployOnChange": true,
+
+                "files": [
+                    "**/*.css",
+                    "**/*.js"
+                ],
+
+                "targets": [ "My test target" ]
+            }
+        ],
+
+        "targets": [        
+            {
+                "name": "My test target",
+                "type": "test"
+            }
+        ]
+    }
+}
+```
+
+### As array / target list
+
+Deploys any file of the package, by using an own target list (`My local FTP server`).
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "My project",
+                
+                "deployOnChange": [ "My local FTP server" ],
+
+                "files": [
+                    "**/*.css",
+                    "**/*.js"
+                ]
+            }
+        ],
+
+        "targets": [        
+            {
+                "name": "My local FTP server",
+                "type": "ftp"
+            }
+        ]
+    }
+}
+```
+
+### As object / file filter
+
+Deploys the files of the package, by using [minimatch](https://github.com/isaacs/minimatch) sub filters (`**/*.min.css` and `**/*.min.js`), to `My ZIP target`.
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "My project",
+                
+                "deployOnChange": {
+                    "files: [
+                        "**/*.min.css",
+                        "**/*.min.js"
+                    ],
+
+                    "targets": [ "My ZIP target" ]
+                },
+
+                "files": [
+                    "**/*.css",
+                    "**/*.js"
+                ],
+
+                "targets": [ "My 2nd ZIP target" ]
+            }
+        ],
+
+        "targets": [        
+            {
+                "name": "My ZIP target",
+                "type": "zip"
+            },
+
+            {
+                "name": "My 2nd ZIP target",
+                "type": "zip"
+            }
+        ]
+    }
+}
+```
+
+If you do not define a target list in `deployOnChange` property, the list of targets from package is used (here: `My 2nd ZIP target`).
