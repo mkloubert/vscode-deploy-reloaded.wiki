@@ -32,7 +32,8 @@ The following example will register the commands `mkloubert.mycommand` and `mklo
 | Name | Description |
 | ---- | --------- |
 | `button` | Settings for optional [button](#button) in the status bar. |
-| `command` | The ID of the command. |
+| `cache` | Cache script or not. Default: `(false)` |
+| `noFirstArgument` | Do not submit a [ScriptCommandExecutionContext](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_commands_.scriptcommandexecutioncontext.html) object as first argument. Default `(false)` |
 | `options` | Optional data for the execution. |
 | `script`<sup>*</sup> | The path of the script that is executed when command is invoked. If you use a relative path, the path will be mapped to an existing file inside the `.vscode` or current user`s [home directory](https://nodejs.org/api/os.html#os_os_homedir). |
 | `show`| Show button on startup or not. Default: `(true)` |
@@ -56,21 +57,21 @@ The following example will register the commands `mkloubert.mycommand` and `mklo
 ## Example
 
 ```javascript
-exports.execute = function(args) {
+exports.execute = function(context) {
     return new Promise(function(resolve, reject) {
         try {
             // s. https://code.visualstudio.com/Docs/extensionAPI/vscode-api
-            var vscode = args.require('vscode');
+            var vscode = context.require('vscode');
 
-            vscode.window.showInformationMessage('Hello, TM: ' + args.options.TM);
-            vscode.window.showInformationMessage('Hello, MK: ' + args.options.MK);
+            vscode.window.showInformationMessage('Hello, TM: ' + context.options.TM);
+            vscode.window.showInformationMessage('Hello, MK: ' + context.options.MK);
 
             // this property can be used to store
             // data for this command only
             // 
             // this data will be available at the next execution(s)
             // while the current session
-            args.state = 22121986;
+            context.state = 22121986;
 
             // this property can be used to store
             // data for this command and all the others commands
@@ -80,7 +81,7 @@ exports.execute = function(args) {
             // while the current session
             // 
             // HINT: the 'globalState' itself cannot be changed, but its properties!
-            args.globalState.mycommand = 171081; 
+            context.globalState.mycommand = 171081; 
 
             resolve(666);  // 666 is the optional
                            // result of the command
@@ -96,4 +97,4 @@ exports.execute = function(args) {
 }
 ```
 
-The `args` parameter implements the [ScriptCommandExecutionContext](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_commands_.scriptcommandexecutioncontext.html) interface.
+The `context` parameter implements the [ScriptCommandExecutionContext](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_commands_.scriptcommandexecutioncontext.html) interface.
