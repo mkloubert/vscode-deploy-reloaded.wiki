@@ -55,6 +55,37 @@ Valid values for `compiler` property:
 
 <sup>* supports [[placeholders|values]]</sup>
 
+### HTMLMinifier
+
+Valid values for `compiler` property:
+* `html-minifier`
+* `html-min`
+* `htmlminifier`
+* `htmlmin`
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "compiler",
+                "compiler": "htmlmin"
+            }
+        ]
+    }
+}
+```
+
+#### Additional options
+
+| Name | Description |
+| ---- | --------- |
+| `deleteSources` | Delete source files or not. Default: `(false)` |
+| `encoding`<sup>*</sup> | The encoding of / for the files. Default: `utf8` |
+| `extension`<sup>*</sup> | The custom file extension for the output files to use. Default: `min.html` |
+
+<sup>* supports [[placeholders|values]]</sup>
+
 ### LESS
 
 Valid values for `compiler` property:
