@@ -70,7 +70,7 @@ exports.execute = function(args) {
             // 
             // this data will be available at the next execution(s)
             // while the current session
-            args.commandState = 22121986;
+            args.state = 22121986;
 
             // this property can be used to store
             // data for this command and all the others commands
