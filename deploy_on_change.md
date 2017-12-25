@@ -14,7 +14,7 @@ In the following example, all `.css` and `.js` files will be deployed to `My tes
 
 ```json
 {
-    "deploy": {
+    "deploy.reloaded": {
         "packages": [
             {
                 "name": "My project",
