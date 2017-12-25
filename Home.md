@@ -61,7 +61,7 @@ Add a `deploy.reloaded` section:
 | `language` | The custom ID of the language to use (e.g. `en`, `de`). |
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
-| `removeOnChange` | Activate or deactivate 'remove on change' for all packages. Default: `(true)` |
+| `removeOnChange` | Activate or deactivate [[remove on change\|remove_on_change]] for all packages. Default: `(true)` |
 | `runBuildTaskOnStartup` | Run build task on startup or define the wait time, in milliseconds, after the build task should be run after startup. Default: `(false)` |
 | `runGitPullOnStartup` | Run Git pull on startup or define the wait time, in milliseconds, after Git pull should be run after startup. Default: `(false)` |
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
