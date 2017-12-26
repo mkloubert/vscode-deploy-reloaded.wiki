@@ -104,7 +104,7 @@ Syncs any file of the package, by using a custom target (`My local FTP server`).
 
 ### As object / file filter
 
-Syncs the files of the package, by using [minimatch](https://github.com/isaacs/minimatch) sub filters (`**/*.min.css` and `**/*.min.js`), to `My ZIP target`.
+Syncs the files of the package, by using [minimatch](https://github.com/isaacs/minimatch) sub filters (`**/*.min.css` and `**/*.min.js`), from `My ZIP target`.
 
 ```json
 {
