@@ -2,7 +2,7 @@
 
 # Deploy on save
 
-Defines if files should be automatically deploy, when the user saves them in editor.
+Deploys a file automatically when it is saved by user in the editor.
 
 ```json
 {
@@ -31,3 +31,113 @@ Defines if files should be automatically deploy, when the user saves them in edi
     }
 }
 ```
+
+## Possible values
+
+### As boolean value
+
+The following example deploys any file of the package, by using its target list (`My test target`).
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "My project",
+                
+                "deployOnSave": true,
+
+                "files": [
+                    "**/*.css",
+                    "**/*.js"
+                ],
+
+                "targets": [ "My test target" ]
+            }
+        ],
+
+        "targets": [        
+            {
+                "name": "My test target",
+                "type": "test"
+            }
+        ]
+    }
+}
+```
+
+### As array / target list
+
+Deploys any file of the package, by using an own target list (`My local FTP server`).
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "My project",
+                
+                "deployOnSave": [ "My local FTP server" ],
+
+                "files": [
+                    "**/*.css",
+                    "**/*.js"
+                ]
+            }
+        ],
+
+        "targets": [        
+            {
+                "name": "My local FTP server",
+                "type": "ftp"
+            }
+        ]
+    }
+}
+```
+
+### As object / file filter
+
+Deploys the files of the package, by using [minimatch](https://github.com/isaacs/minimatch) sub filters (`**/*.min.css` and `**/*.min.js`), to `My ZIP target`.
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "My project",
+                
+                "deployOnSave": {
+                    "files": [
+                        "**/*.min.css",
+                        "**/*.min.js"
+                    ],
+
+                    "targets": [ "My ZIP target" ]
+                },
+
+                "files": [
+                    "**/*.css",
+                    "**/*.js"
+                ],
+
+                "targets": [ "My 2nd ZIP target" ]
+            }
+        ],
+
+        "targets": [        
+            {
+                "name": "My ZIP target",
+                "type": "zip"
+            },
+
+            {
+                "name": "My 2nd ZIP target",
+                "type": "zip"
+            }
+        ]
+    }
+}
+```
+
+If you do not define a target list in `deployOnSave`, the list of targets from package is used (here: `My 2nd ZIP target`).
