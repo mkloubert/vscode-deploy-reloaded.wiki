@@ -123,9 +123,7 @@ Syncs the files of the package, by using [minimatch](https://github.com/isaacs/m
                 "files": [
                     "**/*.css",
                     "**/*.js"
-                ],
-
-                "targets": [ "My 2nd ZIP target" ]
+                ]
             }
         ],
 
@@ -133,7 +131,8 @@ Syncs the files of the package, by using [minimatch](https://github.com/isaacs/m
             {
                 "name": "My ZIP target",
                 "type": "zip"
-            }        ]
+            }        
+        ]
     }
 }
 ```
