@@ -313,11 +313,11 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 | Name | Description |
 | ---- | --------- |
-| `beforeDelete` | List of [[operations\|targetoperations]] that should be invoked BEFORE delete operation starts. |
-| `beforeDeploy` | List of [[operations\|targetoperations]] that should be invoked BEFORE deployment starts. |
-| `beforePull` | List of [[operations\|targetoperations]] that should be invoked BEFORE pull operation starts. |
-| `deleted` | The [[operations\|targetoperations]] that should be invoked AFTER ALL files have been deleted successfully. |
-| `deployed` | The [[operations\|targetoperations]] that should be invoked AFTER ALL files have been deployed successfully. |
+| `beforeDelete` | List of [[operations\|target_operations]] that should be invoked BEFORE delete operation starts. |
+| `beforeDeploy` | List of [[operations\|target_operations]] that should be invoked BEFORE deployment starts. |
+| `beforePull` | List of [[operations\|target_operations]] that should be invoked BEFORE pull operation starts. |
+| `deleted` | The [[operations\|target_operations]] that should be invoked AFTER ALL files have been deleted successfully. |
+| `deployed` | The [[operations\|target_operations]] that should be invoked AFTER ALL files have been deployed successfully. |
 | `description` | The description of the target. |
 | `encryptBy` | A custom [algorithm]() to use for the encryption. Default: `` |
 | `encryptWith` | An optional password that is used to encrypt the data. |
@@ -326,7 +326,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `mappings` | The optional list of one or more [[folder mappings\|folder_mappings]]. |
 | `name` | The name of the target. |
 | `platforms` | One or more platform names the target is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
-| `pulled` | The [[operations\|targetoperations]] that should be invoked AFTER ALL files have been pulled successfully. |
+| `pulled` | The [[operations\|target_operations]] that should be invoked AFTER ALL files have been pulled successfully. |
 | `showIf` | A list of one or more package names that indicates if that target is only shown in GUI if one of the package(s) has been selected. |
 | `transformer` | Path to a [script](data_transformers) which transforms data before it is deployed or after it has been pulled. |
 | `transformerOptions` | Options for the data transformer script. |
