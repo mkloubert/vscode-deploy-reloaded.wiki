@@ -319,7 +319,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `deleted` | The [[operations\|target_operations]] that should be invoked AFTER ALL files have been deleted successfully. |
 | `deployed` | The [[operations\|target_operations]] that should be invoked AFTER ALL files have been deployed successfully. |
 | `description` | The description of the target. |
-| `encryptBy` | A custom [algorithm]() to use for the encryption. Default: `` |
+| `encryptBy` | A custom algorithm to use for the encryption. Default: `aes-256-ctr` |
 | `encryptWith` | An optional password that is used to encrypt the data. |
 | `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
 | `if` | One or more conditions (as JavaScript code) that defines if target is available or not, similar to  [[values\|values#code-]]. |
