@@ -10,9 +10,39 @@ This happens:
 * the remote file is newer
 * the local file has NOT been changed while the current editor session
 
-## Settings
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "My project",
+                
+                "syncWhenOpen": true,
 
-### As object
+                "files": [
+                    "**/*.css",
+                    "**/*.js"
+                ],
+
+                "targets": [ "My test target" ]
+            }
+        ],
+
+        "targets": [        
+            {
+                "name": "My test target",
+                "type": "test"
+            }
+        ]
+    }
+}
+```
+
+## Possible values
+
+### As boolean value
+
+The following example syncs any file of the package, by using its target list (`My test target`).
 
 ```json
 {
@@ -21,11 +51,12 @@ This happens:
             {
                 "name": "My project",
                 
-                "files": [
-                    "/**/*.php"
-                ],
-
                 "syncWhenOpen": true,
+
+                "files": [
+                    "**/*.css",
+                    "**/*.js"
+                ],
 
                 "targets": [ "My test target" ]
             }
@@ -41,16 +72,9 @@ This happens:
 }
 ```
 
-| Name | Description |
-| ---- | --------- |
-| `exclude` | Files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
-| `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
+### As array / target list
 
-### As string (target name)
-
-You can define the name of the [target](home#targets-), that is used to sync files from.
-
-In that case the patterns of the underlying [package](home#packages-) are used.
+Syncs any file of the package, by using an own target list (`My local FTP server`).
 
 ```json
 {
@@ -58,30 +82,29 @@ In that case the patterns of the underlying [package](home#packages-) are used.
         "packages": [
             {
                 "name": "My project",
+                
+                "syncWhenOpen": [ "My local FTP server" ],
 
                 "files": [
-                    "/**/*.php"
-                ],
-
-                "syncWhenOpen": "My test target"
+                    "**/*.css",
+                    "**/*.js"
+                ]
             }
         ],
 
         "targets": [        
             {
-                "name": "My test target",
-                "type": "test"
+                "name": "My local FTP server",
+                "type": "ftp"
             }
         ]
     }
 }
 ```
 
-### As boolean value
+### As object / file filter
 
-You can define if the feature is activated for all files of the underlying [package](home#packages-) or not.
-
-In that case the target list (`targets`) of the underlying package is used.
+Syncs the files of the package, by using [minimatch](https://github.com/isaacs/minimatch) sub filters (`**/*.min.css` and `**/*.min.js`), to `My ZIP target`.
 
 ```json
 {
@@ -89,23 +112,28 @@ In that case the target list (`targets`) of the underlying package is used.
         "packages": [
             {
                 "name": "My project",
+                
+                "syncWhenOpen": {
+                    "files": [
+                        "**/*.min.css",
+                        "**/*.min.js"
+                    ]
+                },
 
                 "files": [
-                    "/**/*.php"
+                    "**/*.css",
+                    "**/*.js"
                 ],
 
-                "syncWhenOpen": true,
-
-                "targets": [ "My test target" ]
+                "targets": [ "My 2nd ZIP target" ]
             }
         ],
 
         "targets": [        
             {
-                "name": "My test target",
-                "type": "test"
-            }
-        ]
+                "name": "My ZIP target",
+                "type": "zip"
+            }        ]
     }
 }
 ```
