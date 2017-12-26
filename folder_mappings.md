@@ -36,7 +36,7 @@ You also can use an object with settings:
 
                 "dir": "/my_package_files",
 
-                "mappings": "mappings": {
+                "mappings": {
                     "/dist/**/*": {
                         "to": "/"
                     }
