@@ -185,3 +185,149 @@ There also some special target types you can use:
 * [prompt](target_prompt)
 * [switch](target_switch)
 * [test](target_test)
+
+Add the subsection `targets` in your `.vscode/settings.json` file and add one or more entry:
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My SFTP folder",
+                "description": "A SFTP folder",
+
+                "mappings": [
+                    {
+                        "source": "dir/of/files/that/should/be/mapped",
+                        "target": "dir/on/target"
+                    }
+                ],
+
+                "dir": "/my_package_files",
+                "host": "localhost", "port": 22,
+                "user": "tester", "password": "password",
+
+                "checkBeforeDeploy": true
+            },
+            {
+                "type": "ftp",
+                "name": "My FTP folder",
+                "description": "A FTP folder",
+
+                "dir": "/my_package_files",
+                "host": "localhost", "port": 21,
+                "user": "anonymous", "password": "",
+                "deployed": [
+                    {
+                        "type": "sql",
+                        "engine": "mysql",
+
+                        "queries": [
+                            "TRUNCATE TABLE `debug`",
+                            "TRUNCATE TABLE `logs`"
+                        ]
+                    },
+                    {
+                        "target": "https://github.com/mkloubert"
+                    }
+                ]
+            },
+            {
+                "type": "local",
+                "name": "My local folder",
+                "description": "A local folder",
+
+                "dir": "E:/test/my_package_files"
+            },
+            {
+                "type": "local",
+                "name": "My network folder",
+                "description": "A SMB shared network folder",
+
+                "dir": "\\\\MyServer\\my_package_files"
+            },
+            {
+                "type": "zip",
+                "name": "My ZIP file",
+                "description": "Create a ZIP file in a target directory",
+
+                "target": "E:/test"
+            },
+            {
+                "type": "mail",
+                "name": "My mail server",
+                "description": "An email deployer",
+
+                "host": "smtp.example.com", "port": 465,
+                "secure": true, "requireTLS": true,
+                "user": "mkloubert@example.com", "password": "P@assword123!",
+                "from": "mkloubert@example.com",
+                "to": "tm@example.com, ys@example.com"
+            },
+            {
+                "type": "script",
+                "name": "My script",
+                "description": "A deploy script",
+
+                "script": "E:/test/deploy.js",
+                "options": {
+                    "TM": 5979,
+                    "MK": "23979"
+                }
+            },
+            {
+                "type": "batch",
+                "name": "My Batch",
+                "description": "A batch operation",
+
+                "targets": ["My mail server", "My ZIP file"]
+            },
+            {
+                "type": "azureblob",
+                "name": "My Azure blob storage",
+                "description": "An container in an Azure blob storage",
+
+                "container": "my-container",
+                "account": "my-storage-account",
+                "accessKey": "<ACCESS-KEY-FROM-AZURE-PORTAL>"
+            },
+            {
+                "type": "s3bucket",
+                "name": "My Amazon Bucket",
+                "description": "An Amazon AWS S3 bucket",
+
+                "bucket": "my-bucket"
+            },
+            {
+                "type": "dropbox",
+                "name": "My DropBox folder",
+                "description": "Deploy to my DropBox folder",
+
+                "token": "<ACCESS-TOKEN>"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `beforeDelete` | List of [[operations\|targetoperations]] that should be invoked BEFORE delete operation starts. |
+| `beforeDeploy` | List of [[operations\|targetoperations]] that should be invoked BEFORE deployment starts. |
+| `beforePull` | List of [[operations\|targetoperations]] that should be invoked BEFORE pull operation starts. |
+| `deleted` | The [[operations\|targetoperations]] that should be invoked AFTER ALL files have been deleted successfully. |
+| `deployed` | The [[operations\|targetoperations]] that should be invoked AFTER ALL files have been deployed successfully. |
+| `description` | The description of the target. |
+| `encryptBy` | A custom [algorithm]() to use for the encryption. Default: `` |
+| `encryptWith` | An optional password that is used to encrypt the data. |
+| `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
+| `if` | One or more conditions (as JavaScript code) that defines if target is available or not, similar to  [[values\|values#code-]]. |
+| `mappings` | The optional list of one or more [[folder mappings\|folder_mappings]]. |
+| `name` | The name of the target. |
+| `platforms` | One or more platform names the target is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
+| `pulled` | The [[operations\|targetoperations]] that should be invoked AFTER ALL files have been pulled successfully. |
+| `showIf` | A list of one or more package names that indicates if that target is only shown in GUI if one of the package(s) has been selected. |
+| `transformer` | Path to a [script](data_transformers) which transforms data before it is deployed or after it has been pulled. |
+| `transformerOptions` | Options for the data transformer script. |
+| `type` | The type. |
