@@ -74,7 +74,7 @@ The following example syncs any file of the package, by using its target list (`
 
 ### As string / target
 
-Syncs any file of the package, by using an own target list (`My local FTP server`).
+Syncs any file of the package, by using a custom target (`My local FTP server`).
 
 ```json
 {
