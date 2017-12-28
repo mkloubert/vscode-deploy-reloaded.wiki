@@ -84,14 +84,6 @@ A static value.
 ```json
 {
     "deploy.reloaded": {
-        "values": [
-            {
-                "name": "outputDir",
-                "description": "Output directory for Linux",
-
-                "value": "/home/mkloubert/myOutputDir"
-            }
-        ],
         "values": {
             "outputDir": "/home/mkloubert/myOutputDir"
         },
