@@ -29,4 +29,4 @@ What happens is, that the value of `dir` property in `applyValuesTo` object will
 
 The result value (`/path/to/output/sub_directory`) will be written to `dir` property of the underlying target (`My local target`).
 
-These templates are always up-to-date, what means, that always the current value of the including placeholders will be used.
+These templates are always up-to-date, what means, that always the current values of the including placeholders will be used.
