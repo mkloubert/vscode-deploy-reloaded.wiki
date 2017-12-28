@@ -103,6 +103,7 @@ Add the subsection `packages` and add one or more entry:
 ```
 | Name | Description |
 | ---- | --------- |
+| `applyValuesTo` | Defines [values that should be applied](apply_values) to one or more properties of that package. |
 | `button` | If defined, a [button](#buttons-) is shown in the status bar. Instead of defining properties, you can also use a boolean value, such as `(true)` or `(false)`. |
 | `deployOnChange` | One or more files to deploy if they change. s. [[Deploy on change\|deploy_on_change]] |
 | `deployOnSave` | Deploy a file of this package on save or not. s. [[Deploy on save\|deploy_on_save]] |
@@ -313,6 +314,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 | Name | Description |
 | ---- | --------- |
+| `applyValuesTo` | Defines [values that should be applied](apply_values) to one or more properties of that target. |
 | `beforeDelete` | List of [[operations\|target_operations]] that should be invoked BEFORE delete operation starts. |
 | `beforeDeploy` | List of [[operations\|target_operations]] that should be invoked BEFORE deployment starts. |
 | `beforePull` | List of [[operations\|target_operations]] that should be invoked BEFORE pull operation starts. |
