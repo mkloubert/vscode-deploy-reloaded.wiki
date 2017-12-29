@@ -7,6 +7,7 @@ This page describes the supported operation types, which can be defined with `be
 ## Table of contents
 
 * [command](#command-)
+* [exe](#exec-)
 * [http](#http-)
 * [open](#open-)
 * [script](#script-)
@@ -43,6 +44,38 @@ Executes a Visual Studio Code command.
 | `command`<sup>*</sup> | The ID of the command to execute. |
 
 <sup>* supports [[placeholders|values]]</sup>
+
+### exec [[&uarr;](#table-of-contents)]
+
+Executes a shell command inside the workspace.
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type": "exec",
+                        "target": "npm install"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `command`<sup>*</sup> | The (shell) command to execute. |
+| `cwd`<sup>*</sup> | The custom working directory for the execution. |
+| `noPlaceHolders` | Do not use [[placeholders|values]] in `command` property. Default: `(false)` |
+
+<sup>* supports [[placeholders|values]]</sup><br />
 
 ### http [[&uarr;](#table-of-contents)]
 
