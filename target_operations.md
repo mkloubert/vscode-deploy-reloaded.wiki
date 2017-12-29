@@ -73,7 +73,7 @@ Executes a shell command inside the workspace.
 | ---- | --------- |
 | `command`<sup>*</sup> | The (shell) command to execute. |
 | `cwd`<sup>*</sup> | The custom working directory for the execution. |
-| `noPlaceHolders` | Do not use [[placeholders|values]] in `command` property. Default: `(false)` |
+| `noPlaceHolders` | Do not use [[placeholders\|values]] in `command` property. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup><br />
 
