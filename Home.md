@@ -58,6 +58,7 @@ Add a `deploy.reloaded` section:
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `ignore` | An optional list of one or more [glob](https://github.com/isaacs/node-glob) pattern for files that should ignored, even if they are trying to be deployed. |
 | `imports` | One or more [[external settings\|imports]] to import. |
+| `initNodeModules` | Runs `npm install` inside the workspace folder on startup, if a `package.json` file exists and NO `node_modules` sub folder has been found. Default: `(false)` |
 | `language` | The custom ID of the language to use (e.g. `en`, `de`). |
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
