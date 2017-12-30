@@ -48,7 +48,7 @@ The command to execute. Strings support [[placeholders|values]].
         "executeOnStartup": [
             {
                 "command": "npm install",
-                "if": " !$r('fs').existsSync( $v['workspaceroot'] + '/package.json' ) "
+                "if": " !$r('fs').existsSync( $v['workspaceroot'] + '/node_modules' ) "
             },
 
             {
