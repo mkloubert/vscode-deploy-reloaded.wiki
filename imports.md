@@ -18,6 +18,35 @@ Defines one or more setting files to import.
 }
 ```
 
+## Possible values
+
+### String (source)
+
+```json
+{
+    "deploy": {
+        "imports": [
+            "./myDeploySettings.json"
+        ]
+    }
+}
+```
+
+### Object (settings)
+
+```json
+{
+    "deploy": {
+        "imports": [
+            {
+                "from": "\\\\MyCompany\\MyProject\\teamSettngs.json",
+                "if": " 'kloubert_pc' !== $v['hostname'] "
+            }
+        ]
+    }
+}
+```
+
 | Name | Description |
 | ---- | --------- |
 | `from` | The source (file) with the settings to import. Relative paths will be mapped to the current user's [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded`) or settings (`.vscode`) folder. |
