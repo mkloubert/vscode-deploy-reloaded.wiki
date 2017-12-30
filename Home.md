@@ -55,6 +55,7 @@ Add a `deploy.reloaded` section:
 | `deployOnChange` | Activate or deactivate [[deploy on change\|deploy_on_change]] for all [packages](#packages-). Default: `(true)` |
 | `deployOnSave` | Activate or deactivate [[deploy on save\|deploy_on_save]] for all [packages](#packages-). Default: `(true)` |
 | `env` | [[Settings\|environment]] for the environment of the current process. |
+| `executeOnStartup` | One or more [[execute_on_startup\|shell commands]], which should be run on startup. |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `ignore` | An optional list of one or more [glob](https://github.com/isaacs/node-glob) pattern for files that should ignored, even if they are trying to be deployed. |
 | `imports` | One or more [[external settings\|imports]] to import. |
