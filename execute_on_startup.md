@@ -67,7 +67,7 @@ The command to execute. Strings support [[placeholders|values]].
 | Name | Description |
 | ---- | --------- |
 | `command`<sup>*</sup> | The shell command to execute. |
-| `cwd`<sup>*</sup> | The custom working directory for the execution to use. |
+| `cwd`<sup>*</sup> | The custom working directory for the execution to use. Relative paths will be mapped to the root directory of the current workspace. |
 | `if` | [[(JavaScript) Code\|if]], which checks if command should be executed or not. |
 | `ignoreIfFail` | Continue if execution fails or not. Default: `(false)` |
 | `name`<sup>*</sup> | The custom (display) name. |
