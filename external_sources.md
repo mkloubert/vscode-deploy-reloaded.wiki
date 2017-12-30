@@ -36,6 +36,18 @@ The example downloads the data for `options` property of `My SFTP switch` target
 
 ## Supported protocols
 
+### DropBox
+
+`dropbox:///myProject/test.json?accessToken=<YOUR-ACCESS-TOKEN>`
+
+#### Parameters
+
+The client supports the following query parameters (s. [DropBox target](target_dropbox)):
+
+| Name | Type |
+| ---- | --------- |
+| `accessToken` | string |
+
 ### FTP
 
 `ftp://myUser:myPassword@example.com/test.json?engine=jsftp`
