@@ -14,6 +14,15 @@ This page describes the supported operation types, which can be defined with `be
 * [sql](#sql-)
 * [wait](#wait-)
 
+All operation types support the following settings:
+
+| Name | Description |
+| ---- | --------- |
+| `if` | [[(JavaScript) Code\|if]], which checks if operation should be executed or not. |
+| `ignoreIfFail` | Continue if execution fails or not. Default: `(false)` |
+| `name` | The custom (display) name. |
+| `type` | The type. Default: `open` |
+
 ### command [[&uarr;](#table-of-contents)]
 
 Executes a Visual Studio Code command.
