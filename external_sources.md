@@ -79,7 +79,7 @@ Possible values for `(true)` are:
 * `y`
 * `yes`
 
-Values that are empty or containing whitespaces only, will be unset.
+Values, that are empty or containing whitespaces only, will be unset.
 
 All other values will be converted to `(false)`.
 
