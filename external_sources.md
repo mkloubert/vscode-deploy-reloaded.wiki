@@ -48,6 +48,10 @@ The client supports the following query parameters (s. [FTP target](target_ftp))
 | ---- | --------- |
 | `engine` | string |
 
+### Local files
+
+`E:/myProject/file.json`
+
 ### SFTP
 
 `sftp://myUser:myPassword@example.com/test.json?readyTimeout=10000&tryKeyboard=true`
