@@ -68,7 +68,7 @@ The command to execute. Strings support [[placeholders|values]].
 | ---- | --------- |
 | `command`<sup>*</sup> | The shell command to execute. |
 | `cwd`<sup>*</sup> | The custom working directory for the execution to use. |
-| `if` | (JavaScript) Code, which checks if command should be executed or not. |
+| `if` | [[(JavaScript) Code\|if]], which checks if command should be executed or not. |
 | `ignoreIfFail` | Continue if execution fails or not. Default: `(false)` |
 | `name`<sup>*</sup> | The custom (display) name. |
 | `noPlaceHolders` | Do not use [[placeholders\|values]] in `command` property. Default: `(false)` |
