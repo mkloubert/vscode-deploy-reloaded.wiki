@@ -35,7 +35,7 @@ The following example will register the commands `mkloubert.mycommand` and `mklo
 | `cache` | Cache script or not. Default: `(false)` |
 | `noFirstArgument` | Do not submit a [ScriptCommandExecutionContext](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_commands_.scriptcommandexecutioncontext.html) object as first argument. Default `(false)` |
 | `options` | Optional data for the execution. |
-| `script`<sup>*</sup> | The path of the script that is executed when command is invoked. If you use a relative path, the path will be mapped to an existing file inside the `.vscode` or current user`s [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder). |
+| `script`<sup>*</sup> | The path of the script that is executed when command is invoked. If you use a relative path, the path will be mapped to an existing file inside the `.vscode` or current user`s [home directory](https://nodejs.org/api/os.html#os_os_homedir) \(`.vscode-deploy-reloaded` sub folder\). |
 | `show`| Show button on startup or not. Default: `(true)` |
 
 <sup>* supports [[placeholders|values]]</sup>
