@@ -29,7 +29,7 @@ A special object of the underlying setting / object.
 
 An object that stores all [[placeholders|values]], which are available in that context as object.
 
-The variable names can be accessed as properties in lower case format.
+The values can be accessed by their names in lower case format.
 
 ```json
 {
