@@ -49,4 +49,4 @@ You also can use an object with settings:
 
 | Name | Description |
 | ---- | --------- |
-| `to`<sup>*</sup> | The directory on the target machine. |
+| `to` | The directory on the target machine. |
