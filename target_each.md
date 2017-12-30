@@ -57,7 +57,7 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
 
 | Name | Description |
 | ---- | --------- |
-| `from`<sup>*</sup> | A list of (source) values or the path / URL to a [JSON](https://en.wikipedia.org/wiki/JSON) file that contains the values. Relative and local paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder. |
+| `from`<sup>*</sup> | A list of (source) values or the path / URL to a [JSON](https://en.wikipedia.org/wiki/JSON) file that contains the values. |
 | `to` | One or more property names of the target's settings where to write the values to. |
 | `targets` | One or more target (name) to deploy. |
 | `usePlaceholders` | Use [[placeholders\|values]] for the source values or not. Default: `(false)` |
@@ -67,6 +67,8 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
 ## External sources
 
 Instead of defining an array in `from` property, you can define a string with path or URL to an external JSON file with data to iterate over.
+
+Relative and local paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder.
 
 ```json
 {
