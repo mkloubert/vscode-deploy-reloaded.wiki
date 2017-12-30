@@ -28,7 +28,7 @@ Defines one or more values that can be accessed via placeholders.
 
 | Name | Description |
 | ---- | --------- |
-| `if` | (JavaScript) Code that is executed to check if value is available or not. |
+| `if` | [[(JavaScript) Code\|if]], which checks if is available or not. |
 | `type` | The type. Default: `static` |
 
 The extension provides the following pre-defined values:
