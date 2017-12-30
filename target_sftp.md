@@ -32,7 +32,7 @@ Deploys to a SFTP server.
 | `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` |
 | `password` | The password. |
 | `port`<sup>*</sup> | The TCP port of the server. Default: `22` |
-| `privateKey`<sup>*</sup> | The path to the private key file, if authentification should be done via SSH key. |
+| `privateKey`<sup>*</sup> | The path to the private key file, if authentification should be done via SSH key. Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder. |
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `readyTimeout`<sup>*</sup> | How long (in milliseconds) to wait for the SSH handshake to complete. Default `20000` |
 | `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
