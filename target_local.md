@@ -30,7 +30,7 @@ Deploys to a local folder or a shared folder (like SMB) inside your LAN.
 
 | Name | Description |
 | ---- | --------- |
-| `dir`<sup>*</sup> | The target directory. The scope for relative paths is the underlying workspace. Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder. Default: `./out` |
+| `dir`<sup>*</sup> | The target directory. Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder. Default: `./out` |
 | `empty` | Empty target directory BEFORE deploy or not. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup>
