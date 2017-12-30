@@ -49,7 +49,7 @@ You can change the state of a switch by using the `Deploy Reloaded: Switches` (`
 | Name | Description |
 | ---- | --------- |
 | `button` | Displays a [button](#button) in the status bar. Can also be a boolean value to indicate if a button should be displayed or not. Default: `(true)` |
-| `options` | One or more [option](#options). Can also be one or more string which the [targets](home#targets-) to deploy to. |
+| `options` | One or more [option](#options). Can also be one or more string which the [targets](home#targets-) to deploy to (relative and local paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder). |
 
 ## Button
 
