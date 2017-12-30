@@ -81,7 +81,7 @@ Executes a shell command inside the workspace.
 | Name | Description |
 | ---- | --------- |
 | `command`<sup>*</sup> | The (shell) command to execute. |
-| `cwd`<sup>*</sup> | The custom working directory for the execution. |
+| `cwd`<sup>*</sup> | The custom working directory for the execution. Relative paths will be mapped to the root directory of the underlying workspace. |
 | `noPlaceHolders` | Do not use [[placeholders\|values]] in `command` property. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup><br />
@@ -145,6 +145,8 @@ exports.getBody = function(args) {
 ```
 
 The `args` parameter uses the [HttpBodyModuleExecutionArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_operations_http_.httpbodymoduleexecutionarguments.html) interface.
+
+Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder.
 
 ### open [[&uarr;](#table-of-contents)]
 
@@ -224,7 +226,9 @@ Runs a script from a file.
 | Name | Description |
 | ---- | --------- |
 | `options` | Additional options for the script execution. |
-| `script` | The path to the script file. |
+| `script`<sup>*</sup> | The path to the script file. Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 A script looks like that:
 
