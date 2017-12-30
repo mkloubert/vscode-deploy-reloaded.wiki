@@ -86,6 +86,8 @@ or
 ]
 ```
 
+Relative and local paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder.
+
 ## How it works
 
 The following [TypeScript](https://www.typescriptlang.org) code demonstrates how the target works in general:
