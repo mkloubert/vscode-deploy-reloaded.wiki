@@ -84,6 +84,18 @@ The client supports the following query parameters (s. [SFTP target](target_sftp
 | `readyTimeout` | integer |
 | `tryKeyboard` | [bool](#bool) |
 
+### Slack
+
+`slack://<CHANNEL-ID>/test.json?token=<YOUR-ACCESS-TOKEN>`
+
+#### Parameters
+
+The client supports the following query parameters (s. [Slack target](target_slack)):
+
+| Name | Type |
+| ---- | --------- |
+| `token` | string |
+
 ## Data types
 
 ### Bool
