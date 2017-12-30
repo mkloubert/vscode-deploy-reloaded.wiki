@@ -21,5 +21,5 @@ Defines one or more setting files to import.
 | Name | Description |
 | ---- | --------- |
 | `from` | The source (file) with the settings to import. Relative paths will be mapped to the current user's [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded`) or settings (`.vscode`) folder. |
-| `if` | [[(JavaScript) Code\|if]], which checks if omport entry should be used or not. |
+| `if` | [[(JavaScript) Code\|if]], which checks if import entry should be used or not. |
 | `platforms` | One or more platform names the entry is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform)
