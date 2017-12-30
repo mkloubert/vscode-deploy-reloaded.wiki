@@ -4,6 +4,8 @@
 
 Defines one or more setting files to import.
 
+Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or your `.vscode` folder.
+
 ```json
 {
     "deploy": {
