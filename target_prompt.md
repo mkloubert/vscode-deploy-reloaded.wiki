@@ -48,7 +48,7 @@ The following example lets the user input an username and password and writes th
 
 | Name | Description |
 | ---- | --------- |
-| `prompts`<sup>*</sup> | One or more [prompt entry](#prompts). This can also be a string, which contains a path or URI from where to download the entries from (relative and local paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder.). |
+| `prompts`<sup>*</sup> | One or more [prompt entry](#prompts). This can also be a string, which contains a path or URI from where to download the entries from (relative and local paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder). |
 | `targets` | One or more target name to deploy to. |
 
 <sup>* supports [[placeholders|values]]</sup>
