@@ -23,7 +23,7 @@ Deploys to a ZIP file.
 
 | Name | Description |
 | ---- | --------- |
-| `dir`<sup>*</sup> | The target directory of the new ZIP file. Default: `./out` |
+| `dir`<sup>*</sup> | The target directory of the new ZIP file. Relative paths will be mapped to the root directory of the underlying workspace. Default: `./out` |
 | `open` | Open file after is been created or not. Default: `(true)` |
 
 <sup>* supports [[placeholders|values]]</sup>
