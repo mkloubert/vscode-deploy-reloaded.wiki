@@ -112,7 +112,7 @@ Add the subsection `packages` and add one or more entry:
 | `deployOnSave` | Deploy a file of this package on save or not. s. [[Deploy on save\|deploy_on_save]] |
 | `description` | The description of the package. |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
-| `if` | One or more conditions (as JavaScript code) that defines if package is available or not, similar to  [[values\|values#code-]]. |
+| `if` | One or more [[conditions\|if]] (as JavaScript code) that defines if package is available or not, similar to  [[values\|values#code-]]. |
 | `name` | The name of the package. |
 | `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
 | `removeOnChange` | One or more files to delete if they are deleted locally. s. [[Remove on change\|remove_on_change]]. |
@@ -327,7 +327,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `encryptBy` | A custom algorithm to use for the encryption. Default: `aes-256-ctr` |
 | `encryptWith` | An optional password that is used to encrypt the data. |
 | `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
-| `if` | One or more conditions (as JavaScript code) that defines if target is available or not, similar to  [[values\|values#code-]]. |
+| `if` | One or more [[conditions\|if]] (as JavaScript code) that defines if target is available or not, similar to  [[values\|values#code-]]. |
 | `mappings` | The optional list of one or more [[folder mappings\|folder_mappings]]. |
 | `name` | The name of the target. |
 | `platforms` | One or more platform names the target is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
