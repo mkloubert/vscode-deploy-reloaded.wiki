@@ -28,7 +28,7 @@ Deploys via a JS script.
 | ---- | --------- |
 | `cache` | Load script from cache or not.  Default: `(false)` |
 | `options` | Optional value for the execution. |
-| `script`<sup>*</sup> | The script file to exeute. Relative path will use the settings folder (like `.vscode`) or the home directory as scopes. Default: `./deploy.js` |
+| `script`<sup>*</sup> | The script file to exeute. Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder. Default: `./deploy.js` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
