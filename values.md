@@ -150,11 +150,11 @@ In most cases, relative file paths will be mapped to the user's home directory (
 
 | Name | Description |
 | ---- | --------- |
-| `b64`,`base64` | [Base64](https://en.wikipedia.org/wiki/Base64)  |
-| `bin`,`binary`,`blob`,`buffer` | [Buffer](https://nodejs.org/api/buffer.html)  |
+| `b64`, `base64` | [Base64](https://en.wikipedia.org/wiki/Base64)  |
+| `bin`, `binary`,`blob`,`buffer` | [Buffer](https://nodejs.org/api/buffer.html)  |
 | `json` | Handle as [JSON](https://en.wikipedia.org/wiki/JSON) string  |
-| `str`,`string` | No conversion (string)  |
-| `template`,`tpl` | Handle as string with other placeholders |
+| `str`, `string` | No conversion (string)  |
+| `template`, `tpl` | Handle as string with other placeholders |
 
 ### static [[&uarr;](#table-of-contents)]
 
