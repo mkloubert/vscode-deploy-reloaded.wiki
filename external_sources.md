@@ -66,7 +66,7 @@ The client supports the following query parameters (s. [FTP target](target_ftp))
 
 ### SFTP
 
-`sftp://myUser:myPassword@example.com/test.json?readyTimeout=10000&tryKeyboard=true`
+`sftp://myUser:myPassword@example.com/subFolder/test.json?readyTimeout=10000&tryKeyboard=true`
 
 #### Parameters
 
