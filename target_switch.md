@@ -63,7 +63,7 @@ You can change the state of a switch by using the `Deploy Reloaded: Switches` (`
 
                 "button": {
                     "color": "#ffff00",
-                    "text": "${selectedSwitch}: ${selectedSwitchOption}",
+                    "text": "${switch}: ${switchOption}",
                     "tooltip": "Click here to change the current option of that switch..."
                 }
 
