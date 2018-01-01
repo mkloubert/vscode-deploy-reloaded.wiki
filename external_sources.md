@@ -38,7 +38,7 @@ The example downloads the data for `options` property of `My SFTP switch` target
 
 ### DropBox
 
-`dropbox:///myProject/test.json?accessToken=<YOUR-ACCESS-TOKEN>`
+`dropbox:///myProjectsSubFolder/test.json?accessToken=<YOUR-ACCESS-TOKEN>`
 
 #### Parameters
 
@@ -50,7 +50,7 @@ The client supports the following query parameters (s. [DropBox target](target_d
 
 ### FTP
 
-`ftp://myUser:myPassword@example.com/test.json?engine=jsftp`
+`ftp://myUser:myPassword@example.com/subFolder/test.json?engine=jsftp`
 
 #### Parameters
 
