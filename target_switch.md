@@ -17,7 +17,7 @@ You can change the state of a switch by using the `Deploy Reloaded: Switches` (`
                 "options": [
                     {
                         "name": "Server 1",
-                        "targets": "sftp1",
+                        "targets": [ "sftp1" ],
 
                         "isDefault": true
                     },
