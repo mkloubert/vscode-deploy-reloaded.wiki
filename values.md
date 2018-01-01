@@ -112,7 +112,7 @@ A value that accesses an environment variable.
 
 ### file [[&uarr;](#table-of-contents)]
 
-A value from a file.
+A value from a file as string.
 
 ```json
 {
@@ -140,7 +140,7 @@ A value from a file.
 | ---- | --------- |
 | `encoding` | The encoding to use for converting from binary data to string. Default: `utf8` |
 | `file`<sup>*</sup> | The path to the file to load. |
-| `format` | The target [&uarr;](#format-) to use. Default: `string` |
+| `format` | The target [format](#format-) to use. Default: `string` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
