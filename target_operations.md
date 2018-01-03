@@ -69,7 +69,7 @@ Executes a shell command inside the workspace.
                 "beforeDeploy": [
                     {
                         "type": "exec",
-                        "target": "npm install"
+                        "command": "npm install"
                     }
                 ]
             }
