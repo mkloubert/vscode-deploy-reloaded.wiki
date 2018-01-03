@@ -22,7 +22,7 @@ Defines one or more (JavaScript) code, which check for required things.
 
 ## Possible Values
 
-### Strings
+### String (code)
 
 Show an error message `(true)` and skip loading the configuration, when extension has not been found, or show a warning message instead `(false)`.
 
