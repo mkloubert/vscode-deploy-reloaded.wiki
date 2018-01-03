@@ -50,7 +50,7 @@ All values are octal!
     "deploy.reloaded": {
         "targets": [
             {
-                "name:" "MY_SFTP1",
+                "name:": "MY_SFTP1",
                 "type": "sftp",
 
                 "modes": {
@@ -60,7 +60,7 @@ All values are octal!
             },
 
             {
-                "name:" "MY_SFTP2",
+                "name:": "MY_SFTP2",
                 "type": "sftp",
 
                 "modes": 777
