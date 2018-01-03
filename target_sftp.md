@@ -30,6 +30,7 @@ Deploys to a SFTP server.
 | `hashAlgorithm`<sup>*</sup> | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
 | `hashes` | The optional list of one or more fingerprints, that are used to verify the host. If not defined any host will be accepted. |
 | `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` |
+| `modes` | Defines the [chmod](https://en.wikipedia.org/wiki/Chmod) access permission value for the targets files on server. s. [Modes for specific files](#modes-for-specific-files). |
 | `password` | The password. |
 | `port`<sup>*</sup> | The TCP port of the server. Default: `22` |
 | `privateKey`<sup>*</sup> | The path to the private key file, if authentification should be done via SSH key. Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder. |
@@ -39,6 +40,35 @@ Deploys to a SFTP server.
 | `user` | Username. Default: `anonymous` |
 
 <sup>* supports [[placeholders|values]]</sup>
+
+## Modes for specific files
+
+All values are [octal]()!
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "name:" "MY_SFTP1",
+                "type": "sftp",
+
+                "modes": {
+                    "/**/*.php": 666,
+                    "/**/*.txt": 777,
+                }
+            },
+
+            {
+                "name:" "MY_SFTP1",
+                "type": "sftp",
+
+                "modes": 777
+            }
+        ]
+    }
+}
+```
 
 ## Examples
 
