@@ -43,7 +43,7 @@ Deploys to a SFTP server.
 
 ## Modes for specific files
 
-All values are [octal]()!
+All values are octal!
 
 ```json
 {
@@ -60,7 +60,7 @@ All values are [octal]()!
             },
 
             {
-                "name:" "MY_SFTP1",
+                "name:" "MY_SFTP2",
                 "type": "sftp",
 
                 "modes": 777
