@@ -45,7 +45,7 @@ Show an error message `(true)` and skip loading the configuration, when extensio
             {
                 "name": "Check for hostname",
                 "condition": " 'my_host' === require('os').hostname() "
-            }
+            },
 
             {
                 "name": "Check for Linux",
