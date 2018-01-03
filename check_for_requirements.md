@@ -11,7 +11,7 @@ Defines one or more (JavaScript) code, which check for required things.
             " 'my_host' === require('os').hostname() ",
 
             {
-                "name": "Check for Linux"
+                "name": "Check for Linux",
                 "condition": " 'linux' === process.platform ",
                 "isMustHave": true
             }
@@ -43,12 +43,12 @@ Show an error message `(true)` and skip loading the configuration, when extensio
     "deploy.reloaded": {
         "checkForRequirements": [
             {
-                "name": "Check for hostname"
-                " 'my_host' === require('os').hostname() "
+                "name": "Check for hostname",
+                "condition": " 'my_host' === require('os').hostname() "
             }
 
             {
-                "name": "Check for Linux"
+                "name": "Check for Linux",
                 "condition": " 'linux' === process.platform ",
                 "isMustHave": true
             }
