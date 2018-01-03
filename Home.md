@@ -50,6 +50,7 @@ Add a `deploy.reloaded` section:
 
 | Name | Description |
 | ---- | --------- |
+| `clearOutputOnStartup` | One or more [requirements to check](check_for_requirements). |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
 | `commands` | A list of one or more script based [[commands\|commands]] to register to VS Code.  |
 | `deployOnChange` | Activate or deactivate [[deploy on change\|deploy_on_change]] for all [packages](#packages-). Default: `(true)` |
