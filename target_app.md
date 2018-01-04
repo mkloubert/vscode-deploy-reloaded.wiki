@@ -30,6 +30,9 @@ Runs a shell command, that is used for deployment.
 | `deleteFlag` | The optional operation flag argument, that the tells the command, that files should be deleted / uploaded. |
 | `deployFlag` | The optional operation flag argument, that the tells the command, that files should be deployed / uploaded. |
 | `fileSeparator`<sup>*</sup> | An expression that is used to concat a file list to one string. Default: `,` |
+| `input`<sup>*</sup> | The value for `stdin`. |
+| `inputIsScript` | If `(true)`: `input` is the path to a script that provides the value for `stdin`. Default: `(false)` |
+| `inputScriptOptions` | Options for the input script. |
 | `outDirectory`<sup>*</sup> | The custom output directory. |
 | `pathSeparator`<sup>*</sup> | A custom separator for the file paths. |
 | `prependFileList` | If `(true)`, the list of files will be added as first arguments. Otherwise it will be submitted as last arguments. Default: `(false)` |
