@@ -12,8 +12,26 @@ Runs a shell command, that is used for deployment.
                 "type": "app",
                 "name": "My App target",
 
-                "app": "./myDeployScript.sh",
-                "deployFlag": "--deploy"
+                "app": "myDeployScript.sh",
+
+                "deployFlag": "--deploy",
+                "pullFlag": "--pull",
+                "deleteFlag": "--delete",
+
+                "platforms": [ "linux", "darwin" ]
+            },
+
+            {
+                "type": "app",
+                "name": "My App target",
+
+                "app": "myDeployScript.cmd",
+
+                "deployFlag": "--deploy",
+                "pullFlag": "--pull",
+                "deleteFlag": "--delete",
+
+                "platforms": [ "win32" ]
             }
         ]
     }
