@@ -6,7 +6,7 @@ This page describes the supported operation types, which can be defined with `be
 
 ## Table of contents
 
-* [Operations][#operations-]
+* [Operations](#operations-)
   * [command](#command-)
   * [exec](#exec-)
   * [http](#http-)
