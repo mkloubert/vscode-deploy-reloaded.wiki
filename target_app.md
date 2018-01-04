@@ -60,7 +60,6 @@ Runs a shell command, that is used for deployment.
 | `submitFileList` | Submit file list or not. Default: `(true)` |
 | `usePlaceholders` | Use [placeholder](values) for arguments or not. Default: `(false)` |
 | `useRelativePaths` | Use relative file paths (if possible) or not. Default: `(false)` |
-| `wait` | Wait until execution has been finished. Has no effect, if `runInTerminal` is `(true)`. Default: `(true)` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
