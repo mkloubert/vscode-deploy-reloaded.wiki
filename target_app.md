@@ -87,6 +87,8 @@ exports.getArguments = function(args) {
 };
 ```
 
+`args` implements the [AppArgumentsScriptExecutionArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_plugins_app_.appargumentsscriptexecutionarguments.html) interface.
+
 ## Input scripts
 
 A script must provide a public / exported `getInput()` function:
@@ -98,3 +100,5 @@ exports.getInput = function(args) {
     // directly or as promise
 };
 ```
+
+`args` implements the [AppInputScriptExecutionArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_plugins_app_.appinputscriptexecutionarguments.html) interface.
