@@ -45,7 +45,7 @@ Runs a shell command, that is used for deployment.
 | `arguments`<sup>*</sup> | List of one or more arguments for the invokation or the path to a [script](#argument-scripts) that provides them. |
 | `asOneArgument` | Submit file list as one argument, separated by `fileSeparator`, or not. Default: `(false)` |
 | `cwd`<sup>*</sup> | The custom working directory. |
-| `deleteFlag` | The optional operation flag argument, that tells the command, that files should be deleted / uploaded. |
+| `deleteFlag` | The optional operation flag argument, that tells the command, that files should be deleted. |
 | `deployFlag` | The optional operation flag argument, that tells the command, that files should be deployed / uploaded. |
 | `dumpOutput` | Dump execution result to debug console (`CTRL + SHIFT + Y` or `CMD + SHIFT + Y`). Default: `(true)` |
 | `fileSeparator`<sup>*</sup> | An expression that is used to concat a file list to one string. Default: `,` |
