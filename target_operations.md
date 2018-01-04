@@ -380,3 +380,4 @@ Operations, which are stored in `prepare` setting of a target, are executed befo
 | Name | Description |
 | ---- | --------- |
 | `onlyWhen` | A list of one or more deploy events the entry is executed when. Possible values are: `delete`, `deploy` or `pull`. Default: `deploy` |
+| `reloadFileList` | Reload list of files or not. Default: `(true)` |
