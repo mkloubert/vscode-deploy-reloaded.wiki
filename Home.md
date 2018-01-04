@@ -57,6 +57,10 @@ Add a `deploy.reloaded` section:
 | `deployOnSave` | Activate or deactivate [[deploy on save\|deploy_on_save]] for all [packages](#packages-). Default: `(true)` |
 | `env` | [[Settings\|environment]] for the environment of the current process. |
 | `executeOnStartup` | One or more [shell commands](execute_on_startup), which should be run on startup. |
+| `fastCheckOnChange` | Value that indicates, if "fast file check" should be made for [deploy on change](deploy_on_change) in all packages by default. Default: `(false)` |
+| `fastCheckOnSave` | Value that indicates, if "fast file check" should be made for [deploy on save](deploy_on_save) in all packages by default. Default: `(false)` |
+| `fastCheckOnSync` | Value that indicates, if "fast file check" should be made for [sync when open](sync_when_open) in all packages by default. Default: `(false)` |. Default: `(false)` |
+| `fastFileCheck` | Value that indicates, to do a "fast file check" for any "auto deploy" settings in all packages by default. Default: `(false)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `ignore` | An optional list of one or more [glob](https://github.com/isaacs/node-glob) pattern for files that should ignored, even if they are trying to be deployed. |
 | `imports` | One or more [[external settings\|imports]] to import. |
@@ -113,6 +117,10 @@ Add the subsection `packages` and add one or more entry:
 | `deployOnChange` | One or more files to deploy if they change. s. [[Deploy on change\|deploy_on_change]] |
 | `deployOnSave` | Deploy a file of this package on save or not. s. [[Deploy on save\|deploy_on_save]] |
 | `description` | The description of the package. |
+| `fastCheckOnChange` | Value that indicates, if "fast file check" should be made for [deploy on change](deploy_on_change) in that package. Default: `(false)` |
+| `fastCheckOnSave` | Value that indicates, if "fast file check" should be made for [deploy on save](deploy_on_save) in that package. Default: `(false)` |
+| `fastCheckOnSync` | Value that indicates, if "fast file check" should be made for [sync when open](sync_when_open) in that package. Default: `(false)` |. Default: `(false)` |
+| `fastFileCheck` | Value that indicates, to do a "fast file check" for any "auto deploy" settings in that package by default. Default: `(false)` |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
 | `if` | One or more [[conditions\|if]] (as JavaScript code) that defines if package is available or not, similar to  [[values\|values#code-]]. |
 | `name` | The name of the package. |
