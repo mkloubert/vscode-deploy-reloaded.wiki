@@ -1,0 +1,39 @@
+[[Home]] >> [[Targets|Home#targets-]] >> app
+
+# App
+
+Runs a shell command, that is used for deployment.
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "app",
+                "name": "My App target",
+
+                "app": "./myDeployScript.sh",
+                "deployFlag": "--deploy"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `app`<sup>*</sup> | The (shell) command to execute. |
+| `appendOperationFlag` | If `(true)`, the deploy operation argument will be append as last execution argument, but before the file list. Otherwise it will be submitted as first argument. Default: `(false)` |
+| `arguments`<sup>*</sup> | One or more arguments for the invokation. |
+| `cwd`<sup>*</sup> | The custom working directory. |
+| `deployFlag` | The optional operation flag, that indicates if files should be deployed / uploaded. |
+| `outDirectory`<sup>*</sup> | The custom output directory. |
+| `pathSeparator`<sup>*</sup> | A custom separator for the file paths. |
+| `prependFileList` | If `(true)`, the list of files will be added as first arguments. Otherwise it will be submitted as last arguments. Default: `(false)` |
+| `runInTerminal` | Run in integrated terminal of the editor or not. Default: `(false)` |
+| `submitFileList` | Submit file list or not. Default: `(true)` |
+| `usePlaceholders` | Use [placeholder](values) for arguments or not. Default: `(false)` |
+| `useRelativePaths` | Use relative file paths (if possible) or not. Default: `(false)` |
+| `wait` | Wait until execution has been finished. Has no effect, if `runInTerminal` is `(true)`. Default: `(true)` |
+
+<sup>* supports [[placeholders|values]]</sup>
