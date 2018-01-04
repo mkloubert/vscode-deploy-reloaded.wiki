@@ -2,19 +2,21 @@
 
 # Operations
 
-This page describes the supported operation types, which can be defined with `beforeDelete`, `beforeDeploy`, `beforePull`, `deleted`, `deployed` and `pulled` properties inside a [[target|Home#targets-]].
+This page describes the supported operation types, which can be defined with `beforeDelete`, `beforeDeploy`, `beforePull`, `deleted`, `deployed`, `prepare` and `pulled` properties inside a [[target|Home#targets-]].
 
 ## Table of contents
 
-* [command](#command-)
-* [exec](#exec-)
-* [http](#http-)
-* [open](#open-)
-* [script](#script-)
-* [sql](#sql-)
-* [wait](#wait-)
+* [Operations][#operations-]
+  * [command](#command-)
+  * [exec](#exec-)
+  * [http](#http-)
+  * [open](#open-)
+  * [script](#script-)
+  * [sql](#sql-)
+  * [wait](#wait-)
+* [prepare](#prepare-)
 
-All operation types support the following settings:
+### Operations [[&uarr;](#table-of-contents)]
 
 | Name | Description |
 | ---- | --------- |
@@ -23,7 +25,7 @@ All operation types support the following settings:
 | `name` | The custom (display) name. |
 | `type` | The type. Default: `open` |
 
-### command [[&uarr;](#table-of-contents)]
+#### command [[&uarr;](#operations-)]
 
 Executes a Visual Studio Code command.
 
@@ -54,7 +56,7 @@ Executes a Visual Studio Code command.
 
 <sup>* supports [[placeholders|values]]</sup>
 
-### exec [[&uarr;](#table-of-contents)]
+#### exec [[&uarr;](#operations-)]
 
 Executes a shell command inside the workspace.
 
@@ -86,7 +88,7 @@ Executes a shell command inside the workspace.
 
 <sup>* supports [[placeholders|values]]</sup><br />
 
-### http [[&uarr;](#table-of-contents)]
+#### http [[&uarr;](#operations-)]
 
 Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request.
 
@@ -133,7 +135,7 @@ Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request
 <sup>* supports [[placeholders|values]], but only if script (`isBodyScript` = `(true)`)</sup><br />
 <sup>** supports [[placeholders|values]]</sup>
 
-#### Body scripts [[&uarr;](#http-)]
+##### Body scripts [[&uarr;](#http-)]
 
 A script file must have a public / exported `getBody()` function:
 
@@ -148,7 +150,7 @@ The `args` parameter uses the [HttpBodyModuleExecutionArguments](https://mkloube
 
 Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder.
 
-### open [[&uarr;](#table-of-contents)]
+#### open [[&uarr;](#operations-)]
 
 Opens a target, like an executable or a website.
 
@@ -197,7 +199,7 @@ Or shorter:
 }
 ```
 
-### script [[&uarr;](#table-of-contents)]
+#### script [[&uarr;](#operations-)]
 
 Runs a script from a file.
 
@@ -245,11 +247,11 @@ exports.execute = function(args) {
 }
 ```
 
-#### args
+##### args
 
 s. [ScriptTargetOperationExecutionArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_operations_script_.scripttargetoperationexecutionarguments.html)
 
-### sql [[&uarr;](#table-of-contents)]
+#### sql [[&uarr;](#operations-)]
 
 Executes SQL scripts.
 
@@ -290,16 +292,16 @@ Executes SQL scripts.
 | `options` | The [options](#options-) for the connection. |
 | `queries` | One or more query to invoke. |
 
-#### engine [[&uarr;](#sql-)]
+##### engine [[&uarr;](#sql-)]
 
 | Name | Description |
 | ---- | --------- |
 | `mysql` | MySQL |
 | `sql` | Microsoft SQL |
 
-#### options [[&uarr;](#sql-)]
+##### options [[&uarr;](#sql-)]
 
-#### MySQL [[&uarr;](#options-)]
+##### MySQL [[&uarr;](#options-)]
 
 | Name | Description |
 | ---- | --------- |
@@ -310,7 +312,7 @@ Executes SQL scripts.
 | `rejectUnauthorized` | Reject untrusted SSL connections or not. |
 | `user` | The username. Default: `root` |
 
-#### SQL (Microsoft SQL) [[&uarr;](#options-)]
+##### SQL (Microsoft SQL) [[&uarr;](#options-)]
 
 | Name | Description |
 | ---- | --------- |
@@ -322,7 +324,7 @@ Executes SQL scripts.
 | `password` | The password. |
 | `user` | The username. Default: `sa` |
 
-### wait [[&uarr;](#table-of-contents)]
+#### wait [[&uarr;](#operations-)]
 
 Waits a number of milliseconds, before the next operation is executed.
 
@@ -349,3 +351,32 @@ Waits a number of milliseconds, before the next operation is executed.
 | Name | Description |
 | ---- | --------- |
 | `time` | The number of milliseconds to wait before next operation is invoked. |
+
+### prepare [[&uarr;](#table-of-contents)]
+
+Operations, which are stored in `prepare` settings of a target, are executed, even if no file is going to be handled.
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "test",
+
+                "prepare": [
+                    {
+                        "type": "exec",
+                        "command": "node install",
+
+                        "onlyWhen": [ "deploy" ]
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `onlyWhen` | A list of one or more deploy events the entry is executed when. Possible values are: `delete`, `deploy` or `pull`. Default: `deploy` |
