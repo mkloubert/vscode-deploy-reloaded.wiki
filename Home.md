@@ -342,6 +342,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `mappings` | The optional list of one or more [[folder mappings\|folder_mappings]]. |
 | `name` | The name of the target. |
 | `platforms` | One or more platform names the target is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
+| `prepare` | List of [[operations\|target_operations#prepare-]] that should be invoked before the operations of `beforeDeploy` and even if no file is going to be handled. |
 | `pulled` | The [[operations\|target_operations]] that should be invoked AFTER ALL files have been pulled successfully. |
 | `showIf` | A list of one or more package names that indicates if that target is only shown in GUI if one of the package(s) has been selected. |
 | `transformer` | Path to a [script](data_transformers) which transforms data before it is deployed or after it has been pulled. |
