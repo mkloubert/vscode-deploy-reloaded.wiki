@@ -179,6 +179,7 @@ A target describes where a file or package should be transfered to.
 The extension supports the following target types:
 
 * [[Amazon AWS S3 buckets\|target_s3bucket]]
+* [[Apps or shell/batch scripts\|target_apps]]
 * [[Azure blob storages\|target_azureblob]]
 * [[Compiler\|target_compiler]]
 * [[DropBox\|target_dropbox]]
