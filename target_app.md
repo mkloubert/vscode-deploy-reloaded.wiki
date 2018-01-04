@@ -50,7 +50,7 @@ Runs a shell command, that is used for deployment.
 | `fileSeparator`<sup>*</sup> | An expression that is used to concat a file list to one string. Default: `,` |
 | `input`<sup>*</sup> | The value for `stdin`. |
 | `inputEncoding`<sup>*</sup> | The encoding for `stdin` to use. |
-| `inputIsScript` | If `(true)`: `input` is the path to a script that provides the value for `stdin`. Default: `(false)` |
+| `inputIsScript` | If `(true)`: `input` is the path to a [script](#input-scripts) that provides the value for `stdin`. Default: `(false)` |
 | `inputScriptOptions` | Options for the input script. |
 | `outDirectory`<sup>*</sup> | The custom output directory. |
 | `pathSeparator`<sup>*</sup> | A custom separator for the file paths. |
@@ -75,3 +75,15 @@ The following, and additional predefined [[placeholders|values]], can also be us
 | `operationFlag` | The value from `deleteFlag`, `deployFlag` or `pullFlag` setting. |
 | `outDirectory` | The value from `outDirectory` setting. |
 | `target` | The name of the target. |
+
+## Input scripts
+
+A script must provide a public / exported `getInput()` function:
+
+```javascript
+exports.getInput = function(args) {
+    // you can return the value for 'stdin'
+    // as string, Buffer or NodeJS stream
+    // directly or as promise
+};
+```
