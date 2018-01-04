@@ -43,7 +43,7 @@ Runs a shell command, that is used for deployment.
 | `app`<sup>*</sup> | The (shell) command to execute. |
 | `appendOperationFlag` | If `(true)`, the deploy operation argument will be append as last execution argument, but before the file list. Otherwise it will be submitted as first argument. Default: `(false)` |
 | `arguments`<sup>*</sup> | List of one or more arguments for the invokation or the path to a [script](#argument-scripts) that provides them. |
-| `asOneArgument` | Submit file list as one argument or not, separated by `fileSeparator` or not. Default: `(false)` |
+| `asOneArgument` | Submit file list as one argument, separated by `fileSeparator` or not. Default: `(false)` |
 | `cwd`<sup>*</sup> | The custom working directory. |
 | `deleteFlag` | The optional operation flag argument, that tells the command, that files should be deleted / uploaded. |
 | `deployFlag` | The optional operation flag argument, that tells the command, that files should be deployed / uploaded. |
