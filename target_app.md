@@ -26,10 +26,12 @@ Runs a shell command, that is used for deployment.
 | `appendOperationFlag` | If `(true)`, the deploy operation argument will be append as last execution argument, but before the file list. Otherwise it will be submitted as first argument. Default: `(false)` |
 | `arguments`<sup>*</sup> | One or more arguments for the invokation. |
 | `cwd`<sup>*</sup> | The custom working directory. |
-| `deployFlag` | The optional operation flag, that indicates if files should be deployed / uploaded. |
+| `deleteFlag` | The optional operation flag argument, that the tells the command, that files should be deleted / uploaded. |
+| `deployFlag` | The optional operation flag argument, that the tells the command, that files should be deployed / uploaded. |
 | `outDirectory`<sup>*</sup> | The custom output directory. |
 | `pathSeparator`<sup>*</sup> | A custom separator for the file paths. |
 | `prependFileList` | If `(true)`, the list of files will be added as first arguments. Otherwise it will be submitted as last arguments. Default: `(false)` |
+| `pullFlag` | The optional operation flag argument, that the tells the command, that files should be pulled / downloaded. |
 | `runInTerminal` | Run in integrated terminal of the editor or not. Default: `(false)` |
 | `submitFileList` | Submit file list or not. Default: `(true)` |
 | `usePlaceholders` | Use [placeholder](values) for arguments or not. Default: `(false)` |
