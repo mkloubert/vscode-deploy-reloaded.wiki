@@ -45,8 +45,8 @@ Runs a shell command, that is used for deployment.
 | `arguments`<sup>*</sup> | List of one or more arguments for the invokation or the path to a [script](#argument-scripts) that provides them. |
 | `asOneArgument` | Submit file list as one argument or not, separated by `fileSeparator` or not. Default: `(false)` |
 | `cwd`<sup>*</sup> | The custom working directory. |
-| `deleteFlag` | The optional operation flag argument, that the tells the command, that files should be deleted / uploaded. |
-| `deployFlag` | The optional operation flag argument, that the tells the command, that files should be deployed / uploaded. |
+| `deleteFlag` | The optional operation flag argument, that tells the command, that files should be deleted / uploaded. |
+| `deployFlag` | The optional operation flag argument, that tells the command, that files should be deployed / uploaded. |
 | `dumpOutput` | Dump execution result to debug console (`CTRL + SHIFT + Y` or `CMD + SHIFT + Y`). Default: `(true)` |
 | `fileSeparator`<sup>*</sup> | An expression that is used to concat a file list to one string. Default: `,` |
 | `input`<sup>*</sup> | The value for `stdin`. |
@@ -56,7 +56,7 @@ Runs a shell command, that is used for deployment.
 | `outDirectory`<sup>*</sup> | The custom output directory. |
 | `pathSeparator`<sup>*</sup> | A custom separator for the file paths. |
 | `prependFileList` | If `(true)`, the list of files will be added as first arguments. Otherwise it will be submitted as last arguments. Default: `(false)` |
-| `pullFlag` | The optional operation flag argument, that the tells the command, that files should be pulled / downloaded. |
+| `pullFlag` | The optional operation flag argument, that tells the command, that files should be pulled / downloaded. |
 | `runInTerminal` | Run in integrated terminal of the editor or not. Default: `(false)` |
 | `submitFileList` | Submit file list or not. Default: `(true)` |
 | `usePlaceholders` | Use [placeholder](values) for arguments or not. Default: `(false)` |
