@@ -354,7 +354,7 @@ Waits a number of milliseconds, before the next operation is executed.
 
 ### prepare [[&uarr;](#table-of-contents)]
 
-Operations, which are stored in `prepare` settings of a target, are executed, even if no file is going to be handled.
+Operations, which are stored in `prepare` setting of a target, are executed, even if no file is going to be handled.
 
 ```json
 {
