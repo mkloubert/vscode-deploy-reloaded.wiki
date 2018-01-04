@@ -47,6 +47,7 @@ Runs a shell command, that is used for deployment.
 | `cwd`<sup>*</sup> | The custom working directory. |
 | `deleteFlag` | The optional operation flag argument, that the tells the command, that files should be deleted / uploaded. |
 | `deployFlag` | The optional operation flag argument, that the tells the command, that files should be deployed / uploaded. |
+| `dumpOutput` | Dump execution result to debug console (`CTRL + SHIFT + Y` or `CMD + SHIFT + Y`). Default: `(true)` |
 | `fileSeparator`<sup>*</sup> | An expression that is used to concat a file list to one string. Default: `,` |
 | `input`<sup>*</sup> | The value for `stdin`. |
 | `inputEncoding`<sup>*</sup> | The encoding for `stdin` to use. |
