@@ -31,6 +31,7 @@ Runs a shell command, that is used for deployment.
 | `deployFlag` | The optional operation flag argument, that the tells the command, that files should be deployed / uploaded. |
 | `fileSeparator`<sup>*</sup> | An expression that is used to concat a file list to one string. Default: `,` |
 | `input`<sup>*</sup> | The value for `stdin`. |
+| `inputEncoding`<sup>*</sup> | The encoding for `stdin` to use. |
 | `inputIsScript` | If `(true)`: `input` is the path to a script that provides the value for `stdin`. Default: `(false)` |
 | `inputScriptOptions` | Options for the input script. |
 | `outDirectory`<sup>*</sup> | The custom output directory. |
