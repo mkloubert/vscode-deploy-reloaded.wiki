@@ -42,7 +42,7 @@ Runs a shell command, that is used for deployment.
 | ---- | --------- |
 | `app`<sup>*</sup> | The (shell) command to execute. |
 | `appendOperationFlag` | If `(true)`, the deploy operation argument will be append as last execution argument, but before the file list. Otherwise it will be submitted as first argument. Default: `(false)` |
-| `arguments`<sup>*</sup> | One or more arguments for the invokation. |
+| `arguments`<sup>*</sup> | List of one or more arguments for the invokation or the path to a [script](#argument-scripts) that provides them. |
 | `asOneArgument` | Submit file list as one argument or not, separated by `fileSeparator` or not. Default: `(false)` |
 | `cwd`<sup>*</sup> | The custom working directory. |
 | `deleteFlag` | The optional operation flag argument, that the tells the command, that files should be deleted / uploaded. |
@@ -75,6 +75,17 @@ The following, and additional predefined [[placeholders|values]], can also be us
 | `operationFlag` | The value from `deleteFlag`, `deployFlag` or `pullFlag` setting. |
 | `outDirectory` | The value from `outDirectory` setting. |
 | `target` | The name of the target. |
+
+## Argument scripts
+
+A script must provide a public / exported `getArguments()` function:
+
+```javascript
+exports.getArguments = function(args) {
+    // return an array of arguments
+    // directly or as promise
+};
+```
 
 ## Input scripts
 
