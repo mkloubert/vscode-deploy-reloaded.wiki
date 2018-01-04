@@ -1,6 +1,6 @@
 [[Home]] >> [[Targets|Home#targets-]] >> app
 
-# App
+# Apps or shell/batch scripts
 
 Runs a shell command, that is used for deployment.
 
