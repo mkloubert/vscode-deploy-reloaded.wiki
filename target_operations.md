@@ -84,7 +84,10 @@ Executes a shell command inside the workspace.
 | ---- | --------- |
 | `command`<sup>*</sup> | The (shell) command to execute. |
 | `cwd`<sup>*</sup> | The custom working directory for the execution. Relative paths will be mapped to the root directory of the underlying workspace. |
+| `maxBuffer` | Largest amount of data in bytes allowed on stdout or stderr. s. [NodeJS exec()](https://nodejs.org/api/child_process.html#child_process_child_process_exec_command_options_callback) |
 | `noPlaceHolders` | Do not use [[placeholders\|values]] in `command` property. Default: `(false)` |
+| `printOutput` | Print the result from stdout to output channel or not. Default: `(true)` |
+| `timeout` | Execution timeout. s. [NodeJS exec()](https://nodejs.org/api/child_process.html#child_process_child_process_exec_command_options_callback) |
 
 <sup>* supports [[placeholders|values]]</sup><br />
 
