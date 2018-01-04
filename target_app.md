@@ -46,7 +46,7 @@ Runs a shell command, that is used for deployment.
 
 <sup>* supports [[placeholders|values]]</sup>
 
-## Placeholders for arguments
+## Additional placeholders
 
 The following, and additional predefined [[placeholders|values]], can also be used in arguments, if `usePlaceholders` is `(true)`:
 
