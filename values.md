@@ -38,6 +38,7 @@ The extension provides the following pre-defined values:
 | ---- | --------- |
 | `cwd` | The current directory of the process. |
 | `EOL` | The string that represents an End-Of-Line. |
+| `extensionDir` | The path to the extension's subfolder `.vscode-deploy-reloaded` inside the user's [home directory](https://nodejs.org/api/os.html#os_os_homedir). |
 | `homeDir` | The home directory of the current user. |
 | `hostName` | The hostname of the running machine. |
 | `tempDir` | The path to the directory for the temporary files. |
