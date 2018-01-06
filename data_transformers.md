@@ -43,3 +43,29 @@ exports.transform = function(inputBuffer, context) {
 `context` argument implements [DataTransformerContext](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_transformers_.datatransformercontext.html) interface.
 
 Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder.
+
+## Sub contextes
+
+The [context](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_transformers_.datatransformercontext.html#context) property of [DataTransformerContext](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_transformers_.datatransformercontext.html) interface can contain one of the following sub contextes:
+
+### Deploy
+
+```javascript
+exports.transform = function(inputBuffer, context) {
+    // context.deployOperation => 1
+    // context.file            => path to local file
+    // context.remoteFile      => path of remote file
+    // context.target          => s. https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_.target.html
+};
+```
+
+### Pull
+
+```javascript
+exports.transform = function(inputBuffer, context) {
+    // context.deployOperation => 3
+    // context.file            => path to local file
+    // context.remoteFile      => path of remote file
+    // context.target          => s. https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_.target.html
+};
+```
