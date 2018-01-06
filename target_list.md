@@ -55,7 +55,7 @@ The following example opens a list of entries (`Directory 1` to `Directory 3`) a
 
 | Name | Description |
 | ---- | --------- |
-| `entries` | One or more [entry](#entries). This can also be a string, which contains a path or URI from where to load the entries from. Relative and local paths will be mapped to the current user's [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or settings (`.vscode`) folder. |
+| `entries` | One or more [entry](#entries). This can also be a string, which contains a path or URI from where to load the entries from (s. [external sources](external_sources)). Relative and local paths will be mapped to the current user's [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or settings (`.vscode`) folder. |
 | `targets` | One or more target (names) to deploy. |
 
 ## Entries
