@@ -44,7 +44,7 @@ exports.transform = function(inputBuffer, context) {
 
 Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder.
 
-## Sub contextes
+## Sub contexts
 
 The [context](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_transformers_.datatransformercontext.html#context) property of [DataTransformerContext](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_transformers_.datatransformercontext.html) interface can contain one of the following sub contextes:
 
