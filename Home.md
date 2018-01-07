@@ -205,25 +205,20 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 ```json
 {
-    "deploy": {
+    "deploy.reloaded": {
         "targets": [
             {
                 "type": "sftp",
                 "name": "My SFTP folder",
                 "description": "A SFTP folder",
 
-                "mappings": [
-                    {
-                        "source": "dir/of/files/that/should/be/mapped",
-                        "target": "dir/on/target"
-                    }
-                ],
-
                 "dir": "/my_package_files",
                 "host": "localhost", "port": 22,
                 "user": "tester", "password": "password",
 
-                "checkBeforeDeploy": true
+                "mappings": {
+                    "/dir/of/files/that/should/be/mapped/**/*": "dir/on/target"
+                }
             },
             {
                 "type": "ftp",
@@ -233,6 +228,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "dir": "/my_package_files",
                 "host": "localhost", "port": 21,
                 "user": "anonymous", "password": "",
+
                 "deployed": [
                     {
                         "type": "sql",
