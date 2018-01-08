@@ -99,8 +99,7 @@ Add the subsection `packages` and add one or more entry:
                 ],
                 "exclude": [
                     "tests/**"
-                ],
-                "deployOnSave": true
+                ]
             },
             {
                 "name": "Version 2.3.5 (anything)",
