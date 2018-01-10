@@ -37,6 +37,11 @@ The following example will also handle the changes between the commits `9abcdef`
 }
 ```
 
+## Behavior
+
+* if a deploy or pull operation is started, only the files that were added or modified in git will be handled 
+* if a delete operation is started, only the files that were removed in git will be handled
+
 ## Possible values
 
 ### As string
