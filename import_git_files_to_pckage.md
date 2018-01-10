@@ -70,6 +70,49 @@ You can define a branch or a hash, with the commit from where to import the file
 }
 ```
 
+#### 2 options
+
+You can ...
+
+* ... define a branch and a hash, with the commit from where to import the files from
+* ... or define a two hashes, with the commits from where to import the files from (`YOUNGEST_HASH:OLDEST_HASH`)
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "git": "MY_BRANCH:9abcdef",
+
+                // ...
+            },
+
+            {
+                "git": "9abcdef:fedcba9",
+
+                // ...
+            }
+        ]
+    }
+}
+```
+
+#### 3 options
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "git": "MY_BRANCH:9abcdef:fedcba9",
+
+                // ...
+            }
+        ]
+    }
+}
+```
+
 ### As object
 
 ```json
