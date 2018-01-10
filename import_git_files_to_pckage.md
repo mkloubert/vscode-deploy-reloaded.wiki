@@ -1,0 +1,91 @@
+[[Home]] >> [[Packages|Home#packages-]] >> Import git files to package
+
+# Import git files to package
+
+Import files from git commits into a package.
+
+The following example will also handle the changes between the commits `9abcdef` (youngest) and `fedcba9` (oldest) of the branch `v1.0.0`:
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "name": "Version 1.0.0",
+                
+                "git": {
+                    "branch": "v1.0.0",
+                    "from": "9abcdef",
+                    "to": "fedcba9"
+                },
+
+                "files": [
+                    "**/*.css",
+                    "**/*.js"
+                ],
+
+                "targets": [ "My ZIP target" ]
+            }
+        ],
+
+        "targets": [        
+            {
+                "name": "My ZIP target",
+                "type": "zip",
+
+                "dir": "E:/Projects/My Project/versions"
+            }
+        ]
+    }
+}
+```
+
+## Possible values
+
+### As string
+
+A string has the format: `OPTION_1[:OPTION_2[:OPTION_3]]`:
+
+#### 1 option
+
+You can define a branch or a hash, with the commit from where to import the files from:
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "git": "MY_BRANCH",
+
+                // ...
+            },
+
+            {
+                "git": "9abcdef",
+
+                // ...
+            }
+        ]
+    }
+}
+```
+
+### As object
+
+```json
+{
+    "deploy.reloaded": {
+        "packages": [
+            {
+                "git": {
+                    "branch": "v1.0.0",
+                    "from": "9abcdef",
+                    "to": "fedcba9"
+                },
+
+                // ...
+            }
+        ]
+    }
+}
+```
