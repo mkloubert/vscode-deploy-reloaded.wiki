@@ -55,7 +55,7 @@ You can define a branch or a hash, with the commit from where to import the file
     "deploy.reloaded": {
         "packages": [
             {
-                "git": "MY_BRANCH",
+                "git": "myBranch",
 
                 // ...
             },
@@ -82,7 +82,7 @@ You can ...
     "deploy.reloaded": {
         "packages": [
             {
-                "git": "MY_BRANCH:9abcdef",
+                "git": "myBranch:9abcdef",
 
                 // ...
             },
@@ -104,7 +104,7 @@ You can ...
     "deploy.reloaded": {
         "packages": [
             {
-                "git": "MY_BRANCH:9abcdef:fedcba9",
+                "git": "myBranch:9abcdef:fedcba9",
 
                 // ...
             }
@@ -132,3 +132,9 @@ You can ...
     }
 }
 ```
+
+| Name | Description |
+| ---- | --------- |
+| `branch` | The custom branch. Default: `master` |
+| `from` | The hash from where to start (youngest commit). Default: latest commit |
+| `to` | The hash where to stop (oldest commit). Default: Commit of `from` |
