@@ -1,8 +1,8 @@
-[[Home]] >> [[Packages|Home#packages-]] >> Import git files to package
+[[Home]] >> [[Packages|Home#packages-]] >> Import git files to packages
 
-# Import git files to package
+# Import git files to packages
 
-Import files from git commits into a package.
+Imports files from git commits into a packages.
 
 The following example will also handle the changes between the commits `9abcdef` (youngest) and `fedcba9` (oldest) of the branch `v1.0.0`:
 
