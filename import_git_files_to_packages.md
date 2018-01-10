@@ -139,4 +139,5 @@ You can ...
 | ---- | --------- |
 | `branch` | The custom branch. Default: `master` |
 | `from` | The hash from where to start (youngest commit). Default: latest commit |
+| `gitFilesOnly` | Only use files from git or not. Default: `(true)` |
 | `to` | The hash where to stop (oldest commit). Default: Commit of `from` |
