@@ -4,6 +4,8 @@
 
 Defines if files should be automatically removed on remote, when they are deleted inside the workspace.
 
+![Demo Auto remove on remote](https://raw.githubusercontent.com/mkloubert/vscode-deploy-reloaded/master/img/demo5.gif)
+
 ```json
 {
     "deploy.reloaded": {
