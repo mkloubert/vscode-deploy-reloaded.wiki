@@ -121,6 +121,7 @@ Add the subsection `packages` and add one or more entry:
 | `fastCheckOnSync` | Value that indicates, if "fast file check" should be made for [sync when open](sync_when_open) in that package. Default: `(false)` |. Default: `(false)` |
 | `fastFileCheck` | Value that indicates, to do a "fast file check" for any "auto deploy" settings in that package by default. Default: `(false)` |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
+| `git` | [Settings](import_git_files_to_packages) for importing files from git. |
 | `if` | One or more [[conditions\|if]] (as JavaScript code) that defines if package is available or not, similar to  [[values\|values#code-]]. |
 | `name` | The name of the package. |
 | `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
