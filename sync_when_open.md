@@ -4,6 +4,8 @@
 
 This feature synchronizes files from a remote [target](home#targets--) when opening in the editor automatically.
 
+![Demo Sync when open](https://raw.githubusercontent.com/mkloubert/vscode-deploy-reloaded/master/img/demo2.gif)
+
 This happens:
 
 * when the file can be downloaded from remote
