@@ -21,11 +21,6 @@ The following example will also handle the changes between the commits `9abcdef`
                     "to": "fedcba9"
                 },
 
-                "files": [
-                    "**/*.css",
-                    "**/*.js"
-                ],
-
                 "targets": [ "My ZIP target" ]
             }
         ],
@@ -138,6 +133,8 @@ You can ...
 | Name | Description |
 | ---- | --------- |
 | `branch` | The custom branch. Default: `master` |
+| `exclude` | git files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). If not defined, the `exclude` setting from underlying [package](https://github.com/mkloubert/vscode-deploy-reloaded/wiki#packages-) will be used. |
+| `files` | git files to include (s. [node-glob](https://github.com/isaacs/node-glob)). If not defined, the `files` setting from underlying [package](https://github.com/mkloubert/vscode-deploy-reloaded/wiki#packages-) will be used. |
 | `from` | The hash from where to start (youngest commit). Default: latest commit |
 | `gitFilesOnly` | Only use files from git or not. Default: `(true)` |
 | `to` | The hash where to stop (oldest commit). Default: Commit of `from` |
