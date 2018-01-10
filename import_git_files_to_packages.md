@@ -4,6 +4,8 @@
 
 Imports files from git commits into a packages.
 
+![Demo Import git files into package](https://raw.githubusercontent.com/mkloubert/vscode-deploy-reloaded/master/img/demo15.gif)
+
 The following example will also handle the changes between the commits `9abcdef` (youngest) and `fedcba9` (oldest) of the branch `v1.0.0`:
 
 ```json
