@@ -59,6 +59,6 @@ Show an error message `(true)` and skip loading the configuration, when extensio
 
 | Name | Description |
 | ---- | --------- |
-| `isMustHave` | Show an error message `(true)` and skip loading the configuration, if confition does not match, or show a warning message instead `(false)`. Default: `(false)` |
+| `isMustHave` | Show an error message `(true)` and skip loading the configuration, if condition does not match, or show a warning message instead `(false)`. Default: `(false)` |
 | `name` | The custom (display) name for the condition. |
 | `platforms` | One or more platform names the entry is for, s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
