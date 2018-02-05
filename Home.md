@@ -168,8 +168,10 @@ You are able to define status bar buttons for each of your packages by setting u
 | `enabled` | Enable button or not. Default: `(true)` |
 | `isRight` | Put button on the right side or not. Default: `(false)` |
 | `priority` | The priority. |
+| `showPrompt` | Ask before start deploy operation or not. Default: `(true)` |
 | `text`<sup>*</sup> | The custom display text. |
 | `tooltip`<sup>*</sup> | The custom tooltip text. |
+| `type` | The type of deploy operation. Possible values are: `delete`, `deploy` or `pull`. Default: `deploy` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
