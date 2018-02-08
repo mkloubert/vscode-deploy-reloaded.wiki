@@ -4,6 +4,7 @@
 
 1. [Settings](#settings--)
    * [Packages](#packages-)
+     * [Buttons](#buttons-)
    * [Targets](#targets-)
 
 ## Settings  [[&uarr;](#table-of-contents)]
