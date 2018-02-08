@@ -257,7 +257,7 @@ s. [ScriptTargetOperationExecutionArguments](https://mkloubert.github.io/vscode-
 
 #### slack [[&uarr;](#operations-)]
 
-Sends a notification to a [Slack](https://slack.com/) channel.
+Sends a notification to a one or more [Slack](https://slack.com/) channels.
 
 ```json
 {
