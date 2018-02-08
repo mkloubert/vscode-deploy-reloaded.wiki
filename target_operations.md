@@ -12,6 +12,7 @@ This page describes the supported operation types, which can be defined with `be
   * [http](#http-)
   * [open](#open-)
   * [script](#script-)
+  * [slack](#slack-)
   * [sql](#sql-)
   * [wait](#wait-)
 * [prepare](#prepare-)
@@ -253,6 +254,45 @@ exports.execute = function(args) {
 ##### args
 
 s. [ScriptTargetOperationExecutionArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_operations_script_.scripttargetoperationexecutionarguments.html)
+
+#### slack [[&uarr;](#operations-)]
+
+Sends a notification to a [Slack](https://slack.com/) channel.
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "name": "My FTP target",                
+                "type": "ftp",
+
+                "deployed": [
+                    {
+                        "type": "slack",
+                        
+                        "channels": [ "<ID-OF-A-CHANNEL>" ],
+                        "token": "<API-TOKEN>",
+                        
+                        "minimumNumberOfFiles": 2,
+                        
+                        "user": "mkloubert"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `channels`<sup>*</sup> | One or more channels to send notifications to. |
+| `minimumNumberOfFiles` | The minimum number of handled files before a notification is send. Default: `1` |
+| `token`<sup>*</sup> | The API token. |
+| `user`<sup>*</sup> | The optional username that sends the notifications. |
+
+<sup>* supports [[placeholders|values]]</sup><br />
 
 #### sql [[&uarr;](#operations-)]
 
