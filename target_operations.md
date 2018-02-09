@@ -7,6 +7,7 @@ This page describes the supported operation types, which can be defined with `be
 ## Table of contents
 
 * [Operations](#operations-)
+  * [cleanup](#cleanup-)
   * [command](#command-)
   * [exec](#exec-)
   * [http](#http-)
@@ -25,6 +26,41 @@ This page describes the supported operation types, which can be defined with `be
 | `ignoreIfFail` | Continue if execution fails or not. Default: `(false)` |
 | `name` | The custom (display) name. |
 | `type` | The type. Default: `open` |
+
+#### cleanup [[&uarr;](#operations-)]
+
+Executes a Visual Studio Code command.
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type": "cleanup",
+                        "dir": "./bin",
+                        "include": [ "**" ],
+                        "exclude": [ "**/*.log" ]
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `dir`<sup>*</sup> | The directory to cleanup. |
+| `exclude` | One or more patterns of files to exclude. |
+| `include` | One or more patterns of files to include. Default: `**` |
+| `recursive` | Cleanup recursively or not. Default: `(true)` |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 #### command [[&uarr;](#operations-)]
 
