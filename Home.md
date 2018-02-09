@@ -64,6 +64,8 @@ Add a `deploy.reloaded` section:
 | `fastFileCheck` | Value that indicates, to do a "fast file check" for any "auto deploy" settings in all packages by default. Default: `(false)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `ignore` | An optional list of one or more [glob](https://github.com/isaacs/node-glob) pattern for files that should ignored, even if they are trying to be deployed. |
+| `ignoreGitFolder` | Ignore `.git` folder by default or not. Default: `(true)` |
+| `ignoreSvnFolder` | Ignore `.svn` folder by default or not. Default: `(true)` |
 | `imports` | One or more [[external settings\|imports]] to import. |
 | `initBower` | Runs `bower install` inside the workspace folder on startup, if a `bower.json` file exists and NO `bower_components` sub folder has been found. Default: `(false)` |
 | `initComposer` | Runs `composer install` inside the workspace folder on startup, if a `composer.json` file exists and NO `vendor` sub folder has been found. Default: `(false)` |
