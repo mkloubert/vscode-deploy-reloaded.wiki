@@ -65,6 +65,7 @@ Add a `deploy.reloaded` section:
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `ignore` | An optional list of one or more [glob](https://github.com/isaacs/node-glob) pattern for files that should ignored, even if they are trying to be deployed. |
 | `ignoreGitFolder` | Ignore `.git` folder by default or not. Default: `(true)` |
+| `ignoreSettingsFolder` | Ignore `.vscode` folder by default or not. Default: `(true)` |
 | `ignoreSvnFolder` | Ignore `.svn` folder by default or not. Default: `(true)` |
 | `imports` | One or more [[external settings\|imports]] to import. |
 | `initBower` | Runs `bower install` inside the workspace folder on startup, if a `bower.json` file exists and NO `bower_components` sub folder has been found. Default: `(false)` |
