@@ -335,6 +335,8 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `beforeDelete` | List of [[operations\|target_operations]] that should be invoked BEFORE delete operation starts. |
 | `beforeDeploy` | List of [[operations\|target_operations]] that should be invoked BEFORE deployment starts. |
 | `beforePull` | List of [[operations\|target_operations]] that should be invoked BEFORE pull operation starts. |
+| `checkBeforeDeploy` | Check for newer files before a deploy operation starts or not. Default: `(false)` |
+| `checkBeforePull` | Check for older files before a pull operation starts or not. Default: `(false)` |
 | `deleted` | The [[operations\|target_operations]] that should be invoked AFTER ALL files have been deleted successfully. |
 | `deployed` | The [[operations\|target_operations]] that should be invoked AFTER ALL files have been deployed successfully. |
 | `description` | The description of the target. |
