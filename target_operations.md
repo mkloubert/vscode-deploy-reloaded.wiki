@@ -275,15 +275,12 @@ Runs a script from a file.
 A script looks like that:
 
 ```javascript
-exports.execute = function(args) {
+exports.execute = async function(args) {
     // do the MAGIC here
 
     // from the configuration example
     // above 'args.options' would contain
     // 5979 as value
-
-    // return NOTHING or a Promise
-    // to indicate an ASYNC execution
 }
 ```
 
