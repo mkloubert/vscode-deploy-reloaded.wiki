@@ -23,7 +23,7 @@ This is useful if you want to encrypt the data before it is send to a destinatio
 To do this, you have to create a JavaScript file, that has the following skeleton:
 
 ```javascript
-exports.transform = function(inputBuffer, context) {
+exports.transform = async function(inputBuffer, context) {
     if (0 == context.mode) {
         // restore "transformed" data
         // like decrypting
@@ -36,7 +36,6 @@ exports.transform = function(inputBuffer, context) {
 
     // you can return the new data as
     // buffer, string or stream
-    // directly or via a promise
 };
 ```
 
@@ -51,7 +50,7 @@ The [context](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_tra
 ### Deploy
 
 ```javascript
-exports.transform = function(inputBuffer, context) {
+exports.transform = async function(inputBuffer, context) {
     // context.deployOperation => 1
     // context.file            => path to local file
     // context.remoteFile      => path of remote file
@@ -62,7 +61,7 @@ exports.transform = function(inputBuffer, context) {
 ### Pull
 
 ```javascript
-exports.transform = function(inputBuffer, context) {
+exports.transform = async function(inputBuffer, context) {
     // context.deployOperation => 3
     // context.file            => path to local file
     // context.remoteFile      => path of remote file
