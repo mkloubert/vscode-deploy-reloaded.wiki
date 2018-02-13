@@ -71,6 +71,7 @@ Add a `deploy.reloaded` section:
 | `initBower` | Runs `bower install` inside the workspace folder on startup, if a `bower.json` file exists and NO `bower_components` sub folder has been found. Default: `(false)` |
 | `initComposer` | Runs `composer install` inside the workspace folder on startup, if a `composer.json` file exists and NO `vendor` sub folder has been found. Default: `(false)` |
 | `initNodeModules` | Runs `npm install` inside the workspace folder on startup, if a `package.json` file exists and NO `node_modules` sub folder has been found. Default: `(false)` |
+| `initYarn` | Runs `yarn install` (instead of `npm install`) inside the workspace folder on startup, if a `package.json` file exists and NO `node_modules` folder has been found. Default: `(false)` |
 | `language` | The custom ID of the language to use (e.g. `en`, `de`). |
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
