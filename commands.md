@@ -57,43 +57,31 @@ The following example will register the commands `mkloubert.mycommand` and `mklo
 ## Example
 
 ```javascript
-exports.execute = function(context) {
-    return new Promise(function(resolve, reject) {
-        try {
-            // s. https://code.visualstudio.com/Docs/extensionAPI/vscode-api
-            var vscode = context.require('vscode');
+exports.execute = async function(context) {
+    // s. https://code.visualstudio.com/Docs/extensionAPI/vscode-api
+    var vscode = context.require('vscode');
 
-            vscode.window.showInformationMessage('Hello, TM: ' + context.options.TM);
-            vscode.window.showInformationMessage('Hello, MK: ' + context.options.MK);
+    vscode.window.showInformationMessage('Hello, TM: ' + context.options.TM);
+    vscode.window.showInformationMessage('Hello, MK: ' + context.options.MK);
 
-            // this property can be used to store
-            // data for this command only
-            // 
-            // this data will be available at the next execution(s)
-            // while the current session
-            context.state = 22121986;
+    // this property can be used to store
+    // data for this command only
+    // 
+    // this data will be available at the next execution(s)
+    // while the current session
+    context.state = 22121986;
 
-            // this property can be used to store
-            // data for this command and all the others commands
-            // registrated by that extension
-            // 
-            // this data will be available at the next execution(s)
-            // while the current session
-            // 
-            // HINT: the 'globalState' itself cannot be changed, but its properties!
-            context.globalState.mycommand = 171081; 
+    // this property can be used to store
+    // data for this command and all the others commands
+    // registrated by that extension
+    // 
+    // this data will be available at the next execution(s)
+    // while the current session
+    // 
+    // HINT: the 'globalState' itself cannot be changed, but its properties!
+    context.globalState.mycommand = 171081; 
 
-            resolve(666);  // 666 is the optional
-                           // result of the command
-        }
-        catch (e) {
-            reject(e);
-        }
-    });
-
-    // you also can return the result
-    // directly instead of using a Promise
-    // if your command runs SYNC
+    return 666;
 }
 ```
 
