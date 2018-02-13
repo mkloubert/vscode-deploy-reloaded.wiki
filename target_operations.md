@@ -180,9 +180,8 @@ Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request
 A script file must have a public / exported `getBody()` function:
 
 ```javascript
-exports.getBody = function(args) {
+exports.getBody = async function(args) {
     // return a string or Buffer
-    // directly or as Promise (if async)
 }
 ```
 
