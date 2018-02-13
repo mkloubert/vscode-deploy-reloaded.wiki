@@ -81,9 +81,8 @@ The following, and additional predefined [[placeholders|values]], can also be us
 A script must provide a public / exported `getArguments()` function:
 
 ```javascript
-exports.getArguments = function(args) {
+exports.getArguments = async function(args) {
     // return an array of arguments
-    // directly or as promise
 };
 ```
 
@@ -94,10 +93,9 @@ exports.getArguments = function(args) {
 A script must provide a public / exported `getInput()` function:
 
 ```javascript
-exports.getInput = function(args) {
+exports.getInput = async function(args) {
     // you can return the value for 'stdin'
     // as string, Buffer or NodeJS stream
-    // directly or as promise
 };
 ```
 
