@@ -50,21 +50,21 @@ The [context](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_tra
 ### Deploy
 
 ```javascript
-exports.transform = async function(inputBuffer, context) {
-    // context.deployOperation => 1
-    // context.file            => path to local file
-    // context.remoteFile      => path of remote file
-    // context.target          => s. https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_.target.html
+exports.transform = async function(inputBuffer, transformerContext) {
+    // transformerContext.context.deployOperation => 1
+    // transformerContext.context.file            => path to local file
+    // transformerContext.context.remoteFile      => path of remote file
+    // transformerContext.context.target          => s. https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_.target.html
 };
 ```
 
 ### Pull
 
 ```javascript
-exports.transform = async function(inputBuffer, context) {
-    // context.deployOperation => 3
-    // context.file            => path to local file
-    // context.remoteFile      => path of remote file
-    // context.target          => s. https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_.target.html
+exports.transform = async function(inputBuffer, transformerContext) {
+    // transformerContext.context.deployOperation => 3
+    // transformerContext.context.file            => path to local file
+    // transformerContext.context.remoteFile      => path of remote file
+    // transformerContext.context.target          => s. https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_targets_.target.html
 };
 ```
