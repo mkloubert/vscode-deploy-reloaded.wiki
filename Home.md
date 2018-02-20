@@ -80,6 +80,7 @@ Add a `deploy.reloaded` section:
 | `requiredExtensions` | Defines one or more [required extensions](check_for_required_extensions). |
 | `runBuildTaskOnStartup` | Run build task on startup or define the wait time, in milliseconds, after the build task should be run after startup. Default: `(false)` |
 | `runGitPullOnStartup` | Run Git pull on startup or define the wait time, in milliseconds, after Git pull should be run after startup. Default: `(false)` |
+| `saveBeforeDeploy` | Indicates to save files automatically, before they are going to be deployed. Default: `(true)` |
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `syncWhenOpen` | Activates or deactivates "sync when open" feature. Default: `(true)` |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
