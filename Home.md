@@ -64,7 +64,7 @@ Add a `deploy.reloaded` section:
 | `fastCheckOnSync` | Value that indicates, if "fast file check" should be made for [sync when open](sync_when_open) in all packages by default. Default: `(false)` |. Default: `(false)` |
 | `fastFileCheck` | Value that indicates, to do a "fast file check" for any "auto deploy" settings in all packages by default. Default: `(false)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
-| `ignore` | An optional list of one or more [glob](https://github.com/isaacs/node-glob) pattern for files that should ignored, even if they are trying to be deployed. |
+| `ignore` | An optional list of one or more [glob](https://github.com/isaacs/node-glob) pattern for files that should ignored, even if they are trying to be deployed, s. [Ignore files](ignore_files). |
 | `ignoreGitFolder` | Ignore `.git` folder by default or not. Default: `(true)` |
 | `ignoreSettingsFolder` | Ignore `.vscode` folder by default or not. Default: `(true)` |
 | `ignoreSvnFolder` | Ignore `.svn` folder by default or not. Default: `(true)` |
