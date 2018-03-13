@@ -15,7 +15,7 @@ Additionally access is stricted to IP of `192.168.0.0/24` (IPv4) and `0:0:0:0:0:
         "proxies": {
             "8080": {
                 "name": "My proxy",
-                "description": "This proxy listens on port ${proxyPort}"
+                "description": "This proxy listens on port ${proxyPort}",
                 
                 "allowed": [
                     "0:0:0:0:0:FFFF:C0A8:0000/24",
