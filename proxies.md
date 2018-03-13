@@ -85,7 +85,7 @@ Defines the display text of the button.
 {
     "deploy.reloaded": {
         "proxies": {
-            "8080": {
+            "22": {
                 "name": "My proxy",
                 "button": "${proxyStateIcon} Proxy '${proxy}' @ port ${proxyPort}",
 
@@ -104,7 +104,7 @@ Indicates if a button should be enabled or not.
 {
     "deploy.reloaded": {
         "proxies": {
-            "8080": {
+            "22": {
                 "button": false,
 
                 // ...
