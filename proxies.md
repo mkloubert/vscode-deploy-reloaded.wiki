@@ -1,6 +1,6 @@
 [[Home]] >> [[Settings|Home#settings--]] >> Proxies
 
-# [!!!IN DEVELOPMENT!!!] Proxies
+# Proxies
 
 Defines one or more TCP proxies, which transfer data between two endpoints.
 
