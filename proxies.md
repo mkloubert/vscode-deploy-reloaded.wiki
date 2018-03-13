@@ -2,7 +2,7 @@
 
 # Proxies
 
-Defines one or more TCP proxies, which transfer data between two endpoints.
+You can define one or more TCP proxies, which transfer data between two endpoints.
 
 A scenario could be, that someone owns a VPN connection and wants to share it.
 
