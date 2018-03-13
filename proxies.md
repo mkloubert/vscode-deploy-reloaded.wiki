@@ -13,7 +13,7 @@ Additionally access is stricted to IP of `192.168.0.0/24` (IPv4) and `0:0:0:0:0:
 {
     "deploy.reloaded": {
         "proxies": {
-            "8080": {
+            "22": {
                 "name": "My proxy",
                 "description": "This proxy listens on port ${proxyPort}",
                 
@@ -22,7 +22,7 @@ Additionally access is stricted to IP of `192.168.0.0/24` (IPv4) and `0:0:0:0:0:
                     "192.168.0.0/24"
                 ],
                 
-                "destination": "example.com:80",
+                "destination": "example.com:22",
             }
         }
     }
@@ -33,13 +33,13 @@ Additionally access is stricted to IP of `192.168.0.0/24` (IPv4) and `0:0:0:0:0:
 
 ### Destination address (string)
 
-The following example will start a proxy at port `5979` and uses `example.com:80` as target address.
+The following example will start a proxy at port `21` and uses `example.com:21` as target address.
 
 ```json
 {
     "deploy.reloaded": {
         "proxies": {
-            "5979": "example.com:80"
+            "21": "example.com:21"
         }
     }
 }
@@ -47,13 +47,13 @@ The following example will start a proxy at port `5979` and uses `example.com:80
 
 ### Destination port on local machine (number)
 
-The following example will start a proxy at port `80` and transfers data between it and the service, which listens on port `8080` on the local machine.
+The following example will start a proxy at port `2222` and transfers data between it and the service, which listens on port `22` on the local machine.
 
 ```json
 {
     "deploy.reloaded": {
         "proxies": {
-            "80": 8080
+            "2222": 22
         }
     }
 }
@@ -88,6 +88,8 @@ Defines the display text of the button.
             "8080": {
                 "name": "My proxy",
                 "button": "${proxyStateIcon} Proxy '${proxy}' @ port ${proxyPort}",
+
+                // ...
             }
         }
     }
@@ -103,7 +105,9 @@ Indicates if a button should be enabled or not.
     "deploy.reloaded": {
         "proxies": {
             "8080": {
-                "button": false
+                "button": false,
+
+                // ...
             }
         }
     }
@@ -142,8 +146,8 @@ The following [[placeholders|values]] are also supported:
 {
     "deploy.reloaded": {
         "proxies": {
-            "80": {
-                "destination": 8081
+            "2121": {
+                "destination": 21
             }
         }
     }
@@ -156,7 +160,7 @@ The following [[placeholders|values]] are also supported:
 {
     "deploy.reloaded": {
         "proxies": {
-            "23979": {
+            "22": {
                 "destination": "example.com:${proxyPort}"
             }
         }
@@ -176,10 +180,10 @@ The following [[placeholders|values]] are also supported:
 {
     "deploy.reloaded": {
         "proxies": {
-            "23979": {
+            "2222": {
                 "destination": {
                     "address": "example.com",
-                    "port": 5979
+                    "port": 22
                 }
             }
         }
