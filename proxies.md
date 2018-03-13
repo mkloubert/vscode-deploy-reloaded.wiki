@@ -114,16 +114,6 @@ Indicates if a button should be enabled or not.
 }
 ```
 
-##### Additional values
-
-The following [[placeholders|values]] are also supported:
-
-| Name | Description |
-| ---- | --------- |
-| `proxy` | The display name of the underlying proxy. |
-| `proxyPort` | The TCP port the proxy listens on. |
-| `proxyStateIcon` | The state icon. Can be `$(triangle-right)` (running) or `$(primitive-square)` (not running). |
-
 ##### As object
 
 | Name | Description |
@@ -137,6 +127,16 @@ The following [[placeholders|values]] are also supported:
 | `tooltip`<sup>*</sup> | The custom tooltip text. |
 
 <sup>* supports [[placeholders|values]]</sup>
+
+##### Additional values
+
+The following [[placeholders|values]] are also supported:
+
+| Name | Description |
+| ---- | --------- |
+| `proxy` | The display name of the underlying proxy. |
+| `proxyPort` | The TCP port the proxy listens on. |
+| `proxyStateIcon` | The state icon. Can be `$(triangle-right)` (running) or `$(primitive-square)` (not running). |
 
 #### Destination
 
