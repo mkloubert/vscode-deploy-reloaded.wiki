@@ -77,14 +77,47 @@ The following example will start a proxy at port `80` and transfers data between
 
 #### Buttons
 
+##### As text (string)
+
+Defines the display text of the button.
+
+```json
+{
+    "deploy.reloaded": {
+        "proxies": {
+            "8080": {
+                "name": "My proxy",
+                "button": "Proxy '${proxy}' runs on port ${proxyPort}",
+            }
+        }
+    }
+}
+```
+
+##### As boolean
+
+Indicates if a button should be enabled or not.
+
+```json
+{
+    "deploy.reloaded": {
+        "proxies": {
+            "8080": {
+                "button": false
+            }
+        }
+    }
+}
+```
+
+##### As object
+
 | Name | Description |
 | ---- | --------- |
 | `color` | The custom (text) color when the proxy is running. |
-| `command` | The custom ID for the underlying command. |
 | `enabled` | Enable button or not. Default: `(true)` |
 | `isRight` | Put button on the right side or not. Default: `(false)` |
 | `priority` | The priority. |
-(https://github.com/mkloubert/vscode-deploy-reloaded/wiki#packages-) are used. |
 | `stopColor` | The custom (text) color when the proxy is NOT running. |
 | `text`<sup>*</sup> | The custom display text. |
 | `tooltip`<sup>*</sup> | The custom tooltip text. |
