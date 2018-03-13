@@ -157,7 +157,7 @@ The following [[placeholders|values]] are also supported:
     "deploy.reloaded": {
         "proxies": {
             "23979": {
-                "destination": "example.com:5979"
+                "destination": "example.com:${proxyPort}"
             }
         }
     }
