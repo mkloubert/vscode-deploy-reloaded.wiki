@@ -76,6 +76,7 @@ Add a `deploy.reloaded` section:
 | `language` | The custom ID of the language to use (e.g. `en`, `de`). |
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
+| `proxies` | Defines one or more [TCP proxies](proxies). |
 | `removeOnChange` | Activate or deactivate [[remove on change\|remove_on_change]] for all packages. Default: `(true)` |
 | `requiredExtensions` | Defines one or more [required extensions](check_for_required_extensions). |
 | `runBuildTaskOnStartup` | Run build task on startup or define the wait time, in milliseconds, after the build task should be run after startup. Default: `(false)` |
