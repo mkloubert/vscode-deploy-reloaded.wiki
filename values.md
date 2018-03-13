@@ -117,7 +117,7 @@ A value from a file as string.
 
 ```json
 {
-    "deploy": {
+    "deploy.reloaded": {
         "values": {
             "outputDir": {
                 "type": "file",
