@@ -87,7 +87,7 @@ Defines the display text of the button.
         "proxies": {
             "8080": {
                 "name": "My proxy",
-                "button": "Proxy '${proxy}' runs on port ${proxyPort}",
+                "button": "${proxyStateIcon} Proxy '${proxy}' @ port ${proxyPort}",
             }
         }
     }
@@ -109,6 +109,16 @@ Indicates if a button should be enabled or not.
     }
 }
 ```
+
+##### Additional values
+
+The following [[placeholders|values]] are also supported:
+
+| Name | Description |
+| ---- | --------- |
+| `proxy` | The display name of the underlying proxy. |
+| `proxyPort` | The TCP port the proxy listens on. |
+| `proxyStateIcon` | The state icon. Can be `$(triangle-right)` (running) or `$(primitive-square)` (not running). |
 
 ##### As object
 
@@ -170,3 +180,11 @@ Indicates if a button should be enabled or not.
     }
 }
 ```
+
+#### Additional values
+
+The following [[placeholders|values]] are also supported for `name` and `description`, e.g.:
+
+| Name | Description |
+| ---- | --------- |
+| `proxyPort` | The TCP port the proxy listens on. |
