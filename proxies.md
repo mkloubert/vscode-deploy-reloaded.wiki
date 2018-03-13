@@ -68,7 +68,7 @@ The following example will start a proxy at port `80` and transfers data between
 | `button` | Settings for a [button](#buttons-). Default: `(true)` |
 | `debug` | Enable logging or not. Default: `(false)` |
 | `description`<sup>*</sup> | A description for the proxy. |
-| `destination` | The [destination](#destination-). |
+| `destination`<sup>*</sup> | The [destination](#destination-). |
 | `if` | One or more [[conditions\|if]] (as JavaScript code) that defines if proxy is available or not, similar to  [[values\|values#code-]]. |
 | `name`<sup>*</sup> | The (display) name of the proxy. |
 | `platforms` | One or more platform names the proxy is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
@@ -163,6 +163,12 @@ The following [[placeholders|values]] are also supported:
     }
 }
 ```
+
+The following [[placeholders|values]] are also supported:
+
+| Name | Description |
+| ---- | --------- |
+| `proxyPort` | The TCP port the proxy listens on. |
 
 ##### As object
 
