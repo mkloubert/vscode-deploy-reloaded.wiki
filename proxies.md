@@ -66,7 +66,7 @@ The following example will start a proxy at port `80` and transfers data between
 | `allowed` | One or more allowed IPs in [CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) format. Default: All IPs are allowed. |
 | `autoStart` | Run proxy on startup. Default: `(true)` |
 | `button` | Settings for a [button](#buttons). Default: `(true)` |
-| `debug` | Enable logging or not. Default: `(false)` |
+| `debug` | Enable logging or not (s. `.vscode-deploy-reloaded` sub folder inside the user's home directory). Default: `(false)` |
 | `description`<sup>*</sup> | A description for the proxy. |
 | `destination`<sup>*</sup> | The [destination](#destination). |
 | `if` | One or more [[conditions\|if]] (as JavaScript code) that defines if proxy is available or not, similar to  [[values\|values#code-]]. |
