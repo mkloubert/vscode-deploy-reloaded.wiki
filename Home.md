@@ -82,6 +82,8 @@ Add a `deploy.reloaded` section:
 | `runBuildTaskOnStartup` | Run build task on startup or define the wait time, in milliseconds, after the build task should be run after startup. Default: `(false)` |
 | `runGitPullOnStartup` | Run Git pull on startup or define the wait time, in milliseconds, after Git pull should be run after startup. Default: `(false)` |
 | `saveBeforeDeploy` | Indicates to save files automatically, before they are going to be deployed. Default: `(true)` |
+| `showPopupOnSuccess` | Show a popup after a successfull deploy operation or not. This requires to set up `showPopupWhenFinished` setting. Default: `(true)` |
+| `showPopupWhenFinished` | Shows a popup when a deploy operation has been finished. This can be a boolean value that indicates if a popup should be shown, when at least 2 files have been handled, or a number which defines the minimum number of handled files, before a popup is shown. Default: `(false)` |
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `syncWhenOpen` | Activates or deactivates "sync when open" feature. Default: `(true)` |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
