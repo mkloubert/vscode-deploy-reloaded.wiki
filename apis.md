@@ -37,7 +37,7 @@ A list of endpoints (with examples) can be found [here](#endpoints).
 | `name`<sup>*</sup> | A (display) name for the host. |
 | `realm`<sup>*</sup> | The custom name of the real for basic authentification. Default: `vscode-deploy-reloaded API` |
 | `ssl` | Settings for [secure HTTP](#ssl). |
-| `users`<sup>*</sup> | One or more [user](#user) to define. |
+| `users` | One or more [user](#user) to define. |
 
 <sup>* supports [[placeholders|values]]</sup>
 
