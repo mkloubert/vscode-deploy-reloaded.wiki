@@ -103,7 +103,7 @@ GET /api HTTP/1.1
 Host: localhost
 ```
 
-##### Possible reponse
+#### Possible reponse
 
 ```http
 HTTP/1.1 200 OK
@@ -147,7 +147,7 @@ GET /api/commands HTTP/1.1
 Host: localhost
 ```
 
-##### Possible reponse
+#### Possible reponse
 
 ```http
 HTTP/1.1 200 OK
@@ -179,7 +179,7 @@ GET /api/commands/editor.action.selectAll HTTP/1.1
 Host: localhost
 ```
 
-##### Possible reponse
+#### Possible reponse
 
 ```http
 HTTP/1.1 204 No Content
@@ -199,7 +199,7 @@ GET /api/editors HTTP/1.1
 Host: localhost
 ```
 
-##### Possible reponse
+#### Possible reponse
 
 ```http
 HTTP/1.1 200 OK
@@ -248,7 +248,7 @@ GET /api/editors/0 HTTP/1.1
 Host: localhost
 ```
 
-##### Possible reponse
+#### Possible reponse
 
 ```http
 HTTP/1.1 200 OK
@@ -295,7 +295,7 @@ GET /api/editors/0/content HTTP/1.1
 Host: localhost
 ```
 
-##### Possible reponse
+#### Possible reponse
 
 ```http
 HTTP/1.1 200 OK
@@ -320,7 +320,7 @@ GET /api/extensions HTTP/1.1
 Host: localhost
 ```
 
-##### Possible reponse
+#### Possible reponse
 
 ```http
 HTTP/1.1 200 OK
