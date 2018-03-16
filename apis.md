@@ -218,7 +218,11 @@ Connection: keep-alive
       "index": 0,
       "isActive": true,
       "document": {
-        "eol": "\n",
+        "eol": "\r\n",
+        "file": {
+          "name": "ltotm.txt",
+          "path": "c:\\my-project"
+        },
         "isDirty": false,
         "language": "jsonc",
         "lines": 39,
@@ -263,6 +267,10 @@ Connection: keep-alive
     "isActive": true,
     "document": {
       "eol": "\n",
+      "file": {
+          "name": "ltotm.txt",
+          "path": "/home/mkloubert/my-project"
+      },
       "isDirty": false,
       "language": "jsonc",
       "lines": 39,
