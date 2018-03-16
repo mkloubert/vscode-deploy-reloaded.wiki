@@ -309,6 +309,48 @@ Connection: keep-alive
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
 ```
 
+### [GET] /api/extensions
+
+Returns a list of all extensions.
+
+#### Request
+
+```http
+GET /api/extensions HTTP/1.1
+Host: localhost
+```
+
+##### Possible reponse
+
+```http
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-type: application/json; charset=utf-8
+Content-Length: 11790
+Date: Wed, 5 Sep 1979 23:09:00 GMT
+Connection: keep-alive
+
+{
+  "success": true,
+  "code": 0,
+  "message": "OK",
+  "data": [
+    {
+      "id": "bmewburn.vscode-intelephense-client",
+      "index": 0,
+      "isActive": false,
+      "path": "C:\\Users\\houbi\\.vscode\\extensions\\bmewburn.vscode-intelephense-client-0.8.8"
+    },
+    {
+      "id": "christian-kohler.path-intellisense",
+      "index": 1,
+      "isActive": true,
+      "path": "C:\\Users\\houbi\\.vscode\\extensions\\christian-kohler.path-intellisense-1.4.2"
+    }
+  ]
+}
+```
+
 ### [POST] /api/messages
 
 Shows a popup in the remote editor.
