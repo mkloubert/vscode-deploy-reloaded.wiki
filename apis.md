@@ -168,6 +168,26 @@ Connection: keep-alive
 }
 ```
 
+### [POST] /api/commands/:command
+
+Executes a command.
+
+#### Request
+
+```http
+GET /api/commands/editor.action.selectAll HTTP/1.1
+Host: localhost
+```
+
+##### Possible reponse
+
+```http
+HTTP/1.1 204 No Content
+X-Powered-By: Express
+Date: Wed, 5 Sep 1979 23:09:00 GMT
+Connection: keep-alive
+```
+
 ### [GET] /api/editors
 
 Returns a list of all editors.
