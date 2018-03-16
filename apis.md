@@ -1,6 +1,94 @@
 [[Home]] >> [[Settings|Home#settings--]] >> APIs
 
-# [!!!IN DEVELOPMENT!!!] APIs
+# APIs
+
+The extension can run one more REST API hosts.
+
+This can be useful, if something should control an editor from remote, e.g. a build operation, which runs on a server, shows a popup, when its done.
+
+A list of endpoints (with examples) can be found [here](#endpoints).
+
+```json
+{
+    "deploy.reloaded": {
+        "apis": {
+            "80": {
+                "allowed": [
+                    "192.168.0.0/24",
+                    "0:0:0:0:0:ffff:c0a8:0/24"
+                ],
+
+                "users": {
+                    "mkloubert": "P@ssword123!"
+                }
+            }
+        }
+    }
+}
+```
+
+## Settings
+
+| Name | Description |
+| ---- | --------- |
+| `allowed` | One or more allowed IP addresses in [CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) format. |
+| `autoStart` | Auto start host or not. Default: `(true)` |
+| `realm` | The custom name of the real for basic authentification. Default: `vscode-deploy-reloaded API` |
+| `ssl` | Settings for [secure HTTP](#ssl). |
+| `users` | One or more [user](#user) to define. |
+
+### SSL
+
+```json
+{
+    "deploy.reloaded": {
+        "apis": {
+            "443": {
+                "ssl": {
+                    "cert": "./cert.pem",
+                    "key": "./key.pem"
+                }
+            }
+        }
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `ca`<sup>*</sup> | The path to the ca file. |
+| `cert`<sup>*</sup> | The path to the file of the certificate. |
+| `key`<sup>*</sup> | The path to the key file. |
+| `passphrase` | The required password for the key file. |
+| `rejectUnauthorized` | Request unauthorized or not. Default: `(true)` |
+
+<sup>* supports [[placeholders|values]]</sup>
+
+Relative paths are mapped to the `.vscode` folder or the sub folder `.vscode-deploy-reloaded` inside the user's home directory.
+
+### Users
+
+```json
+{
+    "deploy.reloaded": {
+        "apis": {
+            "443": {
+                "users": {
+                    "mk": "P@assword!123",
+                    "tm": {
+                        "password": "@notherPassword123!"
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `isActive` | Is user active or not. Default: `(true)` |
+| `password` | The password to use. |
 
 ## Endpoints
 
