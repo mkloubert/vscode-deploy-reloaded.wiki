@@ -110,7 +110,7 @@ HTTP/1.1 200 OK
 X-Powered-By: Express
 Content-type: application/json; charset=utf-8
 Content-Length: 324
-Date: Fri, 16 Mar 2018 06:03:20 GMT
+Date: Wed, 5 Sep 1979 23:09:00 GMT
 Connection: keep-alive
 
 {
@@ -136,6 +136,38 @@ Connection: keep-alive
 }
 ```
 
+### [GET] /api/commands
+
+Returns a list of all commands.
+
+#### Request
+
+```http
+GET /api/commands HTTP/1.1
+Host: localhost
+```
+
+##### Possible reponse
+
+```http
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-type: application/json; charset=utf-8
+Content-Length: 120
+Date: Wed, 5 Sep 1979 23:09:00 GMT
+Connection: keep-alive
+
+{
+  "success": true,
+  "code": 0,
+  "message": "OK",
+  "data": [
+    "editor.action.selectAll",
+    "git.pull"    
+  ]
+}
+```
+
 ### [GET] /api/editors
 
 Returns a list of all editors.
@@ -154,7 +186,7 @@ HTTP/1.1 200 OK
 X-Powered-By: Express
 Content-type: application/json; charset=utf-8
 Content-Length: 233
-Date: Fri, 16 Mar 2018 06:07:30 GMT
+Date: Wed, 5 Sep 1979 23:09:00 GMT
 Connection: keep-alive
 
 {
@@ -199,7 +231,7 @@ HTTP/1.1 200 OK
 X-Powered-By: Express
 Content-type: application/json; charset=utf-8
 Content-Length: 231
-Date: Fri, 16 Mar 2018 06:09:23 GMT
+Date: Wed, 5 Sep 1979 23:09:00 GMT
 Connection: keep-alive
 
 {
@@ -243,7 +275,7 @@ X-Powered-By: Express
 Content-type: text/plain; charset=utf-8
 X-Vscode-Deploy-Reloaded-Lang: plaintext
 Content-Length: 889
-Date: Fri, 16 Mar 2018 06:18:44 GMT
+Date: Wed, 5 Sep 1979 23:09:00 GMT
 Connection: keep-alive
 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
@@ -276,6 +308,6 @@ Possible values for `type`, which is optional, are:
 ```http
 HTTP/1.1 204 No Content
 X-Powered-By: Express
-Date: Fri, 16 Mar 2018 06:24:02 GMT
+Date: Wed, 5 Sep 1979 23:09:00 GMT
 Connection: keep-alive
 ```
