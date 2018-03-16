@@ -31,7 +31,7 @@ A list of endpoints (with examples) can be found [here](#endpoints).
 
 | Name | Description |
 | ---- | --------- |
-| `allowed`<sup>*</sup> | One or more allowed IP addresses in [CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) format. |
+| `allowed` | One or more allowed IP addresses in [CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) format. |
 | `autoStart` | Auto start host or not. Default: `(true)` |
 | `description`<sup>*</sup> | A description for the host. |
 | `name`<sup>*</sup> | A (display) name for the host. |
