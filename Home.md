@@ -52,6 +52,7 @@ Add a `deploy.reloaded` section:
 | Name | Description |
 | ---- | --------- |
 | `alwaysShowWorkspaceSelector` | Always show workspace button, even if there is only one workspace open or not. Default: `(false)` |
+| `apis` | Defines one or more [API hosts](apis), which can control the editor. |
 | `checkForRequirements` | One or more [requirements to check](check_for_requirements). |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
 | `commands` | A list of one or more script based [[commands\|commands]] to register to VS Code.  |
