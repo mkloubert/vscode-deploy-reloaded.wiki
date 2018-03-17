@@ -449,9 +449,14 @@ Opens a new tab of a parsed [Markdown](https://www.npmjs.com/package/marked) doc
 POST /api/markdown HTTP/1.1
 Host: localhost
 
-# Header 1
+{
+    "title": "My Document",
+    "content: "# Header 1\n\nLorem ipsum",
 
-Lorem ipsum
+    "options": {
+        "css": "body { background-color: red; }"
+    }
+}
 ```
 
 #### Reponse
