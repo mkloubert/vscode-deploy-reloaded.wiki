@@ -469,3 +469,25 @@ X-Powered-By: Express
 Date: Wed, 5 Sep 1979 23:09:00 GMT
 Connection: keep-alive
 ```
+
+### [PUT] /api/output
+
+Writes text to the output channel of the extension.
+
+#### Request
+
+```http
+PUT /api/messages HTTP/1.1
+Host: localhost
+
+Lorem ipsum
+```
+
+#### Response
+
+```http
+HTTP/1.1 204 No Content
+X-Powered-By: Express
+Date: Wed, 5 Sep 1979 23:09:00 GMT
+Connection: keep-alive
+```
