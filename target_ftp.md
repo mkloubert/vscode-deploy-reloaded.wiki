@@ -33,6 +33,8 @@ Deploys to a FTP server.
 
 | Name | Description | Supported engine(s) |
 | ---- | --------- |:---------:|
+| `alwaysAskForPassword` | Always ask for password and do not cache, if no password is defined. Default: `(false)` |
+| `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
 | `dir`<sup>*</sup> | The remote directory on the server. Default: `/` | _(all)_ |
 | `engine`<sup>*</sup> | Engine to use. Possible values are [ftp](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `jsftp` | _(all)_ |
 | `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` | _(all)_ |
