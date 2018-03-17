@@ -477,7 +477,7 @@ Writes text to the output channel of the extension.
 #### Request
 
 ```http
-PUT /api/messages HTTP/1.1
+PUT /api/output HTTP/1.1
 Host: localhost
 
 Lorem ipsum
