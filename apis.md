@@ -451,7 +451,7 @@ Host: localhost
 
 {
     "title": "My Document",
-    "content: "# Header 1\n\nLorem ipsum",
+    "content": "# Header 1\n\nLorem ipsum",
 
     "options": {
         "css": "body { background-color: red; }"
