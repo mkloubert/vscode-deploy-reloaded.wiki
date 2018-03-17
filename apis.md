@@ -228,6 +228,7 @@ Connection: keep-alive
           "path": "c:\\my-project"
         },
         "isDirty": false,
+        "isUntitled": false,
         "language": "jsonc",
         "lines": 39,
         "resources": {
@@ -238,6 +239,55 @@ Connection: keep-alive
       }
     }
   ]
+}
+```
+
+### [POST] /api/editors
+
+Opens a new text editor (with content).
+
+#### Request
+
+```http
+POST /api/editors HTTP/1.1
+Host: localhost
+
+Lorem ipsum
+```
+
+#### Possible reponse
+
+```http
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-type: application/json; charset=utf-8
+Content-Length: 277
+Date: Wed, 5 Sep 1979 23:09:00 GMT
+Connection: keep-alive
+
+{
+  "success": true,
+  "code": 0,
+  "message": "OK",
+  "data": {
+    "index": 0,
+    "isActive": true,
+    "document": {
+      "eol": "\r\n",
+      "file": {
+        "name": "Untitled-1"
+      },
+      "isDirty": true,
+      "isUntitled": true,
+      "language": "json",
+      "lines": 4,
+      "resources": {
+        "_self": "/api/editors/0",
+        "content": "/api/editors/0/content"
+      },
+      "version": 1
+    }
+  }
 }
 ```
 
@@ -276,6 +326,7 @@ Connection: keep-alive
           "path": "/home/mkloubert/my-project"
       },
       "isDirty": false,
+      "isUntitled": false,
       "language": "jsonc",
       "lines": 39,
       "resources": {
@@ -351,6 +402,39 @@ Connection: keep-alive
       "isActive": true,
       "path": "C:\\Users\\houbi\\.vscode\\extensions\\christian-kohler.path-intellisense-1.4.2"
     }
+  ]
+}
+```
+
+### [GET] /api/languages
+
+Returns a list of all languages.
+
+#### Request
+
+```http
+GET /api/languages HTTP/1.1
+Host: localhost
+```
+
+#### Possible reponse
+
+```http
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-type: application/json; charset=utf-8
+Content-Length: 598
+Date: Wed, 5 Sep 1979 23:09:00 GMT
+Connection: keep-alive
+
+{
+  "success": true,
+  "code": 0,
+  "message": "OK",
+  "data": [
+    "csharp"
+    "typescript"
+    "xml"
   ]
 }
 ```
