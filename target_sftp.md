@@ -26,6 +26,8 @@ Deploys to a SFTP server.
 | ---- | --------- |
 | `agent`<sup>*</sup> | Name or path to ssh-agent for ssh-agent-based user authentication. s. [ssh2 module](https://github.com/mscdex/ssh2#client-methods) |
 | `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. `agent` property must also be set to use this feature. Default: `(false)` |
+| `alwaysAskForPassword` | Always ask for password and do not cache, if no password is defined. Default: `(false)` |
+| `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
 | `debug` | Activate logging for [ssh2-sftp-client](https://github.com/jyu213/ssh2-sftp-client) module and write those logs to `.vscode-deploy-reloaded/.logs` sub folder inside the user's home directory. Default: `(false)` |
 | `dir`<sup>*</sup> | The remote directory on the server. Default: `/` |
 | `hashAlgorithm`<sup>*</sup> | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
