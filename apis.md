@@ -439,6 +439,30 @@ Connection: keep-alive
 }
 ```
 
+### [POST] /api/markdown
+
+Opens a new tab of a parsed [Markdown](https://www.npmjs.com/package/marked) document.
+
+#### Request
+
+```http
+POST /api/markdown HTTP/1.1
+Host: localhost
+
+# Header 1
+
+Lorem ipsum
+```
+
+#### Reponse
+
+```http
+HTTP/1.1 204 No Content
+X-Powered-By: Express
+Date: Wed, 5 Sep 1979 23:09:00 GMT
+Connection: keep-alive
+```
+
 ### [POST] /api/messages
 
 Shows a popup in the remote editor.
