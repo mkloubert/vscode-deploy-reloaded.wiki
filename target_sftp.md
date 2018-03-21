@@ -128,14 +128,18 @@ exports.execute = async function(args) {
 }
 ```
 
+The `uploadedToSFTP.js` file should look like that:
+
 ```javascript
 exports.execute = async function(args) {
     // args.options === 23979 (s. 'uploadedOptions' above)
 
     if (args.context.error) {
+        // handle upload error
+
         return true;  // indicates that error has been
                       // handled by script and should NOT
-                      // be rethrown
+                      // be rethrown; otherwise return nothing
     }
 
     //TODO
