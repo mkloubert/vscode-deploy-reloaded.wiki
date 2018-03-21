@@ -28,6 +28,8 @@ Deploys to a SFTP server.
 | `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. `agent` property must also be set to use this feature. Default: `(false)` |
 | `alwaysAskForPassword` | Always ask for password and do not cache, if no password is defined. Default: `(false)` |
 | `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
+| `beforeUpload` | The path to an [(event) script](#beforeupload), which is executed BEFORE a file is going to be uploaded. |
+| `beforeUploadOptions` | Options for the script defined in `beforeUpload`. |
 | `debug` | Activate logging for [ssh2-sftp-client](https://github.com/jyu213/ssh2-sftp-client) module and write those logs to `.vscode-deploy-reloaded/.logs` sub folder inside the user's home directory. Default: `(false)` |
 | `dir`<sup>*</sup> | The remote directory on the server. Default: `/` |
 | `hashAlgorithm`<sup>*</sup> | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
@@ -40,6 +42,8 @@ Deploys to a SFTP server.
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `readyTimeout`<sup>*</sup> | How long (in milliseconds) to wait for the SSH handshake to complete. Default `20000` |
 | `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
+| `uploaded` | The path to an [(event) script](#uploaded), which is executed AFTER a file has been uploaded or tried to be uploaded. |
+| `uploadedOptions` | Options for the script defined in `uploaded`. |
 | `user` | Username. Default: `anonymous` |
 
 <sup>* supports [[placeholders|values]]</sup>
@@ -71,6 +75,33 @@ All values are octal!
         ]
     }
 }
+```
+
+## Event scripts
+
+### beforeUpload
+
+```javascript
+exports.execute = async function(args) {
+    //TODO
+
+    // return (false) if the
+    // file should NOT be uploaded
+};
+```
+
+### uploaded
+
+```javascript
+exports.execute = async function(args) {
+    if (args.context.error) {
+        return true;  // indicates that error has been
+                      // handled by script and should NOT
+                      // be rethrown
+    }
+
+    //TODO
+};
 ```
 
 ## Examples
