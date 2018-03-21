@@ -28,7 +28,7 @@ Deploys to a SFTP server.
 | `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. `agent` property must also be set to use this feature. Default: `(false)` |
 | `alwaysAskForPassword` | Always ask for password and do not cache, if no password is defined. Default: `(false)` |
 | `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
-| `beforeUpload` | The path to an [(event) script](#beforeupload), which is executed BEFORE a file is going to be uploaded. |
+| `beforeUpload`<sup>*</sup> | The path to an [(event) script](#beforeupload), which is executed BEFORE a file is going to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
 | `beforeUploadOptions` | Options for the script defined in `beforeUpload`. |
 | `debug` | Activate logging for [ssh2-sftp-client](https://github.com/jyu213/ssh2-sftp-client) module and write those logs to `.vscode-deploy-reloaded/.logs` sub folder inside the user's home directory. Default: `(false)` |
 | `dir`<sup>*</sup> | The remote directory on the server. Default: `/` |
@@ -42,7 +42,7 @@ Deploys to a SFTP server.
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `readyTimeout`<sup>*</sup> | How long (in milliseconds) to wait for the SSH handshake to complete. Default `20000` |
 | `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
-| `uploaded` | The path to an [(event) script](#uploaded), which is executed AFTER a file has been uploaded or tried to be uploaded. |
+| `uploaded`<sup>*</sup> | The path to an [(event) script](#uploaded), which is executed AFTER a file has been uploaded or tried to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
 | `uploadedOptions` | Options for the script defined in `uploaded`. |
 | `user` | Username. Default: `anonymous` |
 
