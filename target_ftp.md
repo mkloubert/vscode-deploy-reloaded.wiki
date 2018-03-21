@@ -75,6 +75,7 @@ Deploys to a FTP server.
 The `beforeUploadToFTP.js` file should look like that:
 
 ```javascript
+// s. https://code.visualstudio.com/docs/extensionAPI/vscode-api
 const vscode = require('vscode');
 
 exports.execute = async function(args) {
@@ -114,6 +115,7 @@ exports.execute = async function(args) {
 The `uploadedToFTP.js` file should look like that:
 
 ```javascript
+// s. https://code.visualstudio.com/docs/extensionAPI/vscode-api
 const vscode = require('vscode');
 
 exports.execute = async function(args) {
