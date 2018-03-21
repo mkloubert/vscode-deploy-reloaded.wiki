@@ -91,6 +91,8 @@ exports.execute = async function(args) {
 };
 ```
 
+`args` implements the [FTPBeforeUploadModuleExecutorArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_plugins_ftp_.ftpbeforeuploadmoduleexecutorarguments.html) interface.
+
 ### uploaded
 
 ```json
@@ -132,6 +134,8 @@ exports.execute = async function(args) {
     vscode.window.showInformationMessage('File ' + args.context.file + ' has been uploaded.');
 };
 ```
+
+`args` implements the [FTPUploadedModuleExecutorArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_plugins_ftp_.ftpuploadedmoduleexecutorarguments.html) interface.
 
 ## Examples [[&uarr;](#table-of-contents)]
 
