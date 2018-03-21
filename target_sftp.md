@@ -105,6 +105,9 @@ const vscode = require('vscode');
 exports.execute = async function(args) {
     // args.options === 5979 (s. 'beforeUploadOptions' above)
 
+    // raw SFTP connection is stored in
+    // args.context.connection (s. https://github.com/jyu213/ssh2-sftp-client)
+
     vscode.window.showInformationMessage('File ' + args.context.file + ' is going to be uploaded...');
 
     // return (false) if the
@@ -137,6 +140,9 @@ const vscode = require('vscode');
 
 exports.execute = async function(args) {
     // args.options === 23979 (s. 'uploadedOptions' above)
+
+    // raw SFTP connection is stored in
+    // args.context.connection (s. https://github.com/jyu213/ssh2-sftp-client)
 
     if (args.context.error) {
         vscode.window.showErrorMessage('File ' + args.context.file + ' could not be uploaded: ' + args.context.error);
