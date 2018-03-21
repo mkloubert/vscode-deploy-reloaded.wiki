@@ -115,6 +115,8 @@ exports.execute = async function(args) {
 };
 ```
 
+`args` implements the [SFTPBeforeUploadModuleExecutorArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_plugins_sftp_.sftpbeforeuploadmoduleexecutorarguments.html) interface.
+
 ### uploaded
 
 ```json
@@ -155,6 +157,8 @@ exports.execute = async function(args) {
     vscode.window.showInformationMessage('File ' + args.context.file + ' has been uploaded.');
 };
 ```
+
+`args` implements the [SFTPUploadedModuleExecutorArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_plugins_sftp_.sftpuploadedmoduleexecutorarguments.html) interface.
 
 ## Examples
 
