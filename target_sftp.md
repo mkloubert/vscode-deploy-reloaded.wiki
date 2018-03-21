@@ -81,8 +81,28 @@ All values are octal!
 
 ### beforeUpload
 
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My SFTP folder",
+
+                "beforeUpload": "./beforeUploadToSFTP.js",
+                "beforeUploadOptions": 5979
+            }
+        ]
+    }
+}
+```
+
+The `beforeUploadToSFTP.js` file should look like that:
+
 ```javascript
 exports.execute = async function(args) {
+    // args.options === 5979 (s. 'beforeUploadOptions' above)
+
     //TODO
 
     // return (false) if the
@@ -92,8 +112,26 @@ exports.execute = async function(args) {
 
 ### uploaded
 
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My SFTP folder",
+
+                "uploaded": "./uploadedToSFTP.js",
+                "uploadedOptions": 23979
+            }
+        ]
+    }
+}
+```
+
 ```javascript
 exports.execute = async function(args) {
+    // args.options === 23979 (s. 'uploadedOptions' above)
+
     if (args.context.error) {
         return true;  // indicates that error has been
                       // handled by script and should NOT
