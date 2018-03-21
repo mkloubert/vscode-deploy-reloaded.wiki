@@ -100,6 +100,7 @@ All values are octal!
 The `beforeUploadToSFTP.js` file should look like that:
 
 ```javascript
+// s. https://code.visualstudio.com/docs/extensionAPI/vscode-api
 const vscode = require('vscode');
 
 exports.execute = async function(args) {
@@ -138,6 +139,7 @@ exports.execute = async function(args) {
 The `uploadedToSFTP.js` file should look like that:
 
 ```javascript
+// s. https://code.visualstudio.com/docs/extensionAPI/vscode-api
 const vscode = require('vscode');
 
 exports.execute = async function(args) {
