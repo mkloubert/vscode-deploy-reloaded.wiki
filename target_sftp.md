@@ -100,10 +100,12 @@ All values are octal!
 The `beforeUploadToSFTP.js` file should look like that:
 
 ```javascript
+const vscode = require('vscode');
+
 exports.execute = async function(args) {
     // args.options === 5979 (s. 'beforeUploadOptions' above)
 
-    //TODO
+    vscode.window.showInformationMessage('File ' + args.context.file + ' is going to be uploaded...');
 
     // return (false) if the
     // file should NOT be uploaded
@@ -131,18 +133,20 @@ exports.execute = async function(args) {
 The `uploadedToSFTP.js` file should look like that:
 
 ```javascript
+const vscode = require('vscode');
+
 exports.execute = async function(args) {
     // args.options === 23979 (s. 'uploadedOptions' above)
 
     if (args.context.error) {
-        // handle upload error
+        vscode.window.showErrorMessage('File ' + args.context.file + ' could not be uploaded: ' + args.context.error);
 
         return true;  // indicates that error has been
                       // handled by script and should NOT
                       // be rethrown; otherwise return nothing
     }
 
-    //TODO
+    vscode.window.showInformationMessage('File ' + args.context.file + ' has been uploaded.');
 };
 ```
 
