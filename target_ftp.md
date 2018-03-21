@@ -35,11 +35,15 @@ Deploys to a FTP server.
 | ---- | --------- |:---------:|
 | `alwaysAskForPassword` | Always ask for password and do not cache, if no password is defined. Default: `(false)` |
 | `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
+| `beforeUpload`<sup>*</sup> | The path to an [(event) script](#beforeupload), which is executed BEFORE a file is going to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
+| `beforeUploadOptions` | Options for the script defined in `beforeUpload`. |
 | `dir`<sup>*</sup> | The remote directory on the server. Default: `/` | _(all)_ |
 | `engine`<sup>*</sup> | Engine to use. Possible values are [ftp](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `jsftp` | _(all)_ |
 | `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` | _(all)_ |
 | `password` | Password | _(all)_ |
 | `port`<sup>*</sup> | The TCP port of the server. Default: `21` | _(all)_ |
+| `uploaded`<sup>*</sup> | The path to an [(event) script](#uploaded), which is executed AFTER a file has been uploaded or tried to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
+| `uploadedOptions` | Options for the script defined in `uploaded`. |
 | `user` | Username. Default: `anonymous` | _(all)_ |
 
 <sup>* supports [[placeholders|values]]</sup>
@@ -47,6 +51,87 @@ Deploys to a FTP server.
 ## Known issues [[&uarr;](#table-of-contents)]
 
 * In some cases, pulling files does not work with [ftp module](https://github.com/mscdex/node-ftp) module (s. [issue](https://github.com/mscdex/node-ftp/issues/180)). This is why you should try to set `engine` property to [jsftp](https://github.com/sergi/jsftp).
+
+## Event scripts
+
+### beforeUpload
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "ftp",
+                "name": "My FTP folder",
+
+                "beforeUpload": "./beforeUploadToFTP.js",
+                "beforeUploadOptions": 5979
+            }
+        ]
+    }
+}
+```
+
+The `beforeUploadToFTP.js` file should look like that:
+
+```javascript
+const vscode = require('vscode');
+
+exports.execute = async function(args) {
+    // args.options === 5979 (s. 'beforeUploadOptions' above)
+
+    // raw FTP connection is stored in
+    // args.context.connection (s. https://github.com/mscdex/node-ftp
+    //                             or https://github.com/sergi/jsftp)
+
+    vscode.window.showInformationMessage('File ' + args.context.file + ' is going to be uploaded...');
+
+    // return (false) if the
+    // file should NOT be uploaded
+};
+```
+
+### uploaded
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "ftp",
+                "name": "My FTP folder",
+
+                "uploaded": "./uploadedToFTP.js",
+                "uploadedOptions": 23979
+            }
+        ]
+    }
+}
+```
+
+The `uploadedToFTP.js` file should look like that:
+
+```javascript
+const vscode = require('vscode');
+
+exports.execute = async function(args) {
+    // args.options === 23979 (s. 'uploadedOptions' above)
+
+    // raw FTP connection is stored in
+    // args.context.connection (s. https://github.com/mscdex/node-ftp
+    //                             or https://github.com/sergi/jsftp)
+
+    if (args.context.error) {
+        vscode.window.showErrorMessage('File ' + args.context.file + ' could not be uploaded: ' + args.context.error);
+
+        return true;  // indicates that error has been
+                      // handled by script and should NOT
+                      // be rethrown; otherwise return nothing
+    }
+
+    vscode.window.showInformationMessage('File ' + args.context.file + ' has been uploaded.');
+};
+```
 
 ## Examples [[&uarr;](#table-of-contents)]
 
