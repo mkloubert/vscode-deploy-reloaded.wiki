@@ -7,7 +7,7 @@ Deploys to a SFTP server.
 ## Table of contents
 
 1. [Settings](#settings-)
-2. [Modes for specific files](#modes-for-specific-files)
+2. [Modes for specific files](#modes-for-specific-files-)
 3. [Commands](#commands-)
 4. [Event scripts](#event-scripts-)
 5. [Examples](#examples-)
