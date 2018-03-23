@@ -85,6 +85,16 @@ This example shows how to execute [FTP commands](https://en.wikipedia.org/wiki/L
 | `encoding` | The (output) encoding of the commands. |
 | `uploaded` | Commands to invoke AFTER a file has been uploaded. |
 
+Instead of using string values for commands, you can define setting objects, which provide more feature:
+
+| Name | Description |
+| ---- | --------- |
+| `command`</sup>*</sup> | The command to execute. |
+| `executeBeforeWriteOutputTo` | The code to execute before output is written via 'writeOutputTo' setting. The result of the execution will be used as value to write. |
+| `writeOutputTo`</sup>*</sup> | The name of the [[placeholder|values]] where to write the output to. The placeholder will  be available for all upcoming executions. |
+
+<sup>* supports [[placeholders|values]]</sup>
+
 ### Values
 
 The following, additional [placeholders](values) are also supported:
