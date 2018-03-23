@@ -30,6 +30,7 @@ Deploys to a SFTP server.
 | `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
 | `beforeUpload`<sup>*</sup> | The path to an [(event) script](#beforeupload), which is executed BEFORE a file is going to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
 | `beforeUploadOptions` | Options for the script defined in `beforeUpload`. |
+| `commands` | One or more [commands](#commands), which should be executed on the server. |
 | `debug` | Activate logging for [ssh2-sftp-client](https://github.com/jyu213/ssh2-sftp-client) module and write those logs to `.vscode-deploy-reloaded/.logs` sub folder inside the user's home directory. Default: `(false)` |
 | `dir`<sup>*</sup> | The remote directory on the server. Default: `/` |
 | `hashAlgorithm`<sup>*</sup> | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
@@ -76,6 +77,54 @@ All values are octal!
     }
 }
 ```
+
+## Commands
+
+The following example will execute commands on a [Linux](https://en.wikipedia.org/wiki/Linux) server:
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "sftp",
+                "dir": "rm -r /var/www/my_files/*",
+
+                "commands": {
+                    "connected": [
+                        "rm -r /var/www/my_files/*"
+                     ],
+
+                    "beforeUpload": [
+                        "rm ${remote_file}"
+                    ]
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `beforeDelete` | Commands to invoke BEFORE a file is going to be deleted. |
+| `beforeDownload` | Commands to invoke BEFORE a file is going to be downloaded. |
+| `beforeUpload` | Commands to invoke BEFORE a file is going to be uploaed. |
+| `connected` | Commands to invoke AFTER a connection has been established. |
+| `deleted` | Commands to invoke AFTER a file has been deleted. |
+| `downloaded` | Commands to invoke AFTER a file has been downloaded. |
+| `encoding` | The (output) encoding of the commands. |
+| `uploaded` | Commands to invoke AFTER a file has been uploaded. |
+
+### Values
+
+The following, additional [placeholders](values) are also supported:
+
+| Name | Description | Supported engine(s) |
+| ---- | --------- |:---------:|
+| `remote_dir` | The directory of the remote file. |
+| `remote_file` | The full path of the remote file. |
+| `remote_name` | The (base) name of the remote file. |
 
 ## Event scripts
 
