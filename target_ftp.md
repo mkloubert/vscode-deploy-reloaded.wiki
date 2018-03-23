@@ -9,7 +9,8 @@ Deploys to a FTP server.
 1. [Settings](#settings-)
 2. [Known issues](#known-issues-)
 3. [Commands](#commands-)
-4. [Examples](#examples-)
+4. [Event scripts](#event-scripts-)
+5. [Examples](#examples-)
    * [Azure](#azure-)
 
 ## Settings [[&uarr;](#table-of-contents)]
@@ -106,7 +107,7 @@ The following, additional [placeholders](values) are also supported:
 | `remote_file` | The full path of the remote file. |
 | `remote_name` | The (base) name of the remote file. |
 
-## Event scripts
+## Event scripts [[&uarr;](#table-of-contents)]
 
 ### beforeUpload
 
