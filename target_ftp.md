@@ -8,7 +8,8 @@ Deploys to a FTP server.
 
 1. [Settings](#settings-)
 2. [Known issues](#known-issues-)
-3. [Examples](#examples-)
+3. [Commands](#commands-)
+4. [Examples](#examples-)
    * [Azure](#azure-)
 
 ## Settings [[&uarr;](#table-of-contents)]
@@ -52,7 +53,7 @@ Deploys to a FTP server.
 
 * In some cases, pulling files does not work with [ftp module](https://github.com/mscdex/node-ftp) module (s. [issue](https://github.com/mscdex/node-ftp/issues/180)). This is why you should try to set `engine` property to [jsftp](https://github.com/sergi/jsftp).
 
-## Commands
+## Commands [[&uarr;](#table-of-contents)]
 
 This example shows how to execute [FTP commands](https://en.wikipedia.org/wiki/List_of_FTP_commands):
 
