@@ -4,6 +4,17 @@
 
 Deploys to a SFTP server.
 
+## Table of contents
+
+1. [Settings](#settings-)
+2. [Modes for specific files](#modes-for-specific-files)
+3. [Commands](#commands-)
+4. [Event scripts](#event-scripts-)
+5. [Examples](#examples-)
+   * [Azure](#azure-)
+
+## Settings [[&uarr;](#table-of-contents)]
+
 ```json
 {
     "deploy.reloaded": {
@@ -49,7 +60,7 @@ Deploys to a SFTP server.
 
 <sup>* supports [[placeholders|values]]</sup>
 
-## Modes for specific files
+## Modes for specific files [[&uarr;](#table-of-contents)]
 
 All values are octal!
 
@@ -78,7 +89,7 @@ All values are octal!
 }
 ```
 
-## Commands
+## Commands [[&uarr;](#table-of-contents)]
 
 The following example will execute commands on a [Linux](https://en.wikipedia.org/wiki/Linux) server:
 
@@ -147,7 +158,7 @@ The following, additional [placeholders](values) are also supported:
 | `remote_file` | The full path of the remote file. |
 | `remote_name` | The (base) name of the remote file. |
 
-## Event scripts
+## Event scripts [[&uarr;](#table-of-contents)]
 
 ### beforeUpload
 
@@ -232,7 +243,7 @@ exports.execute = async function(args) {
 
 `args` implements the [SFTPUploadedModuleExecutorArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_plugins_sftp_.sftpuploadedmoduleexecutorarguments.html) interface.
 
-## Examples
+## Examples [[&uarr;](#table-of-contents)]
 
 ### Using key file
 
