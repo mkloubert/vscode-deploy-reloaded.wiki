@@ -37,7 +37,7 @@ Deploys to a FTP server.
 | `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
 | `beforeUpload`<sup>*</sup> | The path to an [(event) script](#beforeupload), which is executed BEFORE a file is going to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
 | `beforeUploadOptions` | Options for the script defined in `beforeUpload`. |
-| `dir`<sup>*</sup> | The remote directory on the server. Default: `/` | _(all)_ |
+| `commands` | One or more FTP [commands](#commands), which should be executed on the server. | _(all)_ |
 | `engine`<sup>*</sup> | Engine to use. Possible values are [ftp](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `jsftp` | _(all)_ |
 | `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` | _(all)_ |
 | `password` | Password | _(all)_ |
@@ -51,6 +51,48 @@ Deploys to a FTP server.
 ## Known issues [[&uarr;](#table-of-contents)]
 
 * In some cases, pulling files does not work with [ftp module](https://github.com/mscdex/node-ftp) module (s. [issue](https://github.com/mscdex/node-ftp/issues/180)). This is why you should try to set `engine` property to [jsftp](https://github.com/sergi/jsftp).
+
+## Commands
+
+This example shows how to execute [FTP commands](https://en.wikipedia.org/wiki/List_of_FTP_commands):
+
+```json
+{
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "ftp",
+
+                "commands": {
+                    "connected": [ "CWD ${remote_dir}" ],
+
+                    "beforeUpload": [ "DELE ${remote_file}" ]
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Supported engine(s) |
+| ---- | --------- |:---------:|
+| `beforeDelete` | Commands to invoke BEFORE a file is going to be deleted. |
+| `beforeDownload` | Commands to invoke BEFORE a file is going to be downloaded. |
+| `beforeUpload` | Commands to invoke BEFORE a file is going to be uploaed. |
+| `connected` | Commands to invoke AFTER a connection has been established. |
+| `deleted` | Commands to invoke AFTER a file has been deleted. |
+| `downloaded` | Commands to invoke AFTER a file has been downloaded. |
+| `uploaded` | Commands to invoke AFTER a file has been uploaded. |
+
+### Values
+
+The following, additional [placeholders](values) are also supported:
+
+| Name | Description | Supported engine(s) |
+| ---- | --------- |:---------:|
+| `remote_dir` | The directory of the remote file. |
+| `remote_file` | The full path of the remote file. |
+| `remote_name` | The (base) name of the remote file. |
 
 ## Event scripts
 
