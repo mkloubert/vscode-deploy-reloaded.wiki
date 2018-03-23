@@ -92,11 +92,22 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
 
                 "commands": {
                     "connected": [
-                        "rm -r /var/www/my_files/*"
+                        "rm -r /var/www/my_files/*",
+
+                        {
+                            "command": "whoami",
+                            "writeOutputTo": "current_bash_user",
+                            "executeBeforeWriteOutputTo": " $v['current_bash_user'].trim() "
+                        }
                      ],
 
                     "beforeUpload": [
                         "rm ${remote_file}"
+                    ],
+
+                    "uploaded": [                        
+                        "chmod 664 ${remote_file}",
+                        "chown ${current_bash_user} ${remote_file}"
                     ]
                 }
             }
