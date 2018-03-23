@@ -132,7 +132,7 @@ Instead of using string values for commands, you can define setting objects, whi
 | Name | Description |
 | ---- | --------- |
 | `command`</sup>*</sup> | The command to execute. |
-| `executeBeforeWriteOutputTo` | The code to execute before output is written via 'writeOutputTo' setting. The result of the execution will be used as value to write. |
+| `executeBeforeWriteOutputTo` | The (JavaScript) code to execute before output is written via 'writeOutputTo' setting. The result of the execution will be used as value to write. |
 | `writeOutputTo` | The name of the [[placeholder\|values]] where to write the output to. The placeholder will be available for all upcoming executions. |
 
 <sup>* supports [[placeholders|values]]</sup>
