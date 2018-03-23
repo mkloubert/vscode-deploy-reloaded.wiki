@@ -82,6 +82,7 @@ This example shows how to execute [FTP commands](https://en.wikipedia.org/wiki/L
 | `connected` | Commands to invoke AFTER a connection has been established. |
 | `deleted` | Commands to invoke AFTER a file has been deleted. |
 | `downloaded` | Commands to invoke AFTER a file has been downloaded. |
+| `encoding` | The (output) encoding of the commands. |
 | `uploaded` | Commands to invoke AFTER a file has been uploaded. |
 
 ### Values
