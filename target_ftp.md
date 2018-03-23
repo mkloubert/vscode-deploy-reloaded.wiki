@@ -74,8 +74,8 @@ This example shows how to execute [FTP commands](https://en.wikipedia.org/wiki/L
 }
 ```
 
-| Name | Description | Supported engine(s) |
-| ---- | --------- |:---------:|
+| Name | Description |
+| ---- | --------- |
 | `beforeDelete` | Commands to invoke BEFORE a file is going to be deleted. |
 | `beforeDownload` | Commands to invoke BEFORE a file is going to be downloaded. |
 | `beforeUpload` | Commands to invoke BEFORE a file is going to be uploaed. |
