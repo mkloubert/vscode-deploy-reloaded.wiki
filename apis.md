@@ -534,7 +534,7 @@ Connection: keep-alive
                     "my_endpoint": {
                         "methods": [ "GET", "POST" ],
                        
-                        "script": "./api.my_endpoint.js"
+                        "script": "./api.my_endpoint.js",
                         "options": 5979
                     }
                 }
