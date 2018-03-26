@@ -564,7 +564,7 @@ exports.GET = async function(args, request, response) {
         }),
         'utf8'
     ));
-}
+};
 
 exports.POST = async function(args, request, response) {
     const Helpers = args.require('./helpers');
@@ -575,7 +575,7 @@ exports.POST = async function(args, request, response) {
 
     return response.status(204)
                    .send();
-}
+};
 ```
 
 If you want to handle ALL HTTP methods, you have to implement a `request()` function (the `methods` setting must be empty in that case):
@@ -583,7 +583,7 @@ If you want to handle ALL HTTP methods, you have to implement a `request()` func
 ```javascript
 exports.request = async function(args, request, response) {
     // HTTP method is stored in 'request.method'
-}
+};
 ```
 
 `request` and `response` parameters are the same, as defined in the [Express API](https://expressjs.com/en/4x/api.html).
