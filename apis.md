@@ -556,14 +556,22 @@ The script `./api.my_endpoint.js` should look like that:
 
 ```javascript
 exports.GET = async function(args, request, response) {
-    //TODO
+    response.setHeader('Content-type', 'application/json; charset=utf-8');
 
-    return response.status(200)
-                   .send(JSON.stringify({ test: 23979 + args.options }));
+    return response.status(204).send(new Buffer(
+        JSON.stringify({
+            'test': 23979 + args.options
+        }),
+        'utf8'
+    ));
 }
 
 exports.POST = async function(args, request, response) {
-    //TODO
+    const Helpers = args.require('./helpers');
+
+    const BODY = await Helpers.readAll( request );
+
+    // TODO
 
     return response.status(204)
                    .send();
