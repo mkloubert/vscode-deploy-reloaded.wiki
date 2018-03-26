@@ -26,7 +26,8 @@ The following example lets the user input an username and password and writes th
                         "placeHolder": "Please enter the password for '${user}'",
                         
                         "isPassword": true,
-                        "properties": [ "password" ]                    }
+                        "properties": [ "password" ]
+                    }
                 ],
                 
                 "targets": [ "FTP server template" ]
