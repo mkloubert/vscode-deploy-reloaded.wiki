@@ -34,9 +34,11 @@ A list of endpoints (with examples) can be found [here](#endpoints).
 | `allowed` | One or more allowed IP addresses in [CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) format. |
 | `autoStart` | Auto start host or not. Default: `(true)` |
 | `description`<sup>*</sup> | A description for the host. |
+| `endpoints` | A list of one or more [custom endpoints](#custom-endpoints-) to define. |
 | `name`<sup>*</sup> | A (display) name for the host. |
 | `realm`<sup>*</sup> | The custom name of the real for basic authentification. Default: `vscode-deploy-reloaded API` |
 | `ssl` | Settings for [secure HTTP](#ssl). |
+| `useBuildIn` | Use [build-in endpoints](#endpoints-) or not. Default: `(true)` |
 | `users` | One or more [user](#user) to define. |
 
 <sup>* supports [[placeholders|values]]</sup>
@@ -519,4 +521,57 @@ HTTP/1.1 204 No Content
 X-Powered-By: Express
 Date: Wed, 5 Sep 1979 23:09:00 GMT
 Connection: keep-alive
+```
+
+## Custom endpoints
+
+```json
+{
+    "deploy.reloaded": {
+        "apis": {
+            "80": {
+                "endpoints": {
+                    "my_endpoint_post": {
+                        "methods": [ "GET", "POST" ]
+                       
+                        "script": "./api.my_endpoint.js"
+                        "options": 5979
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `methods` | A list of one or more allowed HTTP methods. Default: all |
+| `options` | Options for the script. |
+| `script` | The path to the script to execute. Relative paths will be mapped to the `.vscode` subfolder or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
+
+The script `./api.my_endpoint.js` should look like that:
+
+```javascript
+exports.GET = async function(args, request, response) {
+    //TODO
+
+    return response.status(200)
+                   .send('' + (args.options + 23979));
+}
+
+exports.POST = async function(args, request, response) {
+    //TODO
+
+    return response.status(204)
+                   .send();
+}
+```
+
+If you want to handle ALL HTTP methods, you have to implement a `request()` function (the `methods` setting must be empty in that case):
+
+```javascript
+exports.request = async function(args, request, response) {
+    // HTTP method is stored in 'request.method'
+}
 ```
