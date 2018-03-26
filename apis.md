@@ -34,11 +34,11 @@ A list of endpoints (with examples) can be found [here](#endpoints).
 | `allowed` | One or more allowed IP addresses in [CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) format. |
 | `autoStart` | Auto start host or not. Default: `(true)` |
 | `description`<sup>*</sup> | A description for the host. |
-| `endpoints` | A list of one or more [custom endpoints](#custom-endpoints-) to define. |
+| `endpoints` | A list of one or more [custom endpoints](#custom-endpoints) to define. |
 | `name`<sup>*</sup> | A (display) name for the host. |
 | `realm`<sup>*</sup> | The custom name of the real for basic authentification. Default: `vscode-deploy-reloaded API` |
 | `ssl` | Settings for [secure HTTP](#ssl). |
-| `useBuildIn` | Use [build-in endpoints](#endpoints-) or not. Default: `(true)` |
+| `useBuildIn` | Use [build-in endpoints](#endpoints) or not. Default: `(true)` |
 | `users` | One or more [user](#user) to define. |
 
 <sup>* supports [[placeholders|values]]</sup>
