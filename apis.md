@@ -531,8 +531,8 @@ Connection: keep-alive
         "apis": {
             "80": {
                 "endpoints": {
-                    "my_endpoint_post": {
-                        "methods": [ "GET", "POST" ]
+                    "my_endpoint": {
+                        "methods": [ "GET", "POST" ],
                        
                         "script": "./api.my_endpoint.js"
                         "options": 5979
@@ -549,6 +549,8 @@ Connection: keep-alive
 | `methods` | A list of one or more allowed HTTP methods. Default: all |
 | `options` | Options for the script. |
 | `script` | The path to the script to execute. Relative paths will be mapped to the `.vscode` subfolder or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
+
+The endpoint in the upper example will be available via `/api/my_endpoint`. Have a look at the article [Routing](https://expressjs.com/en/guide/routing.html) to get to known, how to define routes via [Express](https://expressjs.com/).
 
 The script `./api.my_endpoint.js` should look like that:
 
@@ -575,3 +577,5 @@ exports.request = async function(args, request, response) {
     // HTTP method is stored in 'request.method'
 }
 ```
+
+`request` and `response` parameters are the same, as deinfed in the [Express API](https://expressjs.com/en/4x/api.html).
