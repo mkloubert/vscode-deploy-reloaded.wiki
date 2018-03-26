@@ -558,7 +558,7 @@ The script `./api.my_endpoint.js` should look like that:
 exports.GET = async function(args, request, response) {
     response.setHeader('Content-type', 'application/json; charset=utf-8');
 
-    return response.status(204).send(new Buffer(
+    return response.status(200).send(new Buffer(
         JSON.stringify({
             'test': 23979 + args.options
         }),
