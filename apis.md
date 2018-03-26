@@ -578,4 +578,4 @@ exports.request = async function(args, request, response) {
 }
 ```
 
-`request` and `response` parameters are the same, as deinfed in the [Express API](https://expressjs.com/en/4x/api.html).
+`request` and `response` parameters are the same, as defined in the [Express API](https://expressjs.com/en/4x/api.html).
