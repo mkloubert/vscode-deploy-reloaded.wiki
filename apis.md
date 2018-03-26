@@ -578,12 +578,16 @@ exports.POST = async function(args, request, response) {
 };
 ```
 
-If you want to handle ALL HTTP methods, you have to implement a `request()` function (the `methods` setting must be empty in that case):
+Each HTTP method is handled by a public / exported function, with the name of the method in upper case.
+
+If you want to handle any (other) HTTP method, you have to implement a `request()` function:
 
 ```javascript
 exports.request = async function(args, request, response) {
     // HTTP method is stored in 'request.method'
 };
 ```
+
+`args` implements the [ApiEndpointArguments](https://mkloubert.github.io/vscode-deploy-reloaded/interfaces/_api_.apiendpointarguments.html) interface.
 
 `request` and `response` parameters are the same, as defined in the [Express API](https://expressjs.com/en/4x/api.html).
