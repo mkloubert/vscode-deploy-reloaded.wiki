@@ -559,7 +559,7 @@ exports.GET = async function(args, request, response) {
     //TODO
 
     return response.status(200)
-                   .send('' + (args.options + 23979));
+                   .send(JSON.stringify({ test: 23979 + args.options }));
 }
 
 exports.POST = async function(args, request, response) {
