@@ -57,6 +57,7 @@ Runs a shell command, that is used for deployment.
 | `pathSeparator`<sup>*</sup> | A custom separator for the file paths. |
 | `prependFileList` | If `(true)`, the list of files will be added as first arguments. Otherwise it will be submitted as last arguments. Default: `(false)` |
 | `pullFlag` | The optional operation flag argument, that tells the command, that files should be pulled / downloaded. |
+| `removeFoldersFlag` | The optional operation flag, that indicates if folders should be removed. |
 | `runInTerminal` | Run in integrated terminal of the editor or not. Default: `(false)` |
 | `submitFileList` | Submit file list or not. Default: `(true)` |
 | `usePlaceholders` | Use [placeholder](values) for arguments or not. Default: `(false)` |
