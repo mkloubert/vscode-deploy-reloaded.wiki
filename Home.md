@@ -86,6 +86,7 @@ Add a `deploy.reloaded` section:
 | `saveBeforeDeploy` | Indicates to save files automatically, before they are going to be deployed. Default: `(true)` |
 | `showPopupOnSuccess` | Show a popup after a successfull deploy operation or not. This requires to set up `showPopupWhenFinished` setting. Default: `(true)` |
 | `showPopupWhenFinished` | Shows a popup when a deploy operation has been finished. This can be a boolean value that indicates if a popup should be shown, when at least 2 files have been handled, or a number which defines the minimum number of handled files, before a popup is shown. Default: `(false)` |
+| `showStatusWhenFinished` | Show a button in the status bar, after a deploy operation has been finished or not. This can be a boolean value or a number, which defines the time, in milliseconds, after such a button should disapear automatically. Default: `(false)` |
 | `showWorkspaceNameInPopups` | Show workspace name as prefix in popup messages or not. Default: `(false)` |
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `syncWhenOpen` | Activates or deactivates "sync when open" feature. Default: `(true)` |
