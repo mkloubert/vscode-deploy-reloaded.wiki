@@ -9,20 +9,26 @@ For a full list, execute `Deploy Reloaded: Tools ..., select `Quick code executi
 ## extension.deploy.reloaded.deletePackageFiles
 
 ```typescript
-function deletePackageFiles (packageNames: string | string[], targetNames: string | string[]) {
-}
+function deletePackageFiles (
+    packageNames: string | string[],
+    targetNames: string | string[]
+) { }
 ```
 
 ## extension.deploy.reloaded.deployPackageFiles
 
 ```typescript
-function deployPackageFiles (packageNames: string | string[], targetNames: string | string[]) {
-}
+function deployPackageFiles (
+    packageNames: string | string[],
+    targetNames: string | string[]
+) { }
 ```
 
 ## extension.deploy.reloaded.pullPackgeFiles
 
 ```typescript
-function pullPackgeFiles (packageNames: string | string[], targetNames: string | string[]) {
-}
+function pullPackgeFiles (
+    packageNames: string | string[],
+    targetNames: string | string[]
+) { }
 ```
