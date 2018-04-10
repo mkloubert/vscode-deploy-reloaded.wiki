@@ -2,9 +2,9 @@
 
 # Buttons
 
-Defines one or more global buttons, which execute an editor command.
+Defines one or more global buttons, which execute a command.
 
-The following example defines a button, which executes the command `extension.deploy.reloaded.pullPackgeFiles` with the arguments `My PHP files` (package name) and `My FTP server` (target name).
+The following example enables a button, which executes the command `extension.deploy.reloaded.pullPackgeFiles` with the arguments `My PHP files` (package name) and `My FTP server` (target name).
 
 ```json
 {
