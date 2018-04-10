@@ -4,7 +4,7 @@
 
 A list of useful commands provided by the extension, which can be used by [buttons](buttons), e.g.
 
-For a full list, execute `Deploy Reloaded: Tools ...`, select `Quick code execution ...` and execute `$commands`.
+For a full list, execute `Deploy Reloaded: Tools ...`, select `Quick code execution ...` and execute `$commands`. Commands, provided by the extension, should have a `extension.deploy.reloaded.` prefix.
 
 ## extension.deploy.reloaded.deletePackageFiles
 
