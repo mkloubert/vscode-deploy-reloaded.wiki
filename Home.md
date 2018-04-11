@@ -59,7 +59,9 @@ Add a `deploy.reloaded` section:
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
 | `commands` | A list of one or more script based [[commands\|commands]] to register to VS Code.  |
 | `deployOnChange` | Activate or deactivate [[deploy on change\|deploy_on_change]] for all [packages](#packages-). Default: `(true)` |
+| `deployOnChangeButton` | Shows a [button](https://github.com/mkloubert/vscode-deploy-reloaded/wiki/deploy_on_change#buttons) that (de-)activate "deploy on change" feature. Default: `(false)` |
 | `deployOnSave` | Activate or deactivate [[deploy on save\|deploy_on_save]] for all [packages](#packages-). Default: `(true)` |
+| `deployOnSaveButton` | Shows a [button](https://github.com/mkloubert/vscode-deploy-reloaded/wiki/deploy_on_save#buttons) that (de-)activate "deploy on save" feature. Default: `(false)` |
 | `env` | [[Settings\|environment]] for the environment of the current process. |
 | `executeOnStartup` | One or more [shell commands](execute_on_startup), which should be run on startup. |
 | `fastCheckOnChange` | Value that indicates, if "fast file check" should be made for [deploy on change](deploy_on_change) in all packages by default. Default: `(false)` |
@@ -81,6 +83,7 @@ Add a `deploy.reloaded` section:
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
 | `proxies` | Defines one or more [TCP proxies](proxies). |
 | `removeOnChange` | Activate or deactivate [[remove on change\|remove_on_change]] for all packages. Default: `(true)` |
+| `removeOnChangeButton` | Shows a [button](https://github.com/mkloubert/vscode-deploy-reloaded/wiki/remove_on_change#buttons) that (de-)activate "remove on change" feature. Default: `(false)` |
 | `requiredExtensions` | Defines one or more [required extensions](check_for_required_extensions). |
 | `runBuildTaskOnStartup` | Run build task on startup or define the wait time, in milliseconds, after the build task should be run after startup. Default: `(false)` |
 | `runGitPullOnStartup` | Run Git pull on startup or define the wait time, in milliseconds, after Git pull should be run after startup. Default: `(false)` |
