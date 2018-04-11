@@ -140,6 +140,7 @@ Add the subsection `packages` and add one or more entry:
 | `git` | [Settings](import_git_files_to_packages) for importing files from git. |
 | `if` | One or more [[conditions\|if]] (as JavaScript code) that defines if package is available or not, similar to  [[values\|values#code-]]. |
 | `name` | The name of the package. |
+| `pauseFilesFor` | The number of milliseconds to wait before an auto operation can be done for a file again. |
 | `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
 | `removeOnChange` | One or more files to delete if they are deleted locally. s. [[Remove on change\|remove_on_change]]. |
 | `syncWhenOpen` | [[Sync files when open\|sync_when_open]]. This can be an object with settings, a string with a target name from where to sync from or a boolean value, that indicates to activate the feature for all files of that package. |
