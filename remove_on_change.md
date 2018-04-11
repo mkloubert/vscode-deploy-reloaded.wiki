@@ -165,7 +165,7 @@ Indicates if a button should be shown or not.
 ```json
 {
     "deploy.reloaded": {
-        "deployOnChangeButton": true
+        "removeOnChangeButton": true
     }
 }
 ```
