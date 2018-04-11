@@ -141,3 +141,56 @@ Deploys the files of the package, by using [minimatch](https://github.com/isaacs
 ```
 
 If you do not define a target list in `deployOnSave`, the list of targets from package is used (here: `My 2nd ZIP target`).
+
+## Buttons
+
+You can setup a (global) button, which can activate or deactivate the feature:
+
+```json
+{
+    "deploy.reloaded": {
+        "deployOnSaveButton": true
+    }
+}
+```
+
+### Possible values
+
+#### As boolean value
+
+Indicates if a button should be shown or not.
+
+```json
+{
+    "deploy.reloaded": {
+        "deployOnSaveButton": true
+    }
+}
+```
+
+#### As object
+
+Settings for a button.
+
+```json
+{
+    "deploy.reloaded": {
+        "deployOnSaveButton": {
+            "text": "Change deploy on save state.",
+            "tooltip": "Click here to save state",
+            "color": "#fff"
+        }
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `color` | The custom (text) color. |
+| `enabled` | Enable button or not. Default: `(true)` |
+| `isRight` | Put button on the right side or not. Default: `(false)` |
+| `priority` | The priority. |
+| `text`<sup>*</sup> | The custom display text. |
+| `tooltip`<sup>*</sup> | The custom tooltip text. |
+
+<sup>* supports [[placeholders|values]]</sup>
