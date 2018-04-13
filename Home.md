@@ -142,6 +142,7 @@ Add the subsection `packages` and add one or more entry:
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
 | `git` | [Settings](import_git_files_to_packages) for importing files from git. |
 | `if` | One or more [[conditions\|if]] (as JavaScript code) that defines if package is available or not, similar to  [[values\|values#code-]]. |
+| `isHidden` | Hide package in the GUI or not. Default: `(false)` |
 | `name` | The name of the package. |
 | `pauseFilesFor` | The number of milliseconds to wait before an auto operation can be done for a file again. |
 | `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
@@ -360,6 +361,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `encryptWith` | An optional password that is used to encrypt the data. |
 | `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
 | `if` | One or more [[conditions\|if]] (as JavaScript code) that defines if target is available or not, similar to  [[values\|values#code-]]. |
+| `isHidden` | Hide target in the GUI or not. Default: `(false)` |
 | `mappings` | The optional list of one or more [[folder mappings\|folder_mappings]]. |
 | `name` | The name of the target. |
 | `platforms` | One or more platform names the target is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
