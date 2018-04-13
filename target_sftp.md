@@ -53,6 +53,7 @@ Deploys to a SFTP server.
 | `privateKey`<sup>*</sup> | The path to the private key file, if authentification should be done via SSH key. Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder. |
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `readyTimeout`<sup>*</sup> | How long (in milliseconds) to wait for the SSH handshake to complete. Default `20000` |
+| `supportsDeepDirectoryCreation` | Server supports deep directory creation or not. Default: `(false)` |
 | `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
 | `uploaded`<sup>*</sup> | The path to an [(event) script](#uploaded), which is executed AFTER a file has been uploaded or tried to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
 | `uploadedOptions` | Options for the script defined in `uploaded`. |
