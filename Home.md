@@ -208,7 +208,7 @@ The extension supports the following target types:
 * [[Compiler\|target_compiler]]
 * [[DropBox\|target_dropbox]]
 * [[External Node.js based scripts\|target_script]]
-* [[FTP\|target_ftp]]
+* [[FTP(s)\|target_ftp]]
 * [[Local or shared network folders inside a LAN\|target_local]]
 * [[SFTP\|target_sftp]]
 * [[Slack\|target_slack]]
