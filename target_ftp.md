@@ -43,7 +43,7 @@ Deploys to a FTP server.
 | `engine`<sup>*</sup> | Engine to use. Possible values are [ftp](https://www.npmjs.com/package/@icetee/ftp), [ftp-legacy](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `jsftp` | _(all)_ |
 | `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` | _(all)_ |
 | `password` | Password | _(all)_ |
-| `port`<sup>*</sup> | The TCP port of the server. Default: `21` | _(all)_ |
+| `port`<sup>*</sup> | The TCP port of the server. Default: `21` or `990`, if use secure FTPS | _(all)_ |
 | `rejectUnauthorized` | The TCP port of the server. Default: `(false)` | `ftp`, `ftp-legacy` |
 | `secure` | Set to `(true)` for both control and data connection encryption, `control` for control connection encryption only, or `implicit` for implicitly encrypted control connection. Default: `(false)` | `ftp`, `ftp-legacy` |
 | `supportsDeepDirectoryCreation` | Server supports deep directory creation or not. Default: `(false)` | _(all)_ |
