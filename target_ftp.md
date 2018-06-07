@@ -40,7 +40,7 @@ Deploys to a FTP server.
 | `beforeUpload`<sup>*</sup> | The path to an [(event) script](#beforeupload), which is executed BEFORE a file is going to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
 | `beforeUploadOptions` | Options for the script defined in `beforeUpload`. |
 | `commands` | One or more FTP [commands](#commands), which should be executed on the server. | _(all)_ |
-| `engine`<sup>*</sup> | Engine to use. Possible values are [ftp](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `jsftp` | _(all)_ |
+| `engine`<sup>*</sup> | Engine to use. Possible values are [ftp](https://www.npmjs.com/package/@icetee/ftp), [ftp-legacy](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `jsftp` | _(all)_ |
 | `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` | _(all)_ |
 | `password` | Password | _(all)_ |
 | `port`<sup>*</sup> | The TCP port of the server. Default: `21` | _(all)_ |
