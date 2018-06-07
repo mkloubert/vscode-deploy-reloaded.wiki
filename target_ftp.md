@@ -44,7 +44,7 @@ Deploys to a FTP server.
 | `host`<sup>*</sup> | The host address of the server. Default: `127.0.0.1` | _(all)_ |
 | `password` | Password | _(all)_ |
 | `port`<sup>*</sup> | The TCP port of the server. Default: `21` or `990`, if use secure FTPS | _(all)_ |
-| `rejectUnauthorized` | The TCP port of the server. Default: `(false)` | `ftp`, `ftp-legacy` |
+| `rejectUnauthorized` | Request unauthorized server certificates or not. Default: `(false)` | `ftp`, `ftp-legacy` |
 | `secure` | Set to `(true)` for both control and data connection encryption, `control` for control connection encryption only, or `implicit` for implicitly encrypted control connection. Default: `(false)` | `ftp`, `ftp-legacy` |
 | `supportsDeepDirectoryCreation` | Server supports deep directory creation or not. Default: `(false)` | _(all)_ |
 | `uploaded`<sup>*</sup> | The path to an [(event) script](#uploaded), which is executed AFTER a file has been uploaded or tried to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
