@@ -188,7 +188,7 @@ You are able to define status bar buttons for each of your packages by setting u
 | `enabled` | Enable button or not. Default: `(true)` |
 | `isRight` | Put button on the right side or not. Default: `(false)` |
 | `priority` | The priority. |
-| `showPrompt` | Ask before start deploy operation or not. Default: `(true)` |
+| `showPrompt` | Ask before start deploy operation or not. Default: `(false)` |
 | `targets` | One or more custom target names for that button. If not defined, the targets from the underlying [package](https://github.com/mkloubert/vscode-deploy-reloaded/wiki#packages-) are used. |
 | `text`<sup>*</sup> | The custom display text. |
 | `tooltip`<sup>*</sup> | The custom tooltip text. |
