@@ -1,6 +1,6 @@
 [[Home]] >> [[Targets|Home#targets-]] >> ftp
 
-# FTP
+# FTP(s)
 
 Deploys to a FTP server.
 
