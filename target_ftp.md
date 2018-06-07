@@ -55,7 +55,7 @@ Deploys to a FTP server.
 
 ## Known issues [[&uarr;](#table-of-contents)]
 
-* In some cases, pulling files does not work with [ftp module](https://github.com/mscdex/node-ftp) module (s. [issue](https://github.com/mscdex/node-ftp/issues/180)). This is why you should try to set `engine` property to [jsftp](https://github.com/sergi/jsftp).
+* In some cases, pulling files does not work with [legacy node-ftp module](https://github.com/mscdex/node-ftp) (`ftp-legacy` engine) module (s. [issue](https://github.com/mscdex/node-ftp/issues/180)). This is why you should try to set `engine` property to [jsftp](https://github.com/sergi/jsftp) or [ftp](https://www.npmjs.com/package/@icetee/ftp).
 
 ## Commands [[&uarr;](#table-of-contents)]
 
