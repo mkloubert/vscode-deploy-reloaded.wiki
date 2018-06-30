@@ -53,7 +53,7 @@ You also can use an object with settings:
 
 ## fast-glob
 
-If you set `useFastGlob` setting to `(true)`, you have to change the upper example a little bit, because the underlying [fast-glob](https://github.com/mrmlnc/fast-glob) module works a little bit different:
+If you set `useFastGlob` setting to `(true)`, you have to change the upper example a little bit, because the underlying [fast-glob](https://github.com/mrmlnc/fast-glob) module, which is a very fast alternative to [node-glob](https://github.com/isaacs/node-glob), works a little bit different:
 
 ```json
 {
