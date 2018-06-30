@@ -97,6 +97,7 @@ Add a `deploy.reloaded` section:
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
 | `timeToWaitBeforeActivateDeployOnChange` | The time (in milliseconds) to wait before activating 'deploy on change' feature. |
 | `timeToWaitBeforeActivateRemoveOnChange` | The time (in milliseconds) to wait before activating 'remove on change' feature. |
+| `useGlobalQueue` | Use a global queue for all deploy operations or not. Default: `(false)` |
 | `values` | Defines one or more [[values\|values]] that can be accessed via placeholders, e.g. |
 
 ### Packages [[&uarr;](#settings--)]
