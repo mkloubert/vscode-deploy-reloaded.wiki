@@ -97,6 +97,7 @@ Add a `deploy.reloaded` section:
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
 | `timeToWaitBeforeActivateDeployOnChange` | The time (in milliseconds) to wait before activating 'deploy on change' feature. |
 | `timeToWaitBeforeActivateRemoveOnChange` | The time (in milliseconds) to wait before activating 'remove on change' feature. |
+| `useFastGlob` | Use [fast-glob](https://github.com/mrmlnc/fast-glob) instead of [node-glob](https://github.com/isaacs/node-glob) by default or not. Default: `(true)` |
 | `useGlobalQueue` | Use a global queue for all deploy operations or not. Default: `(false)` |
 | `values` | Defines one or more [[values\|values]] that can be accessed via placeholders, e.g. |
 
@@ -150,6 +151,7 @@ Add the subsection `packages` and add one or more entry:
 | `removeOnChange` | One or more files to delete if they are deleted locally. s. [[Remove on change\|remove_on_change]]. |
 | `syncWhenOpen` | [[Sync files when open\|sync_when_open]]. This can be an object with settings, a string with a target name from where to sync from or a boolean value, that indicates to activate the feature for all files of that package. |
 | `targets` | One or more optional and explicit target names to deploy to. |
+| `useFastGlob` | Use [fast-glob](https://github.com/mrmlnc/fast-glob) instead of [node-glob](https://github.com/isaacs/node-glob) for that package or not. Default: `(true)` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
