@@ -50,3 +50,24 @@ You also can use an object with settings:
 | Name | Description |
 | ---- | --------- |
 | `to` | The directory on the target machine. |
+
+## fast-glob
+
+If you set `useFastGlob` to `(true)`, which uses in a target, you have to change the upper example a little bit, because the underlying [fast-glob](https://github.com/mrmlnc/fast-glob) module works a little bit different:
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                // ...
+
+                "mappings": {
+                    "dist": "/",
+                    "dist/**/*": "/"
+                }
+            }
+        ]
+    }
+}
+```
