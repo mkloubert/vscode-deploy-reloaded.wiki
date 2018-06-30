@@ -374,3 +374,4 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `transformer` | Path to a [script](data_transformers) which transforms data before it is deployed or after it has been pulled. |
 | `transformerOptions` | Options for the data transformer script. |
 | `type` | The type. |
+| `useFastGlob` | Use [fast-glob](https://github.com/mrmlnc/fast-glob) instead of [node-glob](https://github.com/isaacs/node-glob) for that target or not. Default: `(false)` |
