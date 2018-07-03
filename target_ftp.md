@@ -37,6 +37,8 @@ Deploys to a FTP server.
 | ---- | --------- |:---------:|
 | `alwaysAskForPassword` | Always ask for password and do not cache, if no password is defined. Default: `(false)` |
 | `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
+| `askForPassword` | Ask for password. Default: `(false)` |
+| `askForUser` | Ask for username. Default: `(false)` |
 | `beforeUpload`<sup>*</sup> | The path to an [(event) script](#beforeupload), which is executed BEFORE a file is going to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
 | `beforeUploadOptions` | Options for the script defined in `beforeUpload`. |
 | `commands` | One or more FTP [commands](#commands), which should be executed on the server. | _(all)_ |
