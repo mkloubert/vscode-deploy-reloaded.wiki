@@ -39,7 +39,7 @@ Deploys to a SFTP server.
 | `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. `agent` property must also be set to use this feature. Default: `(false)` |
 | `alwaysAskForPrivateKeyPassphrase` | Always ask for private key passphrase and do not cache. Default: `(false)` |
 | `alwaysAskForPassword` | Always ask for password and do not cache, if no password is defined. Default: `(false)` |
-| `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
+| `alwaysAskForUser` | Always ask for username and do not cache, if no user is defined. Default: `(false)` |
 | `askForPassword` | Ask for password. Default: `(false)` |
 | `askForPrivateKeyPassphrase` | Ask for private key passphrase and cache. Default: `(false)` |
 | `askForUser` | Ask for username. Default: `(false)` |
