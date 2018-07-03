@@ -37,10 +37,12 @@ Deploys to a SFTP server.
 | ---- | --------- |
 | `agent`<sup>*</sup> | Name or path to ssh-agent for ssh-agent-based user authentication. s. [ssh2 module](https://github.com/mscdex/ssh2#client-methods) |
 | `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. `agent` property must also be set to use this feature. Default: `(false)` |
-| `alwaysAskForPrivateKeyPassphrase` | Always ask for privateKeyPassphrase and do not cache. Default: `(false)` |
+| `alwaysAskForPrivateKeyPassphrase` | Always ask for private key passphrase and do not cache. Default: `(false)` |
 | `alwaysAskForPassword` | Always ask for password and do not cache, if no password is defined. Default: `(false)` |
 | `alwaysAskForUser` | Always ask for uasername and do not cache, if no user is defined. Default: `(false)` |
-| `askForPrivateKeyPassphrase` | Ask for privateKeyPassphrase and cache. Default: `(false)` |
+| `askForPassword` | Ask for password. Default: `(false)` |
+| `askForPrivateKeyPassphrase` | Ask for private key passphrase and cache. Default: `(false)` |
+| `askForUser` | Ask for username. Default: `(false)` |
 | `beforeUpload`<sup>*</sup> | The path to an [(event) script](#beforeupload), which is executed BEFORE a file is going to be uploaded. Relative paths will be mapped to the `.vscode` subfolder of the workspace or the `.vscode-deploy-reloaded` folder inside the user's home directory. |
 | `beforeUploadOptions` | Options for the script defined in `beforeUpload`. |
 | `commands` | One or more [commands](#commands), which should be executed on the server. |
