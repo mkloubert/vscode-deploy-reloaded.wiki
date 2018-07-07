@@ -368,7 +368,7 @@ Sends a notification to a one or more [Slack](https://slack.com/) channels.
 | ---- | --------- |
 | `channels`<sup>*</sup> | One or more channels to send notifications to. |
 | `minimumNumberOfFiles` | The minimum number of handled files before a notification is send. Default: `1` |
-| `token`<sup>*</sup> | The API token. |
+| `token`<sup>*</sup> | The [API token](https://api.slack.com/custom-integrations/legacy-tokens). |
 | `user`<sup>*</sup> | The optional username that sends the notifications. |
 
 <sup>* supports [[placeholders|values]]</sup><br />
