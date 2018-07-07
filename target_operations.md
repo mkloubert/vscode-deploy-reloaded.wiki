@@ -68,6 +68,7 @@ Settings:
 | Name | Description |
 | ---- | --------- |
 | `alwaysAskForPage` | Always ask for the browser page or not. Default: `(false)` |
+| `debug` | Debug results or not. Default: `(true)` |
 | `host` | The hostname, where the debugger runs. Default: `127.0.0.1` |
 | `method` | The method to invoke (for more information s. [Chrome DevTools Protocol Viewer](https://chromedevtools.github.io/devtools-protocol/)). Default: `Page.reload` |
 | `pages` | A regular expression, which filters page by their title. |
