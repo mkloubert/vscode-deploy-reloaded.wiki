@@ -50,7 +50,12 @@ Settings:
                 "deployed": [
                     {
                         "type": "chrome",
+                        "host": "localhost", "port": 9222,
 
+                        "method": "Page.bringToFront"
+                    },
+                    {
+                        "type": "chrome",
                         "host": "localhost", "port": 9222,
 
                         "method": "Page.reload",
