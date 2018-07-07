@@ -23,6 +23,6 @@
 | Name | Description |
 | ---- | --------- |
 | `channels`<sup>*</sup> | One or more channel IDs to deploy to. |
-| `token`<sup>*</sup> | The [API token](https://api.slack.com/custom-integrations) to use. |
+| `token`<sup>*</sup> | The [API token](https://api.slack.com/custom-integrations/legacy-tokens) to use. |
 
 <sup>* supports [[placeholders|values]]</sup>
