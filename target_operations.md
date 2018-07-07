@@ -7,6 +7,7 @@ This page describes the supported operation types, which can be defined with `be
 ## Table of contents
 
 * [Operations](#operations-)
+  * [chrome](#chrome-)
   * [cleanup](#cleanup-)
   * [command](#command-)
   * [exec](#exec-)
@@ -26,6 +27,52 @@ This page describes the supported operation types, which can be defined with `be
 | `ignoreIfFail` | Continue if execution fails or not. Default: `(false)` |
 | `name` | The custom (display) name. |
 | `type` | The type. Default: `open` |
+
+#### chrome [[&uarr;](#operations-)]
+
+Executes a method for a DevTools compatible browser debugger, as implemented in [Google Chrome](https://www.google.de/chrome/index.html).
+
+For the following example, you have to start a Chrome instance with the following parameters:
+
+```bash
+chrome --remote-debugging-port=9222
+```
+
+Settings:
+
+```json
+{    
+    "deploy.reloaded": {
+        "targets": [
+            {
+                "type": "test",
+
+                "deployed": [
+                    {
+                        "type": "chrome",
+
+                        "host": "localhost", "port": 9222,
+
+                        "method": "Page.reload",
+                        "parameters": {
+                            "ignoreCache": true
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `alwaysAskForPage` | Always ask for the browser page or not. Default: `(false)` |
+| `host` | The hostname, where the debugger runs. Default: `127.0.0.1` |
+| `method` | The method to invoke (for more information s. [Chrome DevTools Protocol Viewer](https://chromedevtools.github.io/devtools-protocol/)). Default: `Page.reload` |
+| `pages` | A regular expression, which filters page by their title. |
+| `parameters` | Parameters for the method. |
+| `port` | The TCP port, where the debugger runs. Default: `9222` |
 
 #### cleanup [[&uarr;](#operations-)]
 
