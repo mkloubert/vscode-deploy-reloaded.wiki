@@ -32,5 +32,6 @@ Deploys to a local folder or a shared folder (like SMB) inside your LAN.
 | ---- | --------- |
 | `dir`<sup>*</sup> | The target directory. Relative paths will be mapped to your [home directory](https://nodejs.org/api/os.html#os_os_homedir) (`.vscode-deploy-reloaded` sub folder) or the `.vscode` folder. Default: `./out` |
 | `empty` | Empty target directory BEFORE deploy or not. Default: `(false)` |
+| `syncTime` | Try to synchronize the timestamps between source and target files or not. Default: `(true)` |
 
 <sup>* supports [[placeholders|values]]</sup>
