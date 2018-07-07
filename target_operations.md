@@ -76,7 +76,7 @@ Settings:
 
 #### cleanup [[&uarr;](#operations-)]
 
-Executes a Visual Studio Code command.
+Cleanups a (local) directory.
 
 ```json
 {
