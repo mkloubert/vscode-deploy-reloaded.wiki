@@ -4,7 +4,7 @@
 
 ## NPM modules
 
-### uuid
+### [uuid](https://www.npmjs.com/package/uuid)
 
 Will be removed after: `October 8th, 2018`
 
