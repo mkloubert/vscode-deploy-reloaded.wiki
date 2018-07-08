@@ -1,0 +1,21 @@
+[[Home]] >> Deprecated
+
+# Deprecated
+
+## NPM modules
+
+### uuid
+
+Will be removed after: `October 8th, 2018`
+
+Replace code like
+
+```javascript
+const UID = args.require('uuid').v4();
+```
+
+with something like
+
+```javascript
+const UID = args.require('./helpers').uuid('v4');
+```
