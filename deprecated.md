@@ -19,3 +19,5 @@ with something like
 ```javascript
 const UID = args.require('./helpers').uuid('v4');
 ```
+
+For more information, s. [vscode-helpers](https://github.com/mkloubert/vscode-helpers).
