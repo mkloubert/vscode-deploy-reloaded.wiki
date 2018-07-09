@@ -82,7 +82,7 @@ Add a `deploy.reloaded` section:
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
 | `proxies` | Defines one or more [TCP proxies](proxies). |
-| `removeIfEmpty` | The default value for all packages, that indicates if a target folder should be removed, if it is empty after a [[remove on change\|remove_on_change]] operation, or not. Default: `(false)` |
+| `removeIfEmpty` | [IN DEVELOPMENT] The default value for all packages, that indicates if a target folder should be removed, if it is empty after a [[remove on change\|remove_on_change]] operation, or not. Default: `(false)` |
 | `removeOnChange` | Activate or deactivate [[remove on change\|remove_on_change]] for all packages. Default: `(true)` |
 | `removeOnChangeButton` | Shows a [button](https://github.com/mkloubert/vscode-deploy-reloaded/wiki/remove_on_change#buttons) that (de-)activate [[remove on change\|remove_on_change]] feature. Default: `(false)` |
 | `requiredExtensions` | Defines one or more [required extensions](check_for_required_extensions). |
@@ -149,7 +149,7 @@ Add the subsection `packages` and add one or more entry:
 | `name` | The name of the package. |
 | `pauseFilesFor` | The number of milliseconds to wait before an auto operation can be done for a file again. |
 | `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
-| `removeIfEmpty` | Indicates if a target folder should be removed, if it is empty after a [[remove on change\|remove_on_change]] operation of that package, or not. Default: `(false)` |
+| `removeIfEmpty` | [IN DEVELOPMENT] Indicates if a target folder should be removed, if it is empty after a [[remove on change\|remove_on_change]] operation of that package, or not. Default: `(false)` |
 | `removeOnChange` | One or more files to delete if they are deleted locally. s. [[Remove on change\|remove_on_change]]. |
 | `syncWhenOpen` | [[Sync files when open\|sync_when_open]]. This can be an object with settings, a string with a target name from where to sync from or a boolean value, that indicates to activate the feature for all files of that package. |
 | `targets` | One or more optional and explicit target names to deploy to. |
