@@ -82,8 +82,9 @@ Add a `deploy.reloaded` section:
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
 | `proxies` | Defines one or more [TCP proxies](proxies). |
+| `removeIfEmpty` | The default value for all packages, that indicates if a target folder should be removed, if it is empty after a [[remove on change\|remove_on_change]] operation, or not. Default: `(false)` |
 | `removeOnChange` | Activate or deactivate [[remove on change\|remove_on_change]] for all packages. Default: `(true)` |
-| `removeOnChangeButton` | Shows a [button](https://github.com/mkloubert/vscode-deploy-reloaded/wiki/remove_on_change#buttons) that (de-)activate "remove on change" feature. Default: `(false)` |
+| `removeOnChangeButton` | Shows a [button](https://github.com/mkloubert/vscode-deploy-reloaded/wiki/remove_on_change#buttons) that (de-)activate [[remove on change\|remove_on_change]] feature. Default: `(false)` |
 | `requiredExtensions` | Defines one or more [required extensions](check_for_required_extensions). |
 | `runBuildTaskOnStartup` | Run build task on startup or define the wait time, in milliseconds, after the build task should be run after startup. Default: `(false)` |
 | `runGitPullOnStartup` | Run Git pull on startup or define the wait time, in milliseconds, after Git pull should be run after startup. Default: `(false)` |
