@@ -82,7 +82,7 @@ Add a `deploy.reloaded` section:
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
 | `proxies` | Defines one or more [TCP proxies](proxies). |
-| `removeIfEmpty` | [IN DEVELOPMENT] The default value for all packages, that indicates if a target folder should be removed, if it is empty after a [[remove on change\|remove_on_change]] operation, or not. Default: `(false)` |
+| `removeIfEmpty` | [IN DEVELOPMENT] The default value, that indicates if a target folder should be removed, if it is empty after an operation, like [[remove on change\|remove_on_change]]. Default: `(false)` |
 | `removeOnChange` | Activate or deactivate [[remove on change\|remove_on_change]] for all packages. Default: `(true)` |
 | `removeOnChangeButton` | Shows a [button](https://github.com/mkloubert/vscode-deploy-reloaded/wiki/remove_on_change#buttons) that (de-)activate [[remove on change\|remove_on_change]] feature. Default: `(false)` |
 | `requiredExtensions` | Defines one or more [required extensions](check_for_required_extensions). |
