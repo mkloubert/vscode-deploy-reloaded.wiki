@@ -20,7 +20,7 @@ Compiles files.
 | Name | Description |
 | ---- | --------- |
 | `compiler`<sup>*</sup> | The [compiler](#compilers) to use. |
-| `dir`<sup>*</sup> | The custom output directory. Relative paths will be mapped to the root directory if the underlying workspace. |
+| `dir`<sup>*</sup> | The custom output directory. Relative paths will be mapped to the root directory of the underlying workspace. |
 | `options` | Additional options for the compiler. |
 
 <sup>* supports [[placeholders|values]]</sup>
